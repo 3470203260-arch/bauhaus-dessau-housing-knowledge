@@ -1,0 +1,26 @@
+{
+  "entities": 207,
+  "relations": 153,
+  "sources": 19,
+  "knowledge_units": 153,
+  "new_units": 101,
+  "topic_units": 52,
+  "human_verified": 0,
+  "themes": 9,
+  "source_languages": {
+    "中文": 12,
+    "英语": 2,
+    "德语": 5
+  },
+  "per_theme": {
+    "校史与制度": 12,
+    "理念与课程": 23,
+    "工坊与生产": 16,
+    "视觉与舞台": 7,
+    "女性与织物": 18,
+    "建筑与居住": 5,
+    "国际传播": 5,
+    "中国接受": 15,
+    "德绍住宅专题": 52
+  }
+}
