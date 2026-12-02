@@ -47,3 +47,6 @@
 
 
 2026-12-02第四模块成果评估补充：[两层规模、三张截图、核验边界与六组知识发现检验](atlas/evaluation.md)。检索及截图检查可运行 `python atlas/evaluate.py`，结果为9/8/8/5/8/6条，见[机器结果](atlas/evaluation_results.json)。原专题52条、综合153条按包含关系计数；新增101条仍待本人实质核验。
+
+
+本轮提交范围补充：[提交者确认的原专题核验范围](atlas/submission_scope.md)、[新增101项AI来源复核](atlas/source_recheck.md)。人工52条与扩展AI复核分别记录，新增条目的本人核验状态未被改写。
