@@ -34,4 +34,29 @@ assert s['source_languages']==dict(collections.Counter(x.get('language','中文'
 page=(R/'atlas.html').read_text(encoding='utf-8');embedded=json.loads(re.search(r'<script id="payload" type="application/json">(.*?)</script>',page,re.S).group(1))
 assert D==embedded,'viewer data mismatch'
 assert len(re.findall(r'<script\b',page))==2 and not re.search(r'<script[^>]+src=',page),'unexpected external script'
-print(json.dumps(dict(status='pass',entities=len(es),knowledge_units=len(ks),sources=len(ss),original_units_unchanged=52,new_units=101),ensure_ascii=False))
+
+# Auxiliary standards are projections of existing records, not new historical claims.
+taxonomy=read('taxonomy');categories=read('entity_categories');dictionary=read('relation_dictionary')
+assert len(taxonomy)==6 and len({x['type'] for x in taxonomy})==6
+counts=dict(collections.Counter(e['type'] for e in es.values()))
+assert counts==s['entity_types']=={x['type']:x['count'] for x in taxonomy}
+assert len(categories)==len(es)==len({x['entity_id'] for x in categories})
+for c in categories:
+ assert c['label']==es[c['entity_id']]['label'] and c['type']==es[c['entity_id']]['type'] and c['subtype']
+assert len(dictionary)==len({x['predicate'] for x in dictionary})==len({r['predicate'] for r in D['relations']})==119
+assert {x['predicate'] for x in dictionary}=={r['predicate'] for r in D['relations']}
+for x in dictionary:
+ links=[r for r in D['relations'] if r['predicate']==x['predicate']]
+ assert x['actual_count']==len(links) and set(x['knowledge_ids'].split(';'))=={r['knowledge_id'] for r in links}
+ assert x['actual_subject_types']==';'.join(sorted({es[r['subject_id']]['type'] for r in links}))
+ assert x['actual_object_types']==';'.join(sorted({es[r['object_id']]['type'] for r in links}))
+ assert x['epistemic_status']==';'.join(sorted({r['epistemic_status'] for r in links}))
+ assert set(x['source_ids'].split(';'))=={sid for r in links for sid in r['source_ids'].split(';')}
+ assert all(x[f] for f in ['definition','subject_role','object_role','restriction','example','group'])
+assert sum(x['actual_count'] for x in dictionary)==len(D['relations'])
+for name in ['taxonomy','entity_categories','relation_dictionary']:
+ with (A/f'{name}.csv').open(encoding='utf-8-sig',newline='') as f:csvrows=list(csv.DictReader(f))
+ jsonrows=read(name);assert len(csvrows)==len(jsonrows)
+ for x,y in zip(jsonrows,csvrows):
+  for k,v in x.items():assert y[k]==str(v),(name,k)
+print(json.dumps(dict(status="pass",entities=len(es),knowledge_units=len(ks),sources=len(ss),original_units_unchanged=52,new_units=101,types=6,defined_predicates=119),ensure_ascii=False))
