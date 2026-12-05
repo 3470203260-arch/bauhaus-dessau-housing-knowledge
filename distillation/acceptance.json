@@ -3,6 +3,35 @@
   "engine_regression_tests": 14,
   "engine_result": "passed",
   "historical_units_added": 0,
-  "browser_checks": "pending_online_preview",
+  "browser_checks": {
+    "url": "https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/distill.html",
+    "result": "passed_for_listed_checks",
+    "checks": [
+      "live_page_loaded_19_sources_153_cards_153_relations_8_interpretations_3_cases",
+      "K035_search_returned_one_card_and_correct_S09_locator",
+      "interpretation_filter_returned_8_cards",
+      "three_case_comparisons_rendered_with_claim_links",
+      "nine_multi_object_groups_rendered_as_triage_not_confirmed_conflicts",
+      "candidate_form_rendered_and_existing_A001_duplicate_blocked_without_saving",
+      "desktop_layout_visually_inspected",
+      "no_browser_console_errors_observed"
+    ],
+    "not_exercised_in_browser": [
+      "new_valid_candidate_persistence_and_reimport",
+      "file_download_contents"
+    ],
+    "note": "Candidate package validation is covered by engine regression tests; unlisted browser paths are not claimed as tested."
+  },
+  "report_checks": {
+    "original_body_blocks_preserved": 271,
+    "original_graph_images_preserved": 3,
+    "native_WPS_page_count": 29,
+    "appendix_pages_visually_checked": [
+      26,
+      27,
+      28,
+      29
+    ]
+  },
   "truth_certification": false
 }
