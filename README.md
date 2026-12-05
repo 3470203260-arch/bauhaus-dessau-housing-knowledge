@@ -1,5 +1,9 @@
 # 包豪斯设计史综合图谱 · 德绍住宅专题
 
+**知识蒸馏工作台：[在线打开](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/distill.html)** · [离线入口](distill.html) · [流程与验收说明](distillation/README.md)
+
+2026-12-05新增：来源—命题—关系证据卡、三类住宅综合、待辨析线索与本地候选工作区。沿用现有19来源/153命题/153关系，不新增历史统计，不改变私人核验范围。这里的蒸馏是研究流程，不是模型训练。
+
 **在线交互图谱：[点击直接打开](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/atlas.html)**（无需下载）。
 
 离线文件入口：[包豪斯设计史动态知识图谱](atlas.html) · [综合版范围、来源与校验](atlas/README.md)。下载仓库后打开 `atlas.html` 可离线交互浏览；GitHub 文件页显示源文件，在线操作请使用上方网页链接。

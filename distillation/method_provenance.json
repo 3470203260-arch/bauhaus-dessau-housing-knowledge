@@ -1,0 +1,17 @@
+{
+  "method_id": "M03",
+  "archive": "COPYS(1).zip",
+  "archive_sha256": "95ca86b4fce40fc8810e176324c471561cac9723922e6ddb6156c68166178cc5",
+  "zip_entries": 329,
+  "read_entries": {
+    "reuse-guide.md": "df38d0334251980ae05586ebae47bfd454da27620dcb3b925404fda933190e3f",
+    "knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/distillation-system-contract.md": "cb9d86a548619facf5ba73fcd72df8393aedf22f6c85def8a368a5a3de9cc26a",
+    "knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128",
+    "knowledge-distillation-workflow/.agents/skills/05-quality/lint/references/claim-evidence-governance.md": "7b3f2f5b66d4e61d63d9703a3a686727311d213f019442c945cb4d5adfc5326f"
+  },
+  "adaptation": "借鉴候选与正式对象分离、证据定位、状态诚实及重复/冲突筛查。自行实现包豪斯适配器，不运行或公开分发原包脚本、规则或客户端配置。",
+  "not_history_source": true,
+  "no_claim_of_author_verification": true,
+  "not_neural_model_distillation": true,
+  "date": "2026-12-05"
+}

@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-05",
+  "engine_regression_tests": 14,
+  "engine_result": "passed",
+  "historical_units_added": 0,
+  "browser_checks": "pending_online_preview",
+  "truth_certification": false
+}

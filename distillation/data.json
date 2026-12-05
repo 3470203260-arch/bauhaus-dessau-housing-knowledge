@@ -1,0 +1,6574 @@
+{
+  "version": "1.0.0",
+  "generated_on": "2026-12-05",
+  "sources": [
+    {
+      "id": "S01",
+      "author": "童明",
+      "title": "反思包豪斯理念 关于一种现代主义建筑的复杂 矛盾及其未竟之业",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/317631597_681890",
+      "locator": "上篇第2—3节；下篇第4.1节",
+      "accessed": "2026-11-25",
+      "reference": "童明. 反思包豪斯理念：关于一种现代主义建筑的复杂、矛盾及其未竟之业[J/OL]. 时代建筑，2019（3）：28-37.",
+      "access_scope": "读取期刊署名账号上下篇正文；上下篇合计一项文献。未取得原刊分页版。",
+      "additional_url": "https://www.sohu.com/a/317920183_681890"
+    },
+    {
+      "id": "S02",
+      "author": "王家浩",
+      "title": "不完美世界中的原则 包豪斯第二任校长汉斯 梅耶的合作与组织",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/319065191_681890",
+      "locator": "第1节；第2节合作的技术",
+      "accessed": "2026-11-25",
+      "reference": "王家浩. 不完美世界中的原则：包豪斯第二任校长汉斯·梅耶的合作与组织[J/OL]. 时代建筑，2019（3）.",
+      "access_scope": "读取期刊署名账号正文。未取得原刊分页版，不把网页段落定位冒充印刷页码。",
+      "additional_url": ""
+    },
+    {
+      "id": "S03",
+      "author": "祝帅",
+      "title": "中国设计研究百年",
+      "category": "国内学者中文专著",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/072588-01.pdf",
+      "locator": "第5章，印刷页113—127；版权页",
+      "accessed": "2026-11-25",
+      "reference": "祝帅. 中国设计研究百年[M/OL]. 北京：清华大学出版社，2018：113-127.",
+      "access_scope": "出版社合法试读PDF，核对版权页、目录及第五章；不是全书通读。ISBN 9787302483427。",
+      "additional_url": ""
+    },
+    {
+      "id": "S04",
+      "author": "王凯",
+      "title": "诡异的女儿墙 重读作为风格 技术史对象的德绍包豪斯校舍",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/351298060_681890",
+      "locator": "摘要；第3节女儿墙与设计过程",
+      "accessed": "2026-11-25",
+      "reference": "王凯. 诡异的女儿墙：重读作为风格/技术史对象的德绍包豪斯校舍[J/OL]. 时代建筑，2019（5）：148-153.",
+      "access_scope": "读取期刊署名账号正文；文末自列正式引文，核对148—153页著录。研究对象为校舍，仅作方法参照。",
+      "additional_url": ""
+    },
+    {
+      "id": "S05",
+      "author": "李振宇；钱锋",
+      "title": "栽花插柳 源远流长 德绍包豪斯校舍与同济大学文远楼",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/316319172_681890",
+      "locator": "第2节空间与形式；第3节技术的彰显和消隐",
+      "accessed": "2026-11-25",
+      "reference": "李振宇，钱锋. 栽花插柳、源远流长：德绍包豪斯校舍与同济大学文远楼[J/OL]. 时代建筑，2019（3）：6-11.",
+      "access_scope": "读取期刊署名账号正文；校舍比较不作为住宅实测依据。",
+      "additional_url": ""
+    },
+    {
+      "id": "S06",
+      "author": "张洁；翟宇琦",
+      "title": "人本主义的回流 战后欧洲现代建筑对社会住宅的修正 1944至1970年",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/438849867_681890",
+      "locator": "摘要；第1节；第3节",
+      "accessed": "2026-11-25",
+      "reference": "张洁，翟宇琦. 人本主义的回流：战后欧洲现代建筑对社会住宅的修正（1944—1970年）[J/OL]. 时代建筑，2020（6）.",
+      "access_scope": "读取期刊署名账号正文。未取得原刊分页版；战后研究用于评价视角，不倒推德绍项目的实际效果。",
+      "additional_url": ""
+    },
+    {
+      "id": "S07",
+      "author": "周燕珉；李佳婧",
+      "title": "1949年以来的中国集合住宅设计变迁",
+      "category": "中文期刊论文",
+      "url": "https://www.sohu.com/a/446592247_653061",
+      "locator": "下篇商品住宅优化期；集合住宅设计的发展趋势展望；小结",
+      "accessed": "2026-11-25",
+      "reference": "周燕珉，李佳婧. 1949年以来的中国集合住宅设计变迁[J/OL]. 时代建筑，2020（6）：53-57.",
+      "access_scope": "实际读取作者工作室公开节选下篇；著录另经作者所在北京建筑大学教师页核对。未声称通读原刊全文。",
+      "additional_url": "https://faculty.bucea.edu.cn/pub/lijiajing/ssbg/ff808081827c34160185c4132d8d11ad.htm"
+    },
+    {
+      "id": "S08",
+      "author": "苏丹",
+      "title": "两把悬臂椅引发的革命",
+      "category": "国内博物馆中文馆刊文章",
+      "url": "https://www.artmuseum.tsinghua.edu.cn/xsyj/gk/202111/W020211102411379529715.pdf",
+      "locator": "印刷页68—70，PDF第68—70页",
+      "accessed": "2026-11-25",
+      "reference": "苏丹. 两把悬臂椅引发的革命[G/OL]//清华大学艺术博物馆. 艺术博物馆馆刊. 2021（3）：68-70.",
+      "access_scope": "馆方官网原版PDF，核对署名、期次、印刷页及相关正文。馆刊文章不冒称核心期刊论文。",
+      "additional_url": ""
+    },
+    {
+      "id": "S09",
+      "author": "李菁琳（编辑）",
+      "title": "建筑地图177 德绍 包豪斯的辉煌",
+      "category": "国内专业媒体项目资料",
+      "url": "https://www.archiposition.com/items/b4c597bf3a",
+      "locator": "第03项大师住宅；第06项托尔滕住区；第07项合作社大楼；第08项带阳台的公寓",
+      "accessed": "2026-11-25",
+      "reference": "李菁琳，编. 建筑地图177：德绍——包豪斯的辉煌[EB/OL]. （2022-08-11）[2026-11-25].",
+      "access_scope": "读取有方发布正文。专业媒体资料用于项目概况，不能替代原始档案或同行评议研究；直接下载403，联网文本可读。",
+      "additional_url": ""
+    },
+    {
+      "id": "S10",
+      "author": "徐甘；卢永毅；钱锋；王雨林",
+      "title": "百年回响：包豪斯—同济设计基础教学的回望与对话",
+      "url": "https://www.sohu.com/a/367155135_681890",
+      "category": "中文期刊署名账号全文",
+      "locator": "读取《时代建筑》2019年第6期文章网页正文第2—4节；网页发布2020-01-15。未取得原刊分页版，使用节次定位。",
+      "accessed": "2026-12-01",
+      "reference": "徐甘，卢永毅，钱锋，王雨林. 百年回响：包豪斯—同济设计基础教学的回望与对话[J/OL]. 时代建筑，2019（6）. [2026-12-01].",
+      "access_scope": "读取《时代建筑》2019年第6期文章网页正文第2—4节；网页发布2020-01-15。未取得原刊分页版，使用节次定位。",
+      "additional_url": "",
+      "language": "中文"
+    },
+    {
+      "id": "S11",
+      "author": "中国国家博物馆",
+      "title": "作为启蒙的设计——中国国际设计博物馆包豪斯藏品展",
+      "url": "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32379.shtml",
+      "category": "国内博物馆中文展览著录",
+      "locator": "读取展期、展览简介及逐件展品说明；展期为2014-09-28至11-08，URL中的2018不是展览年份。展品年代、作者依馆方著录，不把全部展品视为在校作品。",
+      "accessed": "2026-12-01",
+      "reference": "中国国家博物馆. 作为启蒙的设计——中国国际设计博物馆包豪斯藏品展[EB/OL]. [2026-12-01].",
+      "access_scope": "读取展期、展览简介及逐件展品说明；展期为2014-09-28至11-08，URL中的2018不是展览年份。展品年代、作者依馆方著录，不把全部展品视为在校作品。",
+      "additional_url": "",
+      "language": "中文"
+    },
+    {
+      "id": "S12",
+      "author": "韦昊昱／清华大学美术学院艺术史论系",
+      "title": "清华美院艺术史论系邀请德国帕德博恩大学伊娃·玛利亚·森首席教授举办20世纪德国设计史系列讲座",
+      "url": "https://www.ad.tsinghua.edu.cn/info/1389/26521.htm",
+      "category": "国内高校中文讲座纪要",
+      "locator": "读取2019-09-26纪要的三场讲座摘要；不是完整讲稿。观点按纪要所记归属讲者，不能据此还原细节。",
+      "accessed": "2026-12-01",
+      "reference": "韦昊昱／清华大学美术学院艺术史论系. 清华美院艺术史论系邀请德国帕德博恩大学伊娃·玛利亚·森首席教授举办20世纪德国设计史系列讲座[EB/OL]. 2019-09-26. [2026-12-01].",
+      "access_scope": "读取2019-09-26纪要的三场讲座摘要；不是完整讲稿。观点按纪要所记归属讲者，不能据此还原细节。",
+      "additional_url": "",
+      "language": "中文"
+    },
+    {
+      "id": "S13",
+      "author": "Stiftung Bauhaus Dessau",
+      "title": "Chronology",
+      "url": "https://bauhaus-dessau.de/en/institution/chronology/",
+      "category": "校史机构年表",
+      "locator": "读取1919—1933分期及1976、1994年等机构沿革段；中文知识元为译述。机构回顾不是1920年代原始档案。",
+      "accessed": "2026-12-01",
+      "reference": "Stiftung Bauhaus Dessau. Chronology[EB/OL]. [2026-12-01].",
+      "access_scope": "读取1919—1933分期及1976、1994年等机构沿革段；中文知识元为译述。机构回顾不是1920年代原始档案。",
+      "additional_url": "",
+      "language": "英语"
+    },
+    {
+      "id": "S14",
+      "author": "Bauhaus-Archiv / Museum für Gestaltung",
+      "title": "14 Jahre Bauhaus: Eine Chronologie von der Gründung 1919 bis zur Schließung 1933",
+      "url": "https://www.bauhaus.de/entdecken/artikel/14-jahre-bauhaus-eine-chronologie-von-der-grundung-1919-bis-zur-schliessung-1933/",
+      "category": "校史博物馆年表",
+      "locator": "读取1919—1933逐年条目；仅抽取明确年份及职务、课程、出版事件；中文为译述。",
+      "accessed": "2026-12-01",
+      "reference": "Bauhaus-Archiv / Museum für Gestaltung. 14 Jahre Bauhaus: Eine Chronologie von der Gründung 1919 bis zur Schließung 1933[EB/OL]. 2025-06-17. [2026-12-01].",
+      "access_scope": "读取1919—1933逐年条目；仅抽取明确年份及职务、课程、出版事件；中文为译述。",
+      "additional_url": "",
+      "language": "德语"
+    },
+    {
+      "id": "S15",
+      "author": "Bauhaus-Archiv / Museum für Gestaltung",
+      "title": "Vorkurs, Werkstätten und Bauhaus-Diplom: Warum war die Ausbildung am Bauhaus so besonders?",
+      "url": "https://www.bauhaus.de/entdecken/artikel/vorkurs-werkstatten-und-bauhaus-diplom-warum-war-die-ausbildung-am-bauhaus-so-besonders/",
+      "category": "校史博物馆教育史解说",
+      "locator": "读取预备课程、双导师、德绍教学及柏林系科段；学制随时期改变，不把某阶段时长推广到14年全程。",
+      "accessed": "2026-12-01",
+      "reference": "Bauhaus-Archiv / Museum für Gestaltung. Vorkurs, Werkstätten und Bauhaus-Diplom: Warum war die Ausbildung am Bauhaus so besonders?[EB/OL]. 2025-05-13. [2026-12-01].",
+      "access_scope": "读取预备课程、双导师、德绍教学及柏林系科段；学制随时期改变，不把某阶段时长推广到14年全程。",
+      "additional_url": "",
+      "language": "德语"
+    },
+    {
+      "id": "S16",
+      "author": "Bauhaus-Archiv / Museum für Gestaltung",
+      "title": "Das Bauhaus: Die Idee hinter der Schule und ihrem Ausbildungsprogramm",
+      "url": "https://www.bauhaus.de/entdecken/artikel/das-bauhaus-die-idee-hinter-der-schule-und-ihrem-ausbildungsprogramm/",
+      "category": "校史博物馆理念史解说",
+      "locator": "读取创校宣言、大教堂封面及三任校长理念段；区分理想纲领与实际实现。",
+      "accessed": "2026-12-01",
+      "reference": "Bauhaus-Archiv / Museum für Gestaltung. Das Bauhaus: Die Idee hinter der Schule und ihrem Ausbildungsprogramm[EB/OL]. 2025-05-13. [2026-12-01].",
+      "access_scope": "读取创校宣言、大教堂封面及三任校长理念段；区分理想纲领与实际实现。",
+      "additional_url": "",
+      "language": "德语"
+    },
+    {
+      "id": "S17",
+      "author": "Bauhaus-Archiv / Museum für Gestaltung",
+      "title": "Das Bauhaus im Exil: Wie es nach der Schließung 1933 weiterging",
+      "url": "https://www.bauhaus.de/entdecken/artikel/das-bauhaus-im-exil-wie-es-nach-der-schliessung-1933-weiterging/",
+      "category": "校史博物馆传播史解说",
+      "locator": "读取美国教育机构传播段；制度迁移不是原校连续办学，也不等于相同课程原样复制。",
+      "accessed": "2026-12-01",
+      "reference": "Bauhaus-Archiv / Museum für Gestaltung. Das Bauhaus im Exil: Wie es nach der Schließung 1933 weiterging[EB/OL]. 2025-06-17. [2026-12-01].",
+      "access_scope": "读取美国教育机构传播段；制度迁移不是原校连续办学，也不等于相同课程原样复制。",
+      "additional_url": "",
+      "language": "德语"
+    },
+    {
+      "id": "S18",
+      "author": "Bauhaus Kooperation",
+      "title": "Marianne Brandt",
+      "url": "https://bauhauskooperation.de/wissen/das-bauhaus/koepfe/biografien/biografie-detail/person-Brandt-Marianne-145",
+      "category": "校史机构人物条目",
+      "locator": "读取正文及网络著录；该页入学起点有1923正文与1924注册记录差异，不录入单一入学年份；代理工坊领导按1928—1929著录。",
+      "accessed": "2026-12-01",
+      "reference": "Bauhaus Kooperation. Marianne Brandt[EB/OL]. [2026-12-01].",
+      "access_scope": "读取正文及网络著录；该页入学起点有1923正文与1924注册记录差异，不录入单一入学年份；代理工坊领导按1928—1929著录。",
+      "additional_url": "",
+      "language": "德语"
+    },
+    {
+      "id": "S19",
+      "author": "Matilda McQuaid／The Museum of Modern Art",
+      "title": "Gunta Stölzl, Anni Albers",
+      "url": "https://www.moma.org/documents/moma_catalogue_2297_300062967.pdf",
+      "category": "博物馆展览册",
+      "locator": "读取1990年展览册PDF第3、5、7—8页（从1计数）；第9页重复部分清单，不重复计数。署名见PDF第5页。作品材料与功能描述不冒充实测。",
+      "accessed": "2026-12-01",
+      "reference": "McQUAID M. Gunta Stölzl, Anni Albers[M/OL]. New York: The Museum of Modern Art, 1990. [2026-12-01].",
+      "access_scope": "读取1990年展览册PDF第3、5、7—8页（从1计数）；第9页重复部分清单，不重复计数。署名见PDF第5页。作品材料与功能描述不冒充实测。",
+      "additional_url": "",
+      "language": "英语"
+    }
+  ],
+  "cards": [
+    {
+      "id": "A001",
+      "subject": "包豪斯",
+      "predicate": "经历阶段",
+      "object": "魏玛阶段",
+      "statement": "魏玛办学期为1919—1925年。",
+      "locator": "1919–1925段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR001"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A002",
+      "subject": "包豪斯",
+      "predicate": "经历阶段",
+      "object": "德绍阶段",
+      "statement": "德绍办学期为1925—1932年。",
+      "locator": "1925–1932段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR002"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A003",
+      "subject": "包豪斯",
+      "predicate": "经历阶段",
+      "object": "柏林阶段",
+      "statement": "柏林办学期为1932—1933年。",
+      "locator": "1932/33段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR003"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A004",
+      "subject": "魏玛阶段",
+      "predicate": "创校校长",
+      "object": "格罗皮乌斯",
+      "statement": "格罗皮乌斯1919年在魏玛创校。",
+      "locator": "1919–1925段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR004"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A005",
+      "subject": "德绍阶段",
+      "predicate": "举办主体",
+      "object": "德绍市",
+      "statement": "德绍包豪斯由城市举办。",
+      "locator": "1925–1932段Responsible body",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR005"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A006",
+      "subject": "德绍阶段",
+      "predicate": "第二任校长",
+      "object": "汉斯·梅耶",
+      "statement": "梅耶任校长的时期为1928—1930年。",
+      "locator": "1925–1932段Directors",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR006"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A007",
+      "subject": "柏林阶段",
+      "predicate": "末任校长",
+      "object": "密斯·凡·德·罗",
+      "statement": "密斯主持柏林阶段。",
+      "locator": "1932/33段Director",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR007"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A008",
+      "subject": "柏林阶段",
+      "predicate": "办学性质",
+      "object": "私立研究与教学机构",
+      "statement": "柏林续办采取私立机构形式。",
+      "locator": "1932/33段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR008"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A009",
+      "subject": "德绍停办决议",
+      "predicate": "通过机关",
+      "object": "德绍市议会",
+      "statement": "1932年8月22日市议会通过停办决议，生效日为10月1日。",
+      "locator": "1925–1932末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR009"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A010",
+      "subject": "柏林校址",
+      "predicate": "遭查封",
+      "object": "1933年4月11日",
+      "statement": "柏林校址4月遭查封，不能与7月自解散合并为同一事件。",
+      "locator": "1932/33末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR010"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A011",
+      "subject": "包豪斯",
+      "predicate": "教师决定解散",
+      "object": "1933年7月20日",
+      "statement": "1933年7月20日教师决定解散学校。",
+      "locator": "1932/33末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR011"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A012",
+      "subject": "德绍包豪斯校舍",
+      "predicate": "修复与再利用",
+      "object": "1976年修复",
+      "statement": "1976年校舍修复与科学文化中心建设属于遗产接受史。",
+      "locator": "1976–1986段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "校史与制度",
+      "period": "跨时期",
+      "source_ids": [
+        "S13"
+      ],
+      "relation_ids": [
+        "AR012"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A013",
+      "subject": "包豪斯宣言",
+      "predicate": "封面作者",
+      "object": "费宁格",
+      "statement": "1919年宣言封面木刻由费宁格设计。",
+      "locator": "创校宣言段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR013"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A014",
+      "subject": "包豪斯宣言",
+      "predicate": "封面图像",
+      "object": "大教堂木刻",
+      "statement": "大教堂象征建筑、艺术与工艺的协同理想。",
+      "locator": "大教堂象征段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR014"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A015",
+      "subject": "魏玛阶段",
+      "predicate": "教学重心",
+      "object": "艺术与手工艺结合",
+      "statement": "早期教学以手工艺为重要基础。",
+      "locator": "早期魏玛段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR015"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A016",
+      "subject": "格罗皮乌斯",
+      "predicate": "推进纲领",
+      "object": "艺术与技术的新统一",
+      "statement": "1923年后尤其迁至德绍后，更重视与工业合作。",
+      "locator": "1923年转向段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR016"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A017",
+      "subject": "德绍工坊",
+      "predicate": "开发对象",
+      "object": "工业生产原型",
+      "statement": "家具、灯具、织物等模型面向系列生产。",
+      "locator": "工业合作段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR017"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A018",
+      "subject": "汉斯·梅耶",
+      "predicate": "强调",
+      "object": "大众需要而非奢侈需要",
+      "statement": "梅耶把成本、功能和大众需要置于突出位置。",
+      "locator": "1928年梅耶段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR018"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A019",
+      "subject": "密斯·凡·德·罗",
+      "predicate": "强化",
+      "object": "建筑审美训练",
+      "statement": "1930年后教学重心进一步转向建筑审美。",
+      "locator": "1930年密斯段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S16"
+      ],
+      "relation_ids": [
+        "AR019"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A020",
+      "subject": "伊顿",
+      "predicate": "建立",
+      "object": "预备课程",
+      "statement": "该文记伊顿1919年秋任教并创建预备课程。",
+      "locator": "第2节伊顿段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR020"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A021",
+      "subject": "预备课程",
+      "predicate": "伊顿训练内容",
+      "object": "对比与感知训练",
+      "statement": "伊顿训练包括对比、触视觉、材料与几何形体。",
+      "locator": "第2节伊顿段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR021"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A022",
+      "subject": "克利",
+      "predicate": "教授",
+      "object": "图示形式理论",
+      "statement": "克利的形式理论课进入早期预备学习。",
+      "locator": "第2节伊顿段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR022"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A023",
+      "subject": "康定斯基",
+      "predicate": "教授",
+      "object": "分析绘画",
+      "statement": "康定斯基承担分析绘画教学。",
+      "locator": "第2节伊顿段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR023"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A024",
+      "subject": "莫霍利-纳吉",
+      "predicate": "发展",
+      "object": "材料到建筑的训练",
+      "statement": "莫霍利-纳吉将材料、视觉与空间感受相联系。",
+      "locator": "第2节莫霍利段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR024"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A025",
+      "subject": "约瑟夫·阿尔伯斯",
+      "predicate": "强调",
+      "object": "在做中学",
+      "statement": "阿尔伯斯重视动手、材料潜能及材料劳动经济性。",
+      "locator": "第2节阿尔伯斯段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR025"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A026",
+      "subject": "建筑系",
+      "predicate": "设立于",
+      "object": "1927年",
+      "statement": "正式建筑系直到1927年才设立。",
+      "locator": "第2节末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR026"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A027",
+      "subject": "格罗皮乌斯课程图",
+      "predicate": "形成时间",
+      "object": "1922年",
+      "statement": "1922年课程图将建造置于教学中心。",
+      "locator": "课程图说明与正文",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR027"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A028",
+      "subject": "预备课程",
+      "predicate": "进入工坊的条件",
+      "object": "基础训练合格",
+      "statement": "通过基础训练后，学生才进入工坊学习。",
+      "locator": "基础训练与工坊段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR028"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A029",
+      "subject": "魏玛工坊",
+      "predicate": "双导师之一",
+      "object": "形式导师",
+      "statement": "艺术家形式导师与工艺导师共同带领早期工坊。",
+      "locator": "Formmeister / Werkmeister段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR029"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A030",
+      "subject": "魏玛工坊",
+      "predicate": "双导师之一",
+      "object": "工艺导师",
+      "statement": "工艺导师负责与形式导师协作的技能训练。",
+      "locator": "Formmeister / Werkmeister段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR030"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A031",
+      "subject": "德绍工坊",
+      "predicate": "教学组织变化",
+      "object": "青年导师主持",
+      "statement": "迁至德绍后，部分毕业生以青年导师身份主持工坊。",
+      "locator": "1925迁校段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR031"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A032",
+      "subject": "德绍阶段",
+      "predicate": "毕业资格",
+      "object": "包豪斯文凭",
+      "statement": "学校获高等设计学院地位后颁发包豪斯文凭。",
+      "locator": "Hochschule与Diplom段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR032"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A033",
+      "subject": "梅耶时期理论课",
+      "predicate": "引入",
+      "object": "心理学与经营管理",
+      "statement": "梅耶时期理论教学扩及工程、心理与经营管理。",
+      "locator": "德绍实践教学段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR033"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A034",
+      "subject": "摄影课程",
+      "predicate": "成为独立班级",
+      "object": "1929年",
+      "statement": "1929年增设摄影班，不能把此前摄影活动等同正式系科。",
+      "locator": "1929 Fotografie-Klasse段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR034"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A035",
+      "subject": "柏林阶段",
+      "predicate": "课程组织",
+      "object": "系科制",
+      "statement": "柏林续办阶段采用建筑、室内、艺术、广告、摄影、纺织等系科表述。",
+      "locator": "柏林末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "理念与课程",
+      "period": "跨时期",
+      "source_ids": [
+        "S15"
+      ],
+      "relation_ids": [
+        "AR035"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A036",
+      "subject": "陶艺工坊",
+      "predicate": "所在地",
+      "object": "多恩堡",
+      "statement": "1920年在多恩堡设陶艺工坊。",
+      "locator": "1920条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR036"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A037",
+      "subject": "马尔克斯",
+      "predicate": "主持",
+      "object": "陶艺工坊",
+      "statement": "马尔克斯负责早期陶艺工坊。",
+      "locator": "1920条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR037"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A038",
+      "subject": "布劳耶",
+      "predicate": "主持",
+      "object": "木工工坊",
+      "statement": "1925年布劳耶以青年导师身份主持木工工坊。",
+      "locator": "1925条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR038"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A039",
+      "subject": "陶艺工坊",
+      "predicate": "迁校后状态",
+      "object": "未在德绍恢复",
+      "statement": "德绍没有重建原陶艺工坊。",
+      "locator": "1925条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR039"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A040",
+      "subject": "包豪斯有限公司",
+      "predicate": "成立用途",
+      "object": "产品商业转化",
+      "statement": "1925年11月成立公司经营工坊产品。",
+      "locator": "1925条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR040"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A041",
+      "subject": "室内装修部",
+      "predicate": "合并对象",
+      "object": "金属木工与壁画工坊",
+      "statement": "1929年三类工坊合并为室内装修部。",
+      "locator": "1929条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR041"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A042",
+      "subject": "室内装修部",
+      "predicate": "负责人",
+      "object": "阿尔弗雷德·阿恩特",
+      "statement": "1929年合并后的室内装修部由阿恩特主持。",
+      "locator": "1929条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR042"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A043",
+      "subject": "包豪斯壁纸",
+      "predicate": "进入市场",
+      "object": "1930年",
+      "statement": "1930年初壁纸进入市场。",
+      "locator": "1930条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR043"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A044",
+      "subject": "施莱默",
+      "predicate": "主持",
+      "object": "舞台部门",
+      "statement": "1923年施莱默接任舞台部门。",
+      "locator": "1923条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR044"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A045",
+      "subject": "三元芭蕾",
+      "predicate": "首演地点",
+      "object": "斯图加特",
+      "statement": "三元芭蕾1922年在斯图加特首演。",
+      "locator": "1922条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR045"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A046",
+      "subject": "赫伯特·拜耶",
+      "predicate": "主持",
+      "object": "印刷与广告工坊",
+      "statement": "1925年拜耶主持印刷与广告工坊。",
+      "locator": "1925条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR046"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A047",
+      "subject": "包豪斯丛书",
+      "predicate": "首批出版",
+      "object": "1925年",
+      "statement": "1925年6月起出版首批包豪斯丛书。",
+      "locator": "1925条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR047"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A048",
+      "subject": "包豪斯杂志",
+      "predicate": "创刊",
+      "object": "1926年",
+      "statement": "新校舍启用时推出包豪斯杂志第一期。",
+      "locator": "1926条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR048"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A049",
+      "subject": "瓦尔特·彼得汉斯",
+      "predicate": "建立",
+      "object": "摄影教学部门",
+      "statement": "1929年彼得汉斯组织摄影部门。",
+      "locator": "1929条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR049"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A050",
+      "subject": "舞台部门",
+      "predicate": "停止正式运作",
+      "object": "1929年",
+      "statement": "施莱默1929年离校，正式舞台部门随之终止。",
+      "locator": "1929条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "视觉与舞台",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR050"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A051",
+      "subject": "阿尔伯斯果盘",
+      "predicate": "设计者",
+      "object": "约瑟夫·阿尔伯斯",
+      "statement": "国博将果盘著录为阿尔伯斯1924年设计。",
+      "locator": "果盘展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR051"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A052",
+      "subject": "阿尔伯斯果盘",
+      "predicate": "制作场所",
+      "object": "金属工坊",
+      "statement": "馆方记述该果盘最初在包豪斯金属工坊制作。",
+      "locator": "果盘展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR052"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A053",
+      "subject": "B3俱乐部椅",
+      "predicate": "设计者",
+      "object": "布劳耶",
+      "statement": "国博将B3著录为布劳耶1925年设计。",
+      "locator": "俱乐部椅B3展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR053"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A054",
+      "subject": "B3俱乐部椅",
+      "predicate": "后来的名称",
+      "object": "瓦西里椅",
+      "statement": "瓦西里椅是B3后来更知名的称呼。",
+      "locator": "俱乐部椅B3展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR054"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A055",
+      "subject": "布劳耶木条椅",
+      "predicate": "设计参照",
+      "object": "荷兰风格派",
+      "statement": "馆方著录木条椅为1922—1924年并讨论风格派影响。",
+      "locator": "木条椅展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR055"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A056",
+      "subject": "巴塞罗那椅",
+      "predicate": "设计背景",
+      "object": "1929年巴塞罗那博览会",
+      "statement": "密斯为博览会设计该椅；不将其归为1930年后任校长期间的校内项目。",
+      "locator": "巴塞罗那椅展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR056"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A057",
+      "subject": "瓦根菲尔德立方餐具",
+      "predicate": "设计时间",
+      "object": "1935年",
+      "statement": "1935年玻璃收纳器设计属于离校后实践。",
+      "locator": "立方餐具展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR057"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A058",
+      "subject": "儿童造船积木",
+      "predicate": "设计者",
+      "object": "阿尔玛·西德霍夫-布舍尔",
+      "statement": "国博以阿尔玛·巴斯克译名著录1923年造船积木。",
+      "locator": "儿童造船积木展品说明",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "工坊与生产",
+      "period": "跨时期",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR058"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A059",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "学习于",
+      "object": "金属工坊",
+      "statement": "布兰特在莫霍利-纳吉主持的金属工坊学习。",
+      "locator": "人物正文第2—3段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR059"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A060",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "代理领导",
+      "object": "金属工坊",
+      "statement": "1928—1929年布兰特代理工坊领导。",
+      "locator": "标题与正文第3段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR060"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A061",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "合作伙伴",
+      "object": "欣·布雷登迪克",
+      "statement": "1928—1929年两人合作发展批量灯具。",
+      "locator": "人物正文工业合作段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR061"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A062",
+      "subject": "金属工坊",
+      "predicate": "工业合作",
+      "object": "Kandem公司",
+      "statement": "布兰特与布雷登迪克组织工坊和Kandem合作。",
+      "locator": "人物正文工业合作段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR062"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A063",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "设计",
+      "object": "咖啡与茶具组",
+      "statement": "条目图注明确茶具组设计于1924年。",
+      "locator": "Kaffee- und Teeservice图注",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR063"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A064",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "取得文凭",
+      "object": "1929年金属工坊文凭",
+      "statement": "条目记录1929年9月10日颁发第2号文凭。",
+      "locator": "人物正文与Diplom网络条目",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR064"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A065",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "创作媒介",
+      "object": "摄影与摄影蒙太奇",
+      "statement": "布兰特同时从事摄影和摄影蒙太奇。",
+      "locator": "人物正文末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR065"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A066",
+      "subject": "玛丽安娜·布兰特",
+      "predicate": "参与展览工作",
+      "object": "1953—1954年北京上海展览",
+      "statement": "条目记其参与在北京、上海举办的民主德国应用艺术展工作。",
+      "locator": "人物正文末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S18"
+      ],
+      "relation_ids": [
+        "AR066"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A067",
+      "subject": "贡塔·施托尔茨尔",
+      "predicate": "教学关系",
+      "object": "安妮·阿尔伯斯",
+      "statement": "MoMA展览册记两人在包豪斯具有师生与同事关系。",
+      "locator": "PDF第3页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR067"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A068",
+      "subject": "织物实验",
+      "predicate": "关注",
+      "object": "经纬组织结构",
+      "statement": "展览册强调织物结构而非仅以图像装饰为目标。",
+      "locator": "PDF第3页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR068"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A069",
+      "subject": "德绍纺织工坊",
+      "predicate": "使用",
+      "object": "工业织机",
+      "statement": "工坊采用工业织机并试验面向生产的新材料。",
+      "locator": "PDF第3页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR069"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A070",
+      "subject": "织物实验",
+      "predicate": "组合材料",
+      "object": "合成纤维与天然纤维",
+      "statement": "展览册举人造丝、玻璃纸、金属线与黄麻、亚麻组合。",
+      "locator": "PDF第3页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR070"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A071",
+      "subject": "织物实验",
+      "predicate": "应用领域",
+      "object": "家具与室内织物",
+      "statement": "展品用途涵盖钢管家具面料、墙面织物等。",
+      "locator": "PDF第5页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR071"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A072",
+      "subject": "安妮·阿尔伯斯",
+      "predicate": "设计",
+      "object": "1930年毕业墙面织物",
+      "statement": "毕业墙面织物结合玻璃纸、雪尼尔与棉。",
+      "locator": "PDF第5页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR072"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A073",
+      "subject": "1930年毕业墙面织物",
+      "predicate": "设计目标",
+      "object": "反光与吸声",
+      "statement": "册中记述反光与吸声功能目标，未提供本库实测。",
+      "locator": "PDF第5页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR073"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A074",
+      "subject": "贡塔·施托尔茨尔",
+      "predicate": "设计",
+      "object": "1924年壁挂",
+      "statement": "MoMA清单著录其1924年羊毛、丝、棉及金属线壁挂。",
+      "locator": "PDF第7页清单",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR074"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A075",
+      "subject": "安妮·阿尔伯斯",
+      "predicate": "设计",
+      "object": "1925年士麦那地毯图稿",
+      "statement": "MoMA清单记录1925年地毯设计图稿。",
+      "locator": "PDF第8页清单",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR075"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A076",
+      "subject": "安妮·阿尔伯斯",
+      "predicate": "延续教学与实践",
+      "object": "黑山学院",
+      "statement": "离校后阿尔伯斯在黑山学院延续织物研究。",
+      "locator": "PDF第5页",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "女性与织物",
+      "period": "跨时期",
+      "source_ids": [
+        "S19"
+      ],
+      "relation_ids": [
+        "AR076"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A077",
+      "subject": "索默菲尔德住宅",
+      "predicate": "设计合作",
+      "object": "格罗皮乌斯与阿道夫·梅耶",
+      "statement": "1921年条目讨论两人的住宅合作及多工坊参与。",
+      "locator": "1921条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "建筑与居住",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR077"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A078",
+      "subject": "霍恩住宅",
+      "predicate": "展示语境",
+      "object": "1923年包豪斯展览",
+      "statement": "霍恩住宅作为校方建造项目与工坊陈设相结合。",
+      "locator": "1923条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "建筑与居住",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR078"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A079",
+      "subject": "德绍校舍",
+      "predicate": "正式启用",
+      "object": "1926年12月4日",
+      "statement": "新校舍由格罗皮乌斯设计，工坊参与室内配置。",
+      "locator": "1926条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "建筑与居住",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR079"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A080",
+      "subject": "建筑系",
+      "predicate": "首任负责人",
+      "object": "汉斯·梅耶",
+      "statement": "1927年4月设立建筑系，由梅耶负责。",
+      "locator": "1927条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "建筑与居住",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR080"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A081",
+      "subject": "贝尔瑙工会学校",
+      "predicate": "工坊协同",
+      "object": "各工坊参与",
+      "statement": "1929年条目将工会学校记为梅耶时期各工坊共同参与的项目。",
+      "locator": "1929条",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "建筑与居住",
+      "period": "跨时期",
+      "source_ids": [
+        "S14"
+      ],
+      "relation_ids": [
+        "AR081"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A082",
+      "subject": "约瑟夫·阿尔伯斯",
+      "predicate": "任教",
+      "object": "黑山学院",
+      "statement": "阿尔伯斯在美国黑山学院传播教学方法。",
+      "locator": "美国传播段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "国际传播",
+      "period": "1933年后",
+      "source_ids": [
+        "S17"
+      ],
+      "relation_ids": [
+        "AR082"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A083",
+      "subject": "莫霍利-纳吉",
+      "predicate": "创办",
+      "object": "芝加哥新包豪斯",
+      "statement": "1937年在芝加哥创办新包豪斯。",
+      "locator": "New Bauhaus段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "国际传播",
+      "period": "1933年后",
+      "source_ids": [
+        "S17"
+      ],
+      "relation_ids": [
+        "AR083"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A084",
+      "subject": "芝加哥新包豪斯",
+      "predicate": "发展课程",
+      "object": "摄影教育",
+      "statement": "新包豪斯进一步提高摄影在教学中的比重。",
+      "locator": "New Bauhaus段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "国际传播",
+      "period": "1933年后",
+      "source_ids": [
+        "S17"
+      ],
+      "relation_ids": [
+        "AR084"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A085",
+      "subject": "格罗皮乌斯",
+      "predicate": "任教",
+      "object": "哈佛大学设计研究生院",
+      "statement": "格罗皮乌斯通过哈佛教学传播设计理念。",
+      "locator": "末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "国际传播",
+      "period": "1933年后",
+      "source_ids": [
+        "S17"
+      ],
+      "relation_ids": [
+        "AR085"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A086",
+      "subject": "密斯·凡·德·罗",
+      "predicate": "主持建筑教育",
+      "object": "阿莫学院",
+      "statement": "密斯主持芝加哥阿莫学院建筑教育。",
+      "locator": "末段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "国际传播",
+      "period": "1933年后",
+      "source_ids": [
+        "S17"
+      ],
+      "relation_ids": [
+        "AR086"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A087",
+      "subject": "黄作燊",
+      "predicate": "师从",
+      "object": "格罗皮乌斯",
+      "statement": "黄作燊在哈佛学习后回国推动现代建筑教育。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR087"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A088",
+      "subject": "理查德·鲍立克",
+      "predicate": "参与",
+      "object": "德绍校舍",
+      "statement": "鲍立克曾在格罗皮乌斯事务所参与校舍设计建设。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR088"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A089",
+      "subject": "圣约翰大学建筑系",
+      "predicate": "创办者",
+      "object": "黄作燊",
+      "statement": "该文将黄作燊列为圣约翰大学建筑系创办者。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR089"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A090",
+      "subject": "圣约翰大学建筑系",
+      "predicate": "教师",
+      "object": "理查德·鲍立克",
+      "statement": "鲍立克参与圣约翰建筑教育。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR090"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A091",
+      "subject": "罗维东",
+      "predicate": "师从",
+      "object": "密斯·凡·德·罗",
+      "statement": "罗维东在伊利诺理工学院学习密斯的教学。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR091"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A092",
+      "subject": "同济建筑教育",
+      "predicate": "开设课程",
+      "object": "密斯空间问题研究",
+      "statement": "罗维东1954年来校后开设空间问题课程。",
+      "locator": "第4.1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR092"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A093",
+      "subject": "同济建筑教育",
+      "predicate": "保留传统",
+      "object": "布扎教学传统",
+      "statement": "1952年初创基础课沿袭之江布扎体系，并非直接整体复制包豪斯。",
+      "locator": "第4.1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR093"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A094",
+      "subject": "冯纪忠",
+      "predicate": "提出",
+      "object": "空间组合设计原理",
+      "statement": "20世纪60年代冯纪忠以空间类型重组教学。",
+      "locator": "第4.1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR094"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A095",
+      "subject": "莫天伟",
+      "predicate": "提出",
+      "object": "基本设计",
+      "statement": "莫天伟以基本设计统合形态与空间方法。",
+      "locator": "第4.3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S10"
+      ],
+      "relation_ids": [
+        "AR095"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A096",
+      "subject": "2014年国博包豪斯藏品展",
+      "predicate": "举办地点",
+      "object": "中国国家博物馆",
+      "statement": "展期为2014年9月28日至11月8日。",
+      "locator": "展期与地点",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR096"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A097",
+      "subject": "2014年国博包豪斯藏品展",
+      "predicate": "藏品来源",
+      "object": "中国国际设计博物馆收藏",
+      "statement": "展览介绍说明作品来自落户中国美术学院的系统收藏。",
+      "locator": "展览简介",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S11"
+      ],
+      "relation_ids": [
+        "AR097"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A098",
+      "subject": "韦昊昱讲座纪要",
+      "predicate": "记录判断",
+      "object": "工作室模式的接受",
+      "statement": "纪要认为中国接受的重要对象是教学与工作室模式。",
+      "locator": "第二讲摘要",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S12"
+      ],
+      "relation_ids": [
+        "AR098"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A099",
+      "subject": "德意志制造联盟",
+      "predicate": "组织特征",
+      "object": "实业家建筑师艺术家合作",
+      "statement": "纪要将制造联盟作为德国设计教育改革背景。",
+      "locator": "第一讲摘要",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S12"
+      ],
+      "relation_ids": [
+        "AR099"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A100",
+      "subject": "乌尔姆设计学院",
+      "predicate": "办学时间",
+      "object": "1953—1968年",
+      "statement": "纪要将乌尔姆单列为战后设计教育机构。",
+      "locator": "第三讲摘要",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S12"
+      ],
+      "relation_ids": [
+        "AR100"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "A101",
+      "subject": "乌尔姆设计学院",
+      "predicate": "方法特征",
+      "object": "艺术工艺科技综合",
+      "statement": "纪要概括其科学理性与跨学科设计教学。",
+      "locator": "第三讲摘要",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照公开来源；待本人核验",
+      "theme": "中国接受",
+      "period": "1933年后",
+      "source_ids": [
+        "S12"
+      ],
+      "relation_ids": [
+        "AR101"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K001",
+      "subject": "童明研究",
+      "predicate": "讨论概念",
+      "object": "整体艺术",
+      "statement": "童明以整体艺术解释包豪斯的协作诉求。",
+      "locator": "下篇第4.1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR102"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K002",
+      "subject": "童明研究",
+      "predicate": "讨论概念",
+      "object": "标准化",
+      "statement": "童明讨论标准化与工业时代住房生产的关系。",
+      "locator": "下篇第4.1节第1项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR103"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K003",
+      "subject": "童明研究",
+      "predicate": "讨论概念",
+      "object": "合理性",
+      "statement": "童明将合理性与人的需求联系起来。",
+      "locator": "下篇第4.1节第2—3项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR104"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K004",
+      "subject": "童明研究",
+      "predicate": "强调方法",
+      "object": "形式生成",
+      "statement": "童明将对形式生成原因的关注置于风格模仿之前。",
+      "locator": "上篇第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR105"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K005",
+      "subject": "童明研究",
+      "predicate": "讨论场所",
+      "object": "工坊实验",
+      "statement": "童明讨论工坊向实验室及现代生产方法转换的目标。",
+      "locator": "下篇第4.1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR106"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K006",
+      "subject": "童明研究",
+      "predicate": "提示差异",
+      "object": "内部矛盾",
+      "statement": "童明不将包豪斯理解为完全一致的单一观念。",
+      "locator": "摘要及下篇第4节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01"
+      ],
+      "relation_ids": [
+        "AR107"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K007",
+      "subject": "梅耶设计方法",
+      "predicate": "组织原则",
+      "object": "共同设计",
+      "statement": "王家浩归纳梅耶不独自展开设计的原则。",
+      "locator": "第2节两项核心原则段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR108"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K008",
+      "subject": "梅耶设计方法",
+      "predicate": "组织原则",
+      "object": "持续分析",
+      "statement": "王家浩将持续分析归入梅耶的方法。",
+      "locator": "第2节两项核心原则段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR109"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K009",
+      "subject": "梅耶设计方法",
+      "predicate": "分析环节",
+      "object": "基地关系",
+      "statement": "作者概述的方法由基地及周边关系分析展开。",
+      "locator": "第2节四个阶段段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR110"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K010",
+      "subject": "梅耶设计方法",
+      "predicate": "分析环节",
+      "object": "空间类型",
+      "statement": "空间与尺度分析涉及相似空间的标准化。",
+      "locator": "第2节四个阶段段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR111"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K011",
+      "subject": "梅耶设计方法",
+      "predicate": "分析环节",
+      "object": "总体联系",
+      "statement": "作者将空间分组及连接纳入总体分析。",
+      "locator": "第2节四个阶段段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR112"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K012",
+      "subject": "梅耶设计方法",
+      "predicate": "分析环节",
+      "object": "建造细部",
+      "statement": "细部设计需结合经济与技术条件。",
+      "locator": "第2节四个阶段段",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR113"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K013",
+      "subject": "王家浩研究",
+      "predicate": "提示边界",
+      "object": "政治与社会条件",
+      "statement": "作者将合作与组织置于社会政治关系中讨论。",
+      "locator": "第2节及注释25",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02"
+      ],
+      "relation_ids": [
+        "AR114"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K014",
+      "subject": "中国接受史",
+      "predicate": "呈现现象",
+      "object": "译名变化",
+      "statement": "祝帅辨析包豪斯在中国传播中的译名差异。",
+      "locator": "印刷页119—122",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S03"
+      ],
+      "relation_ids": [
+        "AR115"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K015",
+      "subject": "中国接受史",
+      "predicate": "呈现路径",
+      "object": "建筑界译介",
+      "statement": "祝帅讨论建筑界在1979年以后引介中的作用。",
+      "locator": "印刷页119—123",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S03"
+      ],
+      "relation_ids": [
+        "AR116"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K016",
+      "subject": "祝帅研究",
+      "predicate": "区分对象",
+      "object": "历史与接受",
+      "statement": "第五章以在中国的研究与接受为对象。",
+      "locator": "印刷页113—114",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S03"
+      ],
+      "relation_ids": [
+        "AR117"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K017",
+      "subject": "王凯研究",
+      "predicate": "采用方法",
+      "object": "构造细节追问",
+      "statement": "作者以校舍女儿墙细节重新讨论建造语境。",
+      "locator": "摘要及第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S04"
+      ],
+      "relation_ids": [
+        "AR118"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K018",
+      "subject": "王凯研究",
+      "predicate": "采用证据",
+      "object": "过程图纸比较",
+      "statement": "作者通过过程草图与档案讨论设计推进。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S04"
+      ],
+      "relation_ids": [
+        "AR119"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K019",
+      "subject": "王凯研究",
+      "predicate": "提醒限制",
+      "object": "过程材料缺失",
+      "statement": "作者承认过程资料缺失造成的解释限制。",
+      "locator": "引言及第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S04"
+      ],
+      "relation_ids": [
+        "AR120"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K020",
+      "subject": "校舍比较研究",
+      "predicate": "比较内容",
+      "object": "室内色彩",
+      "statement": "李振宇和钱锋比较两校舍的室内色彩。",
+      "locator": "第2节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S05"
+      ],
+      "relation_ids": [
+        "AR121"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K021",
+      "subject": "校舍比较研究",
+      "predicate": "比较内容",
+      "object": "家具照明",
+      "statement": "作者通过桌椅与照明细节讨论实用思想。",
+      "locator": "第2节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S05"
+      ],
+      "relation_ids": [
+        "AR122"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K022",
+      "subject": "校舍比较研究",
+      "predicate": "比较内容",
+      "object": "结构呈现",
+      "statement": "作者比较相似结构在不同建筑中的表达。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S05"
+      ],
+      "relation_ids": [
+        "AR123"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K023",
+      "subject": "校舍比较研究",
+      "predicate": "比较内容",
+      "object": "开窗操作",
+      "statement": "作者比较玻璃钢窗的开启装置。",
+      "locator": "第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S05"
+      ],
+      "relation_ids": [
+        "AR124"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K024",
+      "subject": "战后住宅研究",
+      "predicate": "评价议题",
+      "object": "使用适应性",
+      "statement": "张洁和翟宇琦讨论战后住宅对适应性的关注。",
+      "locator": "第1节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S06"
+      ],
+      "relation_ids": [
+        "AR125"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K025",
+      "subject": "战后住宅研究",
+      "predicate": "评价议题",
+      "object": "室内外联系",
+      "statement": "作者讨论社会住宅的室内外及私密等级关系。",
+      "locator": "摘要及第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S06"
+      ],
+      "relation_ids": [
+        "AR126"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K026",
+      "subject": "战后住宅研究",
+      "predicate": "评价议题",
+      "object": "邻里交往",
+      "statement": "作者将社交空间品质纳入住宅评价。",
+      "locator": "第1节及第3节",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S06"
+      ],
+      "relation_ids": [
+        "AR127"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K027",
+      "subject": "中国住宅研究",
+      "predicate": "指出因素",
+      "object": "家庭结构",
+      "statement": "周燕珉和李佳婧讨论家庭结构与户型的关系。",
+      "locator": "公开下篇趋势展望第1项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S07"
+      ],
+      "relation_ids": [
+        "AR128"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K028",
+      "subject": "中国住宅研究",
+      "predicate": "指出因素",
+      "object": "起居活动",
+      "statement": "作者讨论起居活动变化及可移动家具。",
+      "locator": "公开下篇趋势展望第2项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S07"
+      ],
+      "relation_ids": [
+        "AR129"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K029",
+      "subject": "中国住宅研究",
+      "predicate": "指出因素",
+      "object": "居家工作",
+      "statement": "作者讨论多人居家工作学习的空间需求。",
+      "locator": "公开下篇趋势展望第4项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S07"
+      ],
+      "relation_ids": [
+        "AR130"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K030",
+      "subject": "中国住宅研究",
+      "predicate": "提出考虑",
+      "object": "收纳设备统筹",
+      "statement": "作者认为全装修有助于统筹收纳与家电位置。",
+      "locator": "公开下篇商品住宅优化期",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S07"
+      ],
+      "relation_ids": [
+        "AR131"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K031",
+      "subject": "苏丹研究",
+      "predicate": "分析对象",
+      "object": "悬臂椅",
+      "statement": "文章比较斯塔姆与布劳耶的悬臂椅。",
+      "locator": "印刷页68—69",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S08"
+      ],
+      "relation_ids": [
+        "AR132"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K032",
+      "subject": "悬臂椅",
+      "predicate": "讨论维度",
+      "object": "结构创新",
+      "statement": "苏丹从结构与材料性能理解悬臂椅实验。",
+      "locator": "印刷页69",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S08"
+      ],
+      "relation_ids": [
+        "AR133"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K033",
+      "subject": "布劳耶家具实验",
+      "predicate": "讨论维度",
+      "object": "材料触感",
+      "statement": "苏丹讨论金属触觉及自然材料结合的问题。",
+      "locator": "印刷页69",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S08"
+      ],
+      "relation_ids": [
+        "AR134"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K034",
+      "subject": "苏丹研究",
+      "predicate": "提示问题",
+      "object": "简化人物史",
+      "statement": "作者批评只用少数名人概括复杂设计史。",
+      "locator": "印刷页68",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S08"
+      ],
+      "relation_ids": [
+        "AR135"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K035",
+      "subject": "大师住宅",
+      "predicate": "设计者",
+      "object": "格罗皮乌斯",
+      "statement": "有方将大师住宅列为格罗皮乌斯设计项目。",
+      "locator": "第03项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR136"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K036",
+      "subject": "大师住宅",
+      "predicate": "包含使用",
+      "object": "居住与工作室",
+      "statement": "项目介绍同时提及居住和私人工作室。",
+      "locator": "第03项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR137"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K037",
+      "subject": "大师住宅",
+      "predicate": "室内差异",
+      "object": "家具与色彩",
+      "statement": "介绍记录布劳耶家具以及克利、康定斯基的色彩处理。",
+      "locator": "第03项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR138"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K038",
+      "subject": "托尔滕排屋",
+      "predicate": "设计者",
+      "object": "格罗皮乌斯",
+      "statement": "有方将住区列为格罗皮乌斯项目。",
+      "locator": "第06项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR139"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K039",
+      "subject": "托尔滕排屋",
+      "predicate": "组织施工",
+      "object": "现场生产线",
+      "statement": "项目介绍记录专业队伍、多栋并行及现场构件运输。",
+      "locator": "第06项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR140"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K040",
+      "subject": "托尔滕排屋",
+      "predicate": "关联生活",
+      "object": "家庭菜园",
+      "statement": "项目介绍记录住宅配套菜园。",
+      "locator": "第06项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR141"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K041",
+      "subject": "合作社大楼",
+      "predicate": "空间作用",
+      "object": "住区中心",
+      "statement": "有方从位置、高度与作用说明其中心地位。",
+      "locator": "第07项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR142"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K042",
+      "subject": "外廊住宅",
+      "predicate": "设计实施",
+      "object": "建筑部门集体项目",
+      "statement": "有方正文将其说明为包豪斯建筑部门集体规划项目。",
+      "locator": "第08项正文；不采图注并列人名作共同设计结论",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR143"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K043",
+      "subject": "外廊住宅",
+      "predicate": "设计领导",
+      "object": "汉内斯迈耶",
+      "statement": "有方第08项正文明确迈耶的领导角色。",
+      "locator": "第08项正文",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR144"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K044",
+      "subject": "外廊住宅",
+      "predicate": "空间特征",
+      "object": "阳台通道",
+      "statement": "有方介绍该组住宅的阳台通道及公共空间。",
+      "locator": "第08项",
+      "epistemic_status": "来源明示",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S09"
+      ],
+      "relation_ids": [
+        "AR145"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "来源明示不等于一手事实或已验证成效"
+    },
+    {
+      "id": "K045",
+      "subject": "整体设计",
+      "predicate": "本文判断",
+      "object": "跨尺度联系",
+      "statement": "本文将整体设计理解为建筑、室内、家具和室外使用之间的联系。",
+      "locator": "S01下篇4.1；S09第03、06项",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR146"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K046",
+      "subject": "标准化",
+      "predicate": "本文区分",
+      "object": "可负担性",
+      "statement": "可复制的生产方法不能单独证明家庭支付能力提高。",
+      "locator": "S01下篇4.1；S09第06项；住户账目未取得",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S01",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR147"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K047",
+      "subject": "家具与色彩",
+      "predicate": "本文关联",
+      "object": "身体使用",
+      "statement": "本文将家具、色彩的讨论从视觉统一推进到身体使用条件。",
+      "locator": "S08印刷页69；S09第03项",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR148"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K048",
+      "subject": "外廊住宅",
+      "predicate": "本文参照",
+      "object": "共同设计",
+      "statement": "本文以梅耶方法作理解集体住宅设计的参照；不声称重建项目完整过程。",
+      "locator": "S02第2节；S09第08项",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR149"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K049",
+      "subject": "阳台通道",
+      "predicate": "本文追问",
+      "object": "公共空间使用",
+      "statement": "公共通道存在不能直接证明邻里交往成功。",
+      "locator": "S06第1节；S09第08项",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S06",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR150"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K050",
+      "subject": "历史解释",
+      "predicate": "本文要求",
+      "object": "辨认传播语境",
+      "statement": "本文区分中国接受中的评价与德绍原始设计事实。",
+      "locator": "S03第五章；S05第4节",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "relation_ids": [
+        "AR151"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K051",
+      "subject": "项目评价",
+      "predicate": "本文要求",
+      "object": "区分原建与重建",
+      "statement": "本文区分原建、后续改变和当代展示的证据身份。",
+      "locator": "S04第2—3节；S09第04项",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S04",
+        "S09"
+      ],
+      "relation_ids": [
+        "AR152"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    },
+    {
+      "id": "K052",
+      "subject": "环境设计研究",
+      "predicate": "本文借鉴",
+      "object": "需求持续校核",
+      "statement": "本文主张以家庭活动变化持续校核空间方案；不推断直接影响。",
+      "locator": "S02第2节；S07公开下篇趋势展望",
+      "epistemic_status": "本文分析",
+      "review_status": "AI已对照中文来源；待本人核验",
+      "theme": "德绍住宅专题",
+      "period": "专题研究",
+      "source_ids": [
+        "S02",
+        "S07"
+      ],
+      "relation_ids": [
+        "AR153"
+      ],
+      "evidence_kind": "已登记释义及定位；未在本系统重新抓取原文",
+      "source_independence": "尚需按作品及引证链判断；数量不等于独立证据",
+      "inference_boundary": "研究解释，不自动升级为历史事实"
+    }
+  ],
+  "relations": [
+    {
+      "id": "AR001",
+      "subject_id": "N040",
+      "predicate": "经历阶段",
+      "object_id": "N205",
+      "knowledge_id": "A001",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR002",
+      "subject_id": "N040",
+      "predicate": "经历阶段",
+      "object_id": "N112",
+      "knowledge_id": "A002",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR003",
+      "subject_id": "N040",
+      "predicate": "经历阶段",
+      "object_id": "N135",
+      "knowledge_id": "A003",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR004",
+      "subject_id": "N205",
+      "predicate": "创校校长",
+      "object_id": "N138",
+      "knowledge_id": "A004",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR005",
+      "subject_id": "N112",
+      "predicate": "举办主体",
+      "object_id": "N108",
+      "knowledge_id": "A005",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR006",
+      "subject_id": "N112",
+      "predicate": "第二任校长",
+      "object_id": "N144",
+      "knowledge_id": "A006",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR007",
+      "subject_id": "N135",
+      "predicate": "末任校长",
+      "object_id": "N081",
+      "knowledge_id": "A007",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR008",
+      "subject_id": "N135",
+      "predicate": "办学性质",
+      "object_id": "N155",
+      "knowledge_id": "A008",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR009",
+      "subject_id": "N106",
+      "predicate": "通过机关",
+      "object_id": "N109",
+      "knowledge_id": "A009",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR010",
+      "subject_id": "N134",
+      "predicate": "遭查封",
+      "object_id": "N014",
+      "knowledge_id": "A010",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR011",
+      "subject_id": "N040",
+      "predicate": "教师决定解散",
+      "object_id": "N015",
+      "knowledge_id": "A011",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR012",
+      "subject_id": "N110",
+      "predicate": "修复与再利用",
+      "object_id": "N019",
+      "knowledge_id": "A012",
+      "source_ids": "S13",
+      "epistemic_status": "来源明示",
+      "theme": "校史与制度",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR013",
+      "subject_id": "N043",
+      "predicate": "封面作者",
+      "object_id": "N180",
+      "knowledge_id": "A013",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR014",
+      "subject_id": "N043",
+      "predicate": "封面图像",
+      "object_id": "N070",
+      "knowledge_id": "A014",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR015",
+      "subject_id": "N205",
+      "predicate": "教学重心",
+      "object_id": "N169",
+      "knowledge_id": "A015",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR016",
+      "subject_id": "N138",
+      "predicate": "推进纲领",
+      "object_id": "N170",
+      "knowledge_id": "A016",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR017",
+      "subject_id": "N107",
+      "predicate": "开发对象",
+      "object_id": "N086",
+      "knowledge_id": "A017",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR018",
+      "subject_id": "N144",
+      "predicate": "强调",
+      "object_id": "N068",
+      "knowledge_id": "A018",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR019",
+      "subject_id": "N081",
+      "predicate": "强化",
+      "object_id": "N097",
+      "knowledge_id": "A019",
+      "source_ids": "S16",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR020",
+      "subject_id": "N030",
+      "predicate": "建立",
+      "object_id": "N202",
+      "knowledge_id": "A020",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR021",
+      "subject_id": "N202",
+      "predicate": "伊顿训练内容",
+      "object_id": "N083",
+      "knowledge_id": "A021",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR022",
+      "subject_id": "N034",
+      "predicate": "教授",
+      "object_id": "N060",
+      "knowledge_id": "A022",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR023",
+      "subject_id": "N096",
+      "predicate": "教授",
+      "object_id": "N039",
+      "knowledge_id": "A023",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR024",
+      "subject_id": "N176",
+      "predicate": "发展",
+      "object_id": "N131",
+      "knowledge_id": "A024",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR025",
+      "subject_id": "N162",
+      "predicate": "强调",
+      "object_id": "N062",
+      "knowledge_id": "A025",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR026",
+      "subject_id": "N099",
+      "predicate": "设立于",
+      "object_id": "N008",
+      "knowledge_id": "A026",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR027",
+      "subject_id": "N140",
+      "predicate": "形成时间",
+      "object_id": "N001",
+      "knowledge_id": "A027",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR028",
+      "subject_id": "N202",
+      "predicate": "进入工坊的条件",
+      "object_id": "N065",
+      "knowledge_id": "A028",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR029",
+      "subject_id": "N204",
+      "predicate": "双导师之一",
+      "object_id": "N103",
+      "knowledge_id": "A029",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR030",
+      "subject_id": "N204",
+      "predicate": "双导师之一",
+      "object_id": "N090",
+      "knowledge_id": "A030",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR031",
+      "subject_id": "N107",
+      "predicate": "教学组织变化",
+      "object_id": "N199",
+      "knowledge_id": "A031",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR032",
+      "subject_id": "N112",
+      "predicate": "毕业资格",
+      "object_id": "N044",
+      "knowledge_id": "A032",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR033",
+      "subject_id": "N141",
+      "predicate": "引入",
+      "object_id": "N113",
+      "knowledge_id": "A033",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR034",
+      "subject_id": "N122",
+      "predicate": "成为独立班级",
+      "object_id": "N009",
+      "knowledge_id": "A034",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR035",
+      "subject_id": "N135",
+      "predicate": "课程组织",
+      "object_id": "N160",
+      "knowledge_id": "A035",
+      "source_ids": "S15",
+      "epistemic_status": "来源明示",
+      "theme": "理念与课程",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR036",
+      "subject_id": "N196",
+      "predicate": "所在地",
+      "object_id": "N067",
+      "knowledge_id": "A036",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR037",
+      "subject_id": "N203",
+      "predicate": "主持",
+      "object_id": "N196",
+      "knowledge_id": "A037",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR038",
+      "subject_id": "N092",
+      "predicate": "主持",
+      "object_id": "N129",
+      "knowledge_id": "A038",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR039",
+      "subject_id": "N196",
+      "predicate": "迁校后状态",
+      "object_id": "N130",
+      "knowledge_id": "A039",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR040",
+      "subject_id": "N045",
+      "predicate": "成立用途",
+      "object_id": "N029",
+      "knowledge_id": "A040",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR041",
+      "subject_id": "N075",
+      "predicate": "合并对象",
+      "object_id": "N190",
+      "knowledge_id": "A041",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR042",
+      "subject_id": "N075",
+      "predicate": "负责人",
+      "object_id": "N193",
+      "knowledge_id": "A042",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR043",
+      "subject_id": "N042",
+      "predicate": "进入市场",
+      "object_id": "N012",
+      "knowledge_id": "A043",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR044",
+      "subject_id": "N128",
+      "predicate": "主持",
+      "object_id": "N168",
+      "knowledge_id": "A044",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR045",
+      "subject_id": "N023",
+      "predicate": "首演地点",
+      "object_id": "N127",
+      "knowledge_id": "A045",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR046",
+      "subject_id": "N181",
+      "predicate": "主持",
+      "object_id": "N048",
+      "knowledge_id": "A046",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR047",
+      "subject_id": "N041",
+      "predicate": "首批出版",
+      "object_id": "N004",
+      "knowledge_id": "A047",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR048",
+      "subject_id": "N046",
+      "predicate": "创刊",
+      "object_id": "N006",
+      "knowledge_id": "A048",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR049",
+      "subject_id": "N151",
+      "predicate": "建立",
+      "object_id": "N120",
+      "knowledge_id": "A049",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR050",
+      "subject_id": "N168",
+      "predicate": "停止正式运作",
+      "object_id": "N009",
+      "knowledge_id": "A050",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "视觉与舞台",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR051",
+      "subject_id": "N192",
+      "predicate": "设计者",
+      "object_id": "N162",
+      "knowledge_id": "A051",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR052",
+      "subject_id": "N192",
+      "predicate": "制作场所",
+      "object_id": "N189",
+      "knowledge_id": "A052",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR053",
+      "subject_id": "N021",
+      "predicate": "设计者",
+      "object_id": "N092",
+      "knowledge_id": "A053",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR054",
+      "subject_id": "N021",
+      "predicate": "后来的名称",
+      "object_id": "N153",
+      "knowledge_id": "A054",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR055",
+      "subject_id": "N094",
+      "predicate": "设计参照",
+      "object_id": "N174",
+      "knowledge_id": "A055",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR056",
+      "subject_id": "N091",
+      "predicate": "设计背景",
+      "object_id": "N010",
+      "knowledge_id": "A056",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR057",
+      "subject_id": "N152",
+      "predicate": "设计时间",
+      "object_id": "N016",
+      "knowledge_id": "A057",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR058",
+      "subject_id": "N033",
+      "predicate": "设计者",
+      "object_id": "N194",
+      "knowledge_id": "A058",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "工坊与生产",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR059",
+      "subject_id": "N147",
+      "predicate": "学习于",
+      "object_id": "N189",
+      "knowledge_id": "A059",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR060",
+      "subject_id": "N147",
+      "predicate": "代理领导",
+      "object_id": "N189",
+      "knowledge_id": "A060",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR061",
+      "subject_id": "N147",
+      "predicate": "合作伙伴",
+      "object_id": "N143",
+      "knowledge_id": "A061",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR062",
+      "subject_id": "N189",
+      "predicate": "工业合作",
+      "object_id": "N022",
+      "knowledge_id": "A062",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR063",
+      "subject_id": "N147",
+      "predicate": "设计",
+      "object_id": "N058",
+      "knowledge_id": "A063",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR064",
+      "subject_id": "N147",
+      "predicate": "取得文凭",
+      "object_id": "N011",
+      "knowledge_id": "A064",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR065",
+      "subject_id": "N147",
+      "predicate": "创作媒介",
+      "object_id": "N119",
+      "knowledge_id": "A065",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR066",
+      "subject_id": "N147",
+      "predicate": "参与展览工作",
+      "object_id": "N017",
+      "knowledge_id": "A066",
+      "source_ids": "S18",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR067",
+      "subject_id": "N179",
+      "predicate": "教学关系",
+      "object_id": "N071",
+      "knowledge_id": "A067",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR068",
+      "subject_id": "N163",
+      "predicate": "关注",
+      "object_id": "N164",
+      "knowledge_id": "A068",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR069",
+      "subject_id": "N111",
+      "predicate": "使用",
+      "object_id": "N087",
+      "knowledge_id": "A069",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR070",
+      "subject_id": "N163",
+      "predicate": "组合材料",
+      "object_id": "N055",
+      "knowledge_id": "A070",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR071",
+      "subject_id": "N163",
+      "predicate": "应用领域",
+      "object_id": "N076",
+      "knowledge_id": "A071",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR072",
+      "subject_id": "N071",
+      "predicate": "设计",
+      "object_id": "N013",
+      "knowledge_id": "A072",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR073",
+      "subject_id": "N013",
+      "predicate": "设计目标",
+      "object_id": "N051",
+      "knowledge_id": "A073",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR074",
+      "subject_id": "N179",
+      "predicate": "设计",
+      "object_id": "N003",
+      "knowledge_id": "A074",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR075",
+      "subject_id": "N071",
+      "predicate": "设计",
+      "object_id": "N005",
+      "knowledge_id": "A075",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR076",
+      "subject_id": "N071",
+      "predicate": "延续教学与实践",
+      "object_id": "N207",
+      "knowledge_id": "A076",
+      "source_ids": "S19",
+      "epistemic_status": "来源明示",
+      "theme": "女性与织物",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR077",
+      "subject_id": "N161",
+      "predicate": "设计合作",
+      "object_id": "N139",
+      "knowledge_id": "A077",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "建筑与居住",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR078",
+      "subject_id": "N198",
+      "predicate": "展示语境",
+      "object_id": "N002",
+      "knowledge_id": "A078",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "建筑与居住",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR079",
+      "subject_id": "N110",
+      "predicate": "正式启用",
+      "object_id": "N007",
+      "knowledge_id": "A079",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "建筑与居住",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR080",
+      "subject_id": "N099",
+      "predicate": "首任负责人",
+      "object_id": "N144",
+      "knowledge_id": "A080",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "建筑与居住",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR081",
+      "subject_id": "N178",
+      "predicate": "工坊协同",
+      "object_id": "N053",
+      "knowledge_id": "A081",
+      "source_ids": "S14",
+      "epistemic_status": "来源明示",
+      "theme": "建筑与居住",
+      "period": "跨时期"
+    },
+    {
+      "id": "AR082",
+      "subject_id": "N162",
+      "predicate": "任教",
+      "object_id": "N207",
+      "knowledge_id": "A082",
+      "source_ids": "S17",
+      "epistemic_status": "来源明示",
+      "theme": "国际传播",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR083",
+      "subject_id": "N176",
+      "predicate": "创办",
+      "object_id": "N172",
+      "knowledge_id": "A083",
+      "source_ids": "S17",
+      "epistemic_status": "来源明示",
+      "theme": "国际传播",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR084",
+      "subject_id": "N172",
+      "predicate": "发展课程",
+      "object_id": "N121",
+      "knowledge_id": "A084",
+      "source_ids": "S17",
+      "epistemic_status": "来源明示",
+      "theme": "国际传播",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR085",
+      "subject_id": "N138",
+      "predicate": "任教",
+      "object_id": "N059",
+      "knowledge_id": "A085",
+      "source_ids": "S17",
+      "epistemic_status": "来源明示",
+      "theme": "国际传播",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR086",
+      "subject_id": "N081",
+      "predicate": "主持建筑教育",
+      "object_id": "N195",
+      "knowledge_id": "A086",
+      "source_ids": "S17",
+      "epistemic_status": "来源明示",
+      "theme": "国际传播",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR087",
+      "subject_id": "N206",
+      "predicate": "师从",
+      "object_id": "N138",
+      "knowledge_id": "A087",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR088",
+      "subject_id": "N150",
+      "predicate": "参与",
+      "object_id": "N110",
+      "knowledge_id": "A088",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR089",
+      "subject_id": "N061",
+      "predicate": "创办者",
+      "object_id": "N206",
+      "knowledge_id": "A089",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR090",
+      "subject_id": "N061",
+      "predicate": "教师",
+      "object_id": "N150",
+      "knowledge_id": "A090",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR091",
+      "subject_id": "N167",
+      "predicate": "师从",
+      "object_id": "N081",
+      "knowledge_id": "A091",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR092",
+      "subject_id": "N057",
+      "predicate": "开设课程",
+      "object_id": "N082",
+      "knowledge_id": "A092",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR093",
+      "subject_id": "N057",
+      "predicate": "保留传统",
+      "object_id": "N095",
+      "knowledge_id": "A093",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR094",
+      "subject_id": "N038",
+      "predicate": "提出",
+      "object_id": "N157",
+      "knowledge_id": "A094",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR095",
+      "subject_id": "N175",
+      "predicate": "提出",
+      "object_id": "N064",
+      "knowledge_id": "A095",
+      "source_ids": "S10",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR096",
+      "subject_id": "N020",
+      "predicate": "举办地点",
+      "object_id": "N025",
+      "knowledge_id": "A096",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR097",
+      "subject_id": "N020",
+      "predicate": "藏品来源",
+      "object_id": "N026",
+      "knowledge_id": "A097",
+      "source_ids": "S11",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR098",
+      "subject_id": "N200",
+      "predicate": "记录判断",
+      "object_id": "N088",
+      "knowledge_id": "A098",
+      "source_ids": "S12",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR099",
+      "subject_id": "N105",
+      "predicate": "组织特征",
+      "object_id": "N072",
+      "knowledge_id": "A099",
+      "source_ids": "S12",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR100",
+      "subject_id": "N028",
+      "predicate": "办学时间",
+      "object_id": "N018",
+      "knowledge_id": "A100",
+      "source_ids": "S12",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR101",
+      "subject_id": "N028",
+      "predicate": "方法特征",
+      "object_id": "N171",
+      "knowledge_id": "A101",
+      "source_ids": "S12",
+      "epistemic_status": "来源明示",
+      "theme": "中国接受",
+      "period": "1933年后"
+    },
+    {
+      "id": "AR102",
+      "subject_id": "N158",
+      "predicate": "讨论概念",
+      "object_id": "N125",
+      "knowledge_id": "K001",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR103",
+      "subject_id": "N158",
+      "predicate": "讨论概念",
+      "object_id": "N136",
+      "knowledge_id": "K002",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR104",
+      "subject_id": "N158",
+      "predicate": "讨论概念",
+      "object_id": "N056",
+      "knowledge_id": "K003",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR105",
+      "subject_id": "N158",
+      "predicate": "强调方法",
+      "object_id": "N104",
+      "knowledge_id": "K004",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR106",
+      "subject_id": "N158",
+      "predicate": "讨论场所",
+      "object_id": "N089",
+      "knowledge_id": "K005",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR107",
+      "subject_id": "N158",
+      "predicate": "提示差异",
+      "object_id": "N037",
+      "knowledge_id": "K006",
+      "source_ids": "S01",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR108",
+      "subject_id": "N142",
+      "predicate": "组织原则",
+      "object_id": "N036",
+      "knowledge_id": "K007",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR109",
+      "subject_id": "N142",
+      "predicate": "组织原则",
+      "object_id": "N118",
+      "knowledge_id": "K008",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR110",
+      "subject_id": "N142",
+      "predicate": "分析环节",
+      "object_id": "N063",
+      "knowledge_id": "K009",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR111",
+      "subject_id": "N142",
+      "predicate": "分析环节",
+      "object_id": "N156",
+      "knowledge_id": "K010",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR112",
+      "subject_id": "N142",
+      "predicate": "分析环节",
+      "object_id": "N114",
+      "knowledge_id": "K011",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR113",
+      "subject_id": "N142",
+      "predicate": "分析环节",
+      "object_id": "N101",
+      "knowledge_id": "K012",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR114",
+      "subject_id": "N146",
+      "predicate": "提示边界",
+      "object_id": "N124",
+      "knowledge_id": "K013",
+      "source_ids": "S02",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR115",
+      "subject_id": "N027",
+      "predicate": "呈现现象",
+      "object_id": "N177",
+      "knowledge_id": "K014",
+      "source_ids": "S03",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR116",
+      "subject_id": "N027",
+      "predicate": "呈现路径",
+      "object_id": "N098",
+      "knowledge_id": "K015",
+      "source_ids": "S03",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR117",
+      "subject_id": "N154",
+      "predicate": "区分对象",
+      "object_id": "N049",
+      "knowledge_id": "K016",
+      "source_ids": "S03",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR118",
+      "subject_id": "N145",
+      "predicate": "采用方法",
+      "object_id": "N133",
+      "knowledge_id": "K017",
+      "source_ids": "S04",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR119",
+      "subject_id": "N145",
+      "predicate": "采用证据",
+      "object_id": "N186",
+      "knowledge_id": "K018",
+      "source_ids": "S04",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR120",
+      "subject_id": "N145",
+      "predicate": "提醒限制",
+      "object_id": "N187",
+      "knowledge_id": "K019",
+      "source_ids": "S04",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR121",
+      "subject_id": "N137",
+      "predicate": "比较内容",
+      "object_id": "N074",
+      "knowledge_id": "K020",
+      "source_ids": "S05",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR122",
+      "subject_id": "N137",
+      "predicate": "比较内容",
+      "object_id": "N078",
+      "knowledge_id": "K021",
+      "source_ids": "S05",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR123",
+      "subject_id": "N137",
+      "predicate": "比较内容",
+      "object_id": "N166",
+      "knowledge_id": "K022",
+      "source_ids": "S05",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR124",
+      "subject_id": "N137",
+      "predicate": "比较内容",
+      "object_id": "N102",
+      "knowledge_id": "K023",
+      "source_ids": "S05",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR125",
+      "subject_id": "N116",
+      "predicate": "评价议题",
+      "object_id": "N032",
+      "knowledge_id": "K024",
+      "source_ids": "S06",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR126",
+      "subject_id": "N116",
+      "predicate": "评价议题",
+      "object_id": "N073",
+      "knowledge_id": "K025",
+      "source_ids": "S06",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR127",
+      "subject_id": "N116",
+      "predicate": "评价议题",
+      "object_id": "N188",
+      "knowledge_id": "K026",
+      "source_ids": "S06",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR128",
+      "subject_id": "N024",
+      "predicate": "指出因素",
+      "object_id": "N079",
+      "knowledge_id": "K027",
+      "source_ids": "S07",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR129",
+      "subject_id": "N024",
+      "predicate": "指出因素",
+      "object_id": "N182",
+      "knowledge_id": "K028",
+      "source_ids": "S07",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR130",
+      "subject_id": "N024",
+      "predicate": "指出因素",
+      "object_id": "N085",
+      "knowledge_id": "K029",
+      "source_ids": "S07",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR131",
+      "subject_id": "N024",
+      "predicate": "提出考虑",
+      "object_id": "N123",
+      "knowledge_id": "K030",
+      "source_ids": "S07",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR132",
+      "subject_id": "N173",
+      "predicate": "分析对象",
+      "object_id": "N115",
+      "knowledge_id": "K031",
+      "source_ids": "S08",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR133",
+      "subject_id": "N115",
+      "predicate": "讨论维度",
+      "object_id": "N165",
+      "knowledge_id": "K032",
+      "source_ids": "S08",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR134",
+      "subject_id": "N093",
+      "predicate": "讨论维度",
+      "object_id": "N132",
+      "knowledge_id": "K033",
+      "source_ids": "S08",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR135",
+      "subject_id": "N173",
+      "predicate": "提示问题",
+      "object_id": "N159",
+      "knowledge_id": "K034",
+      "source_ids": "S08",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR136",
+      "subject_id": "N069",
+      "predicate": "设计者",
+      "object_id": "N138",
+      "knowledge_id": "K035",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR137",
+      "subject_id": "N069",
+      "predicate": "包含使用",
+      "object_id": "N084",
+      "knowledge_id": "K036",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR138",
+      "subject_id": "N069",
+      "predicate": "室内差异",
+      "object_id": "N077",
+      "knowledge_id": "K037",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR139",
+      "subject_id": "N117",
+      "predicate": "设计者",
+      "object_id": "N138",
+      "knowledge_id": "K038",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR140",
+      "subject_id": "N117",
+      "predicate": "组织施工",
+      "object_id": "N149",
+      "knowledge_id": "K039",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR141",
+      "subject_id": "N117",
+      "predicate": "关联生活",
+      "object_id": "N080",
+      "knowledge_id": "K040",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR142",
+      "subject_id": "N054",
+      "predicate": "空间作用",
+      "object_id": "N031",
+      "knowledge_id": "K041",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR143",
+      "subject_id": "N066",
+      "predicate": "设计实施",
+      "object_id": "N100",
+      "knowledge_id": "K042",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR144",
+      "subject_id": "N066",
+      "predicate": "设计领导",
+      "object_id": "N144",
+      "knowledge_id": "K043",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR145",
+      "subject_id": "N066",
+      "predicate": "空间特征",
+      "object_id": "N191",
+      "knowledge_id": "K044",
+      "source_ids": "S09",
+      "epistemic_status": "来源明示",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR146",
+      "subject_id": "N126",
+      "predicate": "本文判断",
+      "object_id": "N183",
+      "knowledge_id": "K045",
+      "source_ids": "S01;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR147",
+      "subject_id": "N136",
+      "predicate": "本文区分",
+      "object_id": "N052",
+      "knowledge_id": "K046",
+      "source_ids": "S01;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR148",
+      "subject_id": "N077",
+      "predicate": "本文关联",
+      "object_id": "N184",
+      "knowledge_id": "K047",
+      "source_ids": "S08;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR149",
+      "subject_id": "N066",
+      "predicate": "本文参照",
+      "object_id": "N036",
+      "knowledge_id": "K048",
+      "source_ids": "S02;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR150",
+      "subject_id": "N191",
+      "predicate": "本文追问",
+      "object_id": "N035",
+      "knowledge_id": "K049",
+      "source_ids": "S06;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR151",
+      "subject_id": "N050",
+      "predicate": "本文要求",
+      "object_id": "N185",
+      "knowledge_id": "K050",
+      "source_ids": "S03;S05",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR152",
+      "subject_id": "N201",
+      "predicate": "本文要求",
+      "object_id": "N047",
+      "knowledge_id": "K051",
+      "source_ids": "S04;S09",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    },
+    {
+      "id": "AR153",
+      "subject_id": "N148",
+      "predicate": "本文借鉴",
+      "object_id": "N197",
+      "knowledge_id": "K052",
+      "source_ids": "S02;S07",
+      "epistemic_status": "本文分析",
+      "theme": "德绍住宅专题",
+      "period": "专题研究"
+    }
+  ],
+  "entities": [
+    {
+      "id": "N001",
+      "label": "1922年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N002",
+      "label": "1923年包豪斯展览",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N003",
+      "label": "1924年壁挂",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N004",
+      "label": "1925年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N005",
+      "label": "1925年士麦那地毯图稿",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N006",
+      "label": "1926年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N007",
+      "label": "1926年12月4日",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N008",
+      "label": "1927年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N009",
+      "label": "1929年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N010",
+      "label": "1929年巴塞罗那博览会",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N011",
+      "label": "1929年金属工坊文凭",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N012",
+      "label": "1930年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N013",
+      "label": "1930年毕业墙面织物",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N014",
+      "label": "1933年4月11日",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N015",
+      "label": "1933年7月20日",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N016",
+      "label": "1935年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N017",
+      "label": "1953—1954年北京上海展览",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N018",
+      "label": "1953—1968年",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N019",
+      "label": "1976年修复",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N020",
+      "label": "2014年国博包豪斯藏品展",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N021",
+      "label": "B3俱乐部椅",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N022",
+      "label": "Kandem公司",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N023",
+      "label": "三元芭蕾",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N024",
+      "label": "中国住宅研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N025",
+      "label": "中国国家博物馆",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N026",
+      "label": "中国国际设计博物馆收藏",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N027",
+      "label": "中国接受史",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N028",
+      "label": "乌尔姆设计学院",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N029",
+      "label": "产品商业转化",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N030",
+      "label": "伊顿",
+      "type": "人物或人物组合",
+      "aliases": "Johannes Itten；伊登"
+    },
+    {
+      "id": "N031",
+      "label": "住区中心",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N032",
+      "label": "使用适应性",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N033",
+      "label": "儿童造船积木",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N034",
+      "label": "克利",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N035",
+      "label": "公共空间使用",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N036",
+      "label": "共同设计",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N037",
+      "label": "内部矛盾",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N038",
+      "label": "冯纪忠",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N039",
+      "label": "分析绘画",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N040",
+      "label": "包豪斯",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N041",
+      "label": "包豪斯丛书",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N042",
+      "label": "包豪斯壁纸",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N043",
+      "label": "包豪斯宣言",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N044",
+      "label": "包豪斯文凭",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N045",
+      "label": "包豪斯有限公司",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N046",
+      "label": "包豪斯杂志",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N047",
+      "label": "区分原建与重建",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N048",
+      "label": "印刷与广告工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N049",
+      "label": "历史与接受",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N050",
+      "label": "历史解释",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N051",
+      "label": "反光与吸声",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N052",
+      "label": "可负担性",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N053",
+      "label": "各工坊参与",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N054",
+      "label": "合作社大楼",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N055",
+      "label": "合成纤维与天然纤维",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N056",
+      "label": "合理性",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N057",
+      "label": "同济建筑教育",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N058",
+      "label": "咖啡与茶具组",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N059",
+      "label": "哈佛大学设计研究生院",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N060",
+      "label": "图示形式理论",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N061",
+      "label": "圣约翰大学建筑系",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N062",
+      "label": "在做中学",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N063",
+      "label": "基地关系",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N064",
+      "label": "基本设计",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N065",
+      "label": "基础训练合格",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N066",
+      "label": "外廊住宅",
+      "type": "建筑或聚落",
+      "aliases": "Laubenganghäuser;Houses with Balcony Access"
+    },
+    {
+      "id": "N067",
+      "label": "多恩堡",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N068",
+      "label": "大众需要而非奢侈需要",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N069",
+      "label": "大师住宅",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N070",
+      "label": "大教堂木刻",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N071",
+      "label": "安妮·阿尔伯斯",
+      "type": "人物或人物组合",
+      "aliases": "Anni Albers"
+    },
+    {
+      "id": "N072",
+      "label": "实业家建筑师艺术家合作",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N073",
+      "label": "室内外联系",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N074",
+      "label": "室内色彩",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N075",
+      "label": "室内装修部",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N076",
+      "label": "家具与室内织物",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N077",
+      "label": "家具与色彩",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N078",
+      "label": "家具照明",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N079",
+      "label": "家庭结构",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N080",
+      "label": "家庭菜园",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N081",
+      "label": "密斯·凡·德·罗",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N082",
+      "label": "密斯空间问题研究",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N083",
+      "label": "对比与感知训练",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N084",
+      "label": "居住与工作室",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N085",
+      "label": "居家工作",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N086",
+      "label": "工业生产原型",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N087",
+      "label": "工业织机",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N088",
+      "label": "工作室模式的接受",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N089",
+      "label": "工坊实验",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N090",
+      "label": "工艺导师",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N091",
+      "label": "巴塞罗那椅",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N092",
+      "label": "布劳耶",
+      "type": "人物或人物组合",
+      "aliases": "Marcel Breuer；布鲁尔；布劳埃"
+    },
+    {
+      "id": "N093",
+      "label": "布劳耶家具实验",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N094",
+      "label": "布劳耶木条椅",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N095",
+      "label": "布扎教学传统",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N096",
+      "label": "康定斯基",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N097",
+      "label": "建筑审美训练",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N098",
+      "label": "建筑界译介",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N099",
+      "label": "建筑系",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N100",
+      "label": "建筑部门集体项目",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N101",
+      "label": "建造细部",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N102",
+      "label": "开窗操作",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N103",
+      "label": "形式导师",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N104",
+      "label": "形式生成",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N105",
+      "label": "德意志制造联盟",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N106",
+      "label": "德绍停办决议",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N107",
+      "label": "德绍工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N108",
+      "label": "德绍市",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N109",
+      "label": "德绍市议会",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N110",
+      "label": "德绍校舍",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N111",
+      "label": "德绍纺织工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N112",
+      "label": "德绍阶段",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N113",
+      "label": "心理学与经营管理",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N114",
+      "label": "总体联系",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N115",
+      "label": "悬臂椅",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N116",
+      "label": "战后住宅研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N117",
+      "label": "托尔滕排屋",
+      "type": "建筑或聚落",
+      "aliases": "特尔滕排屋;Dessau-Törten Housing Estate"
+    },
+    {
+      "id": "N118",
+      "label": "持续分析",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N119",
+      "label": "摄影与摄影蒙太奇",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N120",
+      "label": "摄影教学部门",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N121",
+      "label": "摄影教育",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N122",
+      "label": "摄影课程",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N123",
+      "label": "收纳设备统筹",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N124",
+      "label": "政治与社会条件",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N125",
+      "label": "整体艺术",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N126",
+      "label": "整体设计",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N127",
+      "label": "斯图加特",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N128",
+      "label": "施莱默",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N129",
+      "label": "木工工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N130",
+      "label": "未在德绍恢复",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N131",
+      "label": "材料到建筑的训练",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N132",
+      "label": "材料触感",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N133",
+      "label": "构造细节追问",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N134",
+      "label": "柏林校址",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N135",
+      "label": "柏林阶段",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N136",
+      "label": "标准化",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N137",
+      "label": "校舍比较研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N138",
+      "label": "格罗皮乌斯",
+      "type": "人物或人物组合",
+      "aliases": "Walter Gropius"
+    },
+    {
+      "id": "N139",
+      "label": "格罗皮乌斯与阿道夫·梅耶",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N140",
+      "label": "格罗皮乌斯课程图",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N141",
+      "label": "梅耶时期理论课",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N142",
+      "label": "梅耶设计方法",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N143",
+      "label": "欣·布雷登迪克",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N144",
+      "label": "汉斯·梅耶",
+      "type": "人物或人物组合",
+      "aliases": "Hannes Meyer；汉斯·迈耶；汉内斯迈耶；汉内斯·迈耶"
+    },
+    {
+      "id": "N145",
+      "label": "王凯研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N146",
+      "label": "王家浩研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N147",
+      "label": "玛丽安娜·布兰特",
+      "type": "人物或人物组合",
+      "aliases": "Marianne Brandt；玛丽安·布兰特"
+    },
+    {
+      "id": "N148",
+      "label": "环境设计研究",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N149",
+      "label": "现场生产线",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N150",
+      "label": "理查德·鲍立克",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N151",
+      "label": "瓦尔特·彼得汉斯",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N152",
+      "label": "瓦根菲尔德立方餐具",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N153",
+      "label": "瓦西里椅",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N154",
+      "label": "祝帅研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N155",
+      "label": "私立研究与教学机构",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N156",
+      "label": "空间类型",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N157",
+      "label": "空间组合设计原理",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N158",
+      "label": "童明研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N159",
+      "label": "简化人物史",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N160",
+      "label": "系科制",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N161",
+      "label": "索默菲尔德住宅",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N162",
+      "label": "约瑟夫·阿尔伯斯",
+      "type": "人物或人物组合",
+      "aliases": "Josef Albers"
+    },
+    {
+      "id": "N163",
+      "label": "织物实验",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N164",
+      "label": "经纬组织结构",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N165",
+      "label": "结构创新",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N166",
+      "label": "结构呈现",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N167",
+      "label": "罗维东",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N168",
+      "label": "舞台部门",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N169",
+      "label": "艺术与手工艺结合",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N170",
+      "label": "艺术与技术的新统一",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N171",
+      "label": "艺术工艺科技综合",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N172",
+      "label": "芝加哥新包豪斯",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N173",
+      "label": "苏丹研究",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N174",
+      "label": "荷兰风格派",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N175",
+      "label": "莫天伟",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N176",
+      "label": "莫霍利-纳吉",
+      "type": "人物或人物组合",
+      "aliases": "László Moholy-Nagy；莫霍利·纳吉"
+    },
+    {
+      "id": "N177",
+      "label": "译名变化",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N178",
+      "label": "贝尔瑙工会学校",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N179",
+      "label": "贡塔·施托尔茨尔",
+      "type": "人物或人物组合",
+      "aliases": "Gunta Stölzl；冈塔·斯托尔茨"
+    },
+    {
+      "id": "N180",
+      "label": "费宁格",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N181",
+      "label": "赫伯特·拜耶",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N182",
+      "label": "起居活动",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N183",
+      "label": "跨尺度联系",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N184",
+      "label": "身体使用",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N185",
+      "label": "辨认传播语境",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N186",
+      "label": "过程图纸比较",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N187",
+      "label": "过程材料缺失",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N188",
+      "label": "邻里交往",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N189",
+      "label": "金属工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N190",
+      "label": "金属木工与壁画工坊",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N191",
+      "label": "阳台通道",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N192",
+      "label": "阿尔伯斯果盘",
+      "type": "作品或器物",
+      "aliases": ""
+    },
+    {
+      "id": "N193",
+      "label": "阿尔弗雷德·阿恩特",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N194",
+      "label": "阿尔玛·西德霍夫-布舍尔",
+      "type": "人物或人物组合",
+      "aliases": "Alma Siedhoff-Buscher；阿尔玛·巴斯克"
+    },
+    {
+      "id": "N195",
+      "label": "阿莫学院",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N196",
+      "label": "陶艺工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N197",
+      "label": "需求持续校核",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N198",
+      "label": "霍恩住宅",
+      "type": "建筑或聚落",
+      "aliases": ""
+    },
+    {
+      "id": "N199",
+      "label": "青年导师主持",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N200",
+      "label": "韦昊昱讲座纪要",
+      "type": "文献",
+      "aliases": ""
+    },
+    {
+      "id": "N201",
+      "label": "项目评价",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N202",
+      "label": "预备课程",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N203",
+      "label": "马尔克斯",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N204",
+      "label": "魏玛工坊",
+      "type": "机构或工坊",
+      "aliases": ""
+    },
+    {
+      "id": "N205",
+      "label": "魏玛阶段",
+      "type": "概念或属性值",
+      "aliases": ""
+    },
+    {
+      "id": "N206",
+      "label": "黄作燊",
+      "type": "人物或人物组合",
+      "aliases": ""
+    },
+    {
+      "id": "N207",
+      "label": "黑山学院",
+      "type": "机构或工坊",
+      "aliases": ""
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "name": "大师住宅",
+      "boundary": "工作与居住",
+      "question": "工作进入住宅后，统一设计与个人表达怎样衔接？",
+      "documented": "项目介绍同时记录居住与工作室，以及家具、室内色彩的不同处理。",
+      "evidence_ids": [
+        "K035",
+        "K036",
+        "K037"
+      ],
+      "interpretation": "住宅的整体秩序可以与个人选择共同形成环境；同处一栋建筑并不等于活动没有冲突。",
+      "interpretation_ids": [
+        "K045",
+        "K047"
+      ],
+      "interface": "建筑空间、室内家具与色彩",
+      "unknown": "缺少完整住户作息、活动冲突与使用调整记录，不能证明统一体验。",
+      "source_ids": "S09;S08;S01"
+    },
+    {
+      "id": "C02",
+      "name": "托尔滕排屋",
+      "boundary": "室内与园地劳动",
+      "question": "住宅边界延伸到菜园之后，哪些生活投入仍需家庭承担？",
+      "documented": "项目介绍记录现场施工组织及住宅配套菜园。",
+      "evidence_ids": [
+        "K038",
+        "K039",
+        "K040"
+      ],
+      "interpretation": "园地使居住与室外劳动相联，但配置存在不能单独证明经济负担得到减轻。",
+      "interpretation_ids": [
+        "K045",
+        "K046"
+      ],
+      "interface": "住宅、园地与持续劳动",
+      "unknown": "缺少家庭劳动时间、产出、收入及维护账目，不能计算收益或可负担性改善。",
+      "source_ids": "S09;S01"
+    },
+    {
+      "id": "C03",
+      "name": "外廊住宅",
+      "boundary": "单户与公共通道",
+      "question": "共同到达条件被组织之后，公共与私密如何继续协调？",
+      "documented": "项目正文明确建筑部门集体项目、迈耶领导及阳台通道等特征。",
+      "evidence_ids": [
+        "K042",
+        "K043",
+        "K044"
+      ],
+      "interpretation": "公共通道提供共同到达条件，其存在不直接说明邻里交往成功。",
+      "interpretation_ids": [
+        "K048",
+        "K049"
+      ],
+      "interface": "单户入口、共同通道与公共空间",
+      "unknown": "缺少通行、停留、干扰及住户感受资料；不能重建全部协作过程。",
+      "source_ids": "S09;S02;S06"
+    }
+  ],
+  "duplicate_groups": [],
+  "possible_conflicts": [
+    {
+      "subject": "包豪斯",
+      "predicate": "经历阶段",
+      "ids": [
+        "A001",
+        "A002",
+        "A003"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "魏玛工坊",
+      "predicate": "双导师之一",
+      "ids": [
+        "A029",
+        "A030"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "安妮·阿尔伯斯",
+      "predicate": "设计",
+      "ids": [
+        "A072",
+        "A075"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "童明研究",
+      "predicate": "讨论概念",
+      "ids": [
+        "K001",
+        "K002",
+        "K003"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "梅耶设计方法",
+      "predicate": "组织原则",
+      "ids": [
+        "K007",
+        "K008"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "梅耶设计方法",
+      "predicate": "分析环节",
+      "ids": [
+        "K009",
+        "K010",
+        "K011",
+        "K012"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "校舍比较研究",
+      "predicate": "比较内容",
+      "ids": [
+        "K020",
+        "K021",
+        "K022",
+        "K023"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "战后住宅研究",
+      "predicate": "评价议题",
+      "ids": [
+        "K024",
+        "K025",
+        "K026"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    },
+    {
+      "subject": "中国住宅研究",
+      "predicate": "指出因素",
+      "ids": [
+        "K027",
+        "K028",
+        "K029"
+      ],
+      "status": "同主谓多宾语，可能正常并列；仅提示人工辨析，不判为真实冲突"
+    }
+  ],
+  "statistics": {
+    "sources": 19,
+    "cards": 153,
+    "relations": 153,
+    "nodes": 207,
+    "explicit": 145,
+    "interpretive": 8,
+    "core": 52,
+    "extension": 101,
+    "duplicate_groups": 0,
+    "possible_conflicts": 9,
+    "new_historical_units": 0
+  },
+  "inputs": {
+    "atlas/sources.json": "8f7f3bcd6350e6efa237ffac231e18fa4491a0c8867a13764cc0d1534ce8add6",
+    "atlas/knowledge_units.json": "29fdb37306657ff2def39fee15ea46cdcf4d0d626f314ab1bb89a92287ae6cc9",
+    "atlas/relations.json": "d7e428cefec109b0cabf047f266480e868e055b412d504c0a9edfec2ac9770fb",
+    "atlas/entities.json": "b6a50206e4b7d691f6ba61e32ea24c05ddfef88ae7c379b7ebc7c23e7d33c5b0",
+    "data/case_comparisons.csv": "7c5e0d399282e63c23c8a8a2a8ed62635b1614d3346c2419e4755eda3c55f6db"
+  },
+  "name_equivalences": {
+    "德绍包豪斯校舍": "德绍校舍"
+  },
+  "scope": "对已有知识表进行证据关联与研究综合；未训练模型，未自动读取全文，未自动核实史实，未改变人工核验状态。"
+}
