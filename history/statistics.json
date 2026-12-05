@@ -1,0 +1,21 @@
+{
+  "archive_files": 406,
+  "pdf_files": 46,
+  "unique_pdf_files": 45,
+  "pdf_pages_raw": 1622,
+  "pdf_pages_deduplicated": 1612,
+  "ocr_markdown_files": 19,
+  "images": 340,
+  "empty_text_files": 1,
+  "book_sources": 2,
+  "chapters": 37,
+  "index_nodes": 112,
+  "index_relations": 857,
+  "historical_facts_auto_approved": 0,
+  "original_bauhaus_units_unchanged": 153,
+  "entities": 112,
+  "relations": 857,
+  "knowledge_units": 857,
+  "sources": 2,
+  "new_units": 0
+}

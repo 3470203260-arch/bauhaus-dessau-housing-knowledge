@@ -4,6 +4,10 @@
 
 老师及其他访问者可直接点击上方入口，无需登录、下载或安装。进入仓库后请在本页点击这一入口；文件列表中的 `distill.html` 是代码查看页。
 
+**世界设计史阅读扩展：[37章动态图谱](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/history.html) · [章节导读与蒸馏扩展](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/history-workbench.html)**
+
+本轮按原仓库的专题边界新增独立阅读层：两卷著作、37章、112个章节与词项节点、857条文本定位索引。压缩包406文件已清点，PDF去重后1612页完成机器文字解析；扫描原文、配图与私人全文索引不公开上传。857条是词项索引，不能计作已核实史实；原包豪斯153条命题及论文统计不变。详见[扩展层来源、分工与限制](history/README.md)。
+
 **知识蒸馏工作台：[在线打开](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/distill.html)** · [离线入口](distill.html) · [流程与验收说明](distillation/README.md)
 
 2026-12-05新增：来源—命题—关系证据卡、三类住宅综合、待辨析线索与本地候选工作区。沿用现有19来源/153命题/153关系，不新增历史统计，不改变私人核验范围。这里的蒸馏是研究流程，不是模型训练。

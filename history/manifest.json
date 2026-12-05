@@ -1,0 +1,4062 @@
+[
+  {
+    "id": "F001",
+    "archive_path": "设计史/5第1章史前时代.pdf",
+    "bytes": 1488243,
+    "sha256": "a97d16ef69ac48edd2270c317134e70bbf410933be664ee4dc70ac98aefddd41",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 10,
+    "text_chars": 9976
+  },
+  {
+    "id": "F002",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/00c14aeb6cd43df1e6fa9b3ace8718bcb7a5e29ab821e13b5d5110a73dc2e73a.jpg",
+    "bytes": 98895,
+    "sha256": "5ad41d9419c4d99ee6d185d511a0e69fa9b029581ab9a99ff06952e83655c51f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F003",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/0cbcdef0312644acd8a122ddd5cc3a3f0e6a36eb33c2ded86ff70bdf2e430150.jpg",
+    "bytes": 98332,
+    "sha256": "3fc33482a135ee3f258224f2b48402261d9ea1efa110061b36750e7bef9c059d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F004",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/2d0226a59e99eca39f6907d77a3ce1124c241e29baf3ecd54f3355462718a19e.jpg",
+    "bytes": 152806,
+    "sha256": "cae76f503dbc0b1a1f3cb62451fe81a68c12aa028b53da7aa66116522d728920",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F005",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+    "bytes": 31586,
+    "sha256": "a7dfb96402c4a8b00ad3ba1ec362fea313c489005ebd59677fbafb256229fccd",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F006",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/3ef2df79b2d78f92bffa3cdcf433dc771d3e2deef235dde24134724bb4591599.jpg",
+    "bytes": 136435,
+    "sha256": "f7d638a3dc84c79a8f872b919c04b2fa27fc4071d6a5047292f727cdca525ee5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F007",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/43fac502fd28f10428aa62063bc7b93fc3f1605a877bc6da1b6745ac267b48a5.jpg",
+    "bytes": 80887,
+    "sha256": "df24f8d16fd0ce537a600d254aa8421e9acf466d04614f4695ce81f2a88280e5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F008",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/44cb9264a52de57e427ca8520c45cd4628ecab588b36554e48dd1b1193691705.jpg",
+    "bytes": 51019,
+    "sha256": "3a9fc3166eac4068f7ac0724c616fed758a2bc4ad0ea93dd7bff1c4b352f807a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F009",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/6e7e5a8cb8a0830dbb523e07dee4692d1dc829b2d9d7effd7d21b7febcab5a59.jpg",
+    "bytes": 174082,
+    "sha256": "f8f7b8d347b6b38dbb34900a6d4e554785d51599c30dc313d3b55014841ff700",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F010",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/8c271191bf62188a03d291591b16d7ab15194595e5055ec90036e56e54b23069.jpg",
+    "bytes": 43073,
+    "sha256": "aeb4570baa93ad670f799644522001193fc860c531c8af136904de545ebc4c2a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F011",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/91fe762c822f7376025324793822fee8d0e14be994092fe0d3322a135a7e6d55.jpg",
+    "bytes": 103719,
+    "sha256": "c7fcc5468a284721a89349f314cbedc4e0bc8b9956cc0dfa5dddf51f95f7254d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F012",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/98de72c1d2f28da8e9e2f8b77e954a1b8ecc30a33925de942de9bfcc5dc1ebcc.jpg",
+    "bytes": 94152,
+    "sha256": "7031019776a0ede24ac44b9ec619f2feb6982f75649c140fe08298708c8730cc",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F013",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/b9a3f4c6bfd7adf6a8eaf139505a42d18a7860b7dbccdd9c4c59a6be43f00ed5.jpg",
+    "bytes": 59143,
+    "sha256": "3b962e1e22c729bb0de20bcf84954d334113adf94fb4cfbfe2675f65eceeca9c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F014",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+    "bytes": 85993,
+    "sha256": "0253da17f855ba47e4ec5b1a876519c8f5527412d11e8805478c3e7a39fcdb1a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F015",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/c900c0e2b2b55a454b53178b97d15d45af5819847efb01b9b1d506c46209217a.jpg",
+    "bytes": 90027,
+    "sha256": "af9d7bb8b99a583bd6689aed495f69ee7f5933db4af04a86294631193f6eb5e5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F016",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/cd5f335ea7a64c71b287b6765d24083bf5b7d4f6dff988ab7762510b5a95a061.jpg",
+    "bytes": 691272,
+    "sha256": "d67f35587035c70424b4e1e5bbda9288f27266c948299663916dc9b4c697829b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F017",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/images/d95a25bf474f337827d7afe995bc626aa6031a5c145e986294e9434fce8e8a8a.jpg",
+    "bytes": 74890,
+    "sha256": "2d1384d925e776021a40b78d308d8e3bc37383771e255011a566b8042ada297f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F018",
+    "archive_path": "设计史/MinerU解析/第10章手工艺理想与艺术运动：英国及其他地区/第10章手工艺理想与艺术运动：英国及其他地区.md",
+    "bytes": 97592,
+    "sha256": "63bcf05bb2f96c764276375df4704e41c124bdbf11343460e5eaf3edffa3ed3d",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 44725
+  },
+  {
+    "id": "F019",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/05ac1c750f79040a22c1cf8ca9ff47ebd9e870e09a8d065c7dec4cc49d186fd1.jpg",
+    "bytes": 82051,
+    "sha256": "69fabaa4a96f9fec064b919803b8bb5b0f7454d53714a9b773a6bbb41c49d87a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F020",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/2cab8210c6068396ec0ebfa6945d45983b17bfd161a21ddd227eb0bbaff18cfa.jpg",
+    "bytes": 39118,
+    "sha256": "1be48582aaa175b0c18b3de1730e14e7a7d2a5e083bfa8d91e71cfd39234aad6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F021",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/35fb60de09400d928da01d3da140ed516ceae3dacdedf75045698a62859a1671.jpg",
+    "bytes": 75001,
+    "sha256": "e106cdb4ef1bffb9019073bce7d7465428121d9b9de5f2beadd0c05865dc6e7b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F022",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/420a9acb555ee8e9d0a25d4f283cafc36a72a173e497ec52c060c8feaaf4a278.jpg",
+    "bytes": 80287,
+    "sha256": "a13805ca79a5faa15be3bd078c37dd19528065dc7717518534efafefd3dc95bc",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F023",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/48ff46845571f1be548e7ee5ae0baf13a7fb222b5f9dedd4a16d7529f06e83c3.jpg",
+    "bytes": 56392,
+    "sha256": "04aeefc293923057d2d4840bee66540459a1992760e40abf2c66f37079048a26",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F024",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/5f4e2398d51dbf7fd238a7ae6b8e5e0d1aeb5b3d8e629733fdd341a411fe512b.jpg",
+    "bytes": 226093,
+    "sha256": "438b3494da1aa62191fd22045297818c7464c28ccb1039bc72bff066ce9f93b3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F025",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/614d51a790b0a798373c5020682fd8c350240ebb0e29ed34c9ff1631a01bb888.jpg",
+    "bytes": 60372,
+    "sha256": "b8f0e08222e33a729ae171cef7b34d7c999d45e14b633ad4e78f08e792107e10",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F026",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/61ad62ee397d029812b418ac4661cd7b394a8c42444992a20c197906477be385.jpg",
+    "bytes": 276207,
+    "sha256": "b2f6e8f378f1b7a871eb1d220cf08d6bda8adaa4f448789665e08e12ead46fc5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F027",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/82b83a328b5fd95daf96ff90da85fc9c9aab64594ad7cbff20d88b4a07a1029a.jpg",
+    "bytes": 46816,
+    "sha256": "2c3f8dd36bb113d815063c037a63ac568c5eb66738aa108cb8aee0cff8e94353",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F028",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/9e0c45c2387c27e8311bc7ba8fea374a42db3784df21d2fc5063074e7a7c4a18.jpg",
+    "bytes": 87354,
+    "sha256": "711ceb7432f8078d74513ed5ec63ed4111417e9ebc83d5b4fb44d514ea620297",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F029",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/a6754b424e917db6ec7e1d060e6af0d8fa97ad92fe1399c4f3f2f02597142b71.jpg",
+    "bytes": 169998,
+    "sha256": "175af8333937ecf71c18266900095cada190f7f73015afc8139d7687716f9d37",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F030",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/b72df37d9a80168feaf9f675082a5a274f2a8f789cc42fc9d878efa9eb4d0536.jpg",
+    "bytes": 244450,
+    "sha256": "d3cb85b2e42b457dc769e5c67bba11fab969950cb4b4756b5067002a3ddeb8e5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F031",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/ca08936869001a0d16a6709e51f21202d120f5aaea354c29a86068c17a50ab2a.jpg",
+    "bytes": 72516,
+    "sha256": "f993b9bdfa5545488fcab8e12d419a1bfe01f704099ea2abca099b47b87eef9c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F032",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/cb9b98365580c925b59a3f7af99c1f5b86a1f944f9341bcc8a7970e796a6b462.jpg",
+    "bytes": 142592,
+    "sha256": "843c3ec22d77ddf6d5dade48b887b6c101f15d57bbd82e4aeadb7cf4581120b2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F033",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/e1743d03a1b33b72439422d432c4cf3893f09f5d4e739a7ca3a174bfef041943.jpg",
+    "bytes": 20995,
+    "sha256": "8b5cde8bab2d9bc3f2219ca2b9d13a475838f599ce33596fe4592ec53993407e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F034",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/images/e6da6f7769a6189a9623207fb36bee5416ed490d52d69ad3b15f6fd7d705cf33.jpg",
+    "bytes": 148296,
+    "sha256": "ccc58acabfc162d655756f0b118e08f460444cced994b0c9182ef0d9e118693c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F035",
+    "archive_path": "设计史/MinerU解析/第11章 博览会时代：英国之外的欧洲/第11章 博览会时代：英国之外的欧洲.md",
+    "bytes": 94089,
+    "sha256": "50c303ff3c475e3cc335afa65ee2b05c53f92ab63d68c55156d34618e61adac7",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 40687
+  },
+  {
+    "id": "F036",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/0524b9eea20dfe0edf821618b388fd07347bef2026297a67ce9e75043398435e.jpg",
+    "bytes": 126076,
+    "sha256": "08187de8d3808994d08de650d4afd38e554dda3eccaf6bf18ebaf9b0bf393b99",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F037",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/07608156ac5c11da70df49d5198e97f3cab367c568df30ba9512f82fbf0e0506.jpg",
+    "bytes": 272946,
+    "sha256": "9ef480c963ac4313f75bad34bc05f293b6d99ce31d4ca9fdf925dc9663d45f9e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F038",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/127278ac61c327c5dadc08e7af84bdfe6072351b524bdc07d9f7ccd1cc5e9ed2.jpg",
+    "bytes": 98847,
+    "sha256": "a79b8070d9bc292f9d81fcbe9a9b81edd9e521bf15a575f811e366c66515bd30",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F039",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/180f6343a2000a7c8435ae9e69f9c7fd63e1b1e5e7f4f53aef922a645b6127a6.jpg",
+    "bytes": 67003,
+    "sha256": "a7213028969b00043ab3182215d476c84d3e2d62c5eb0f0e305bc06121ae6b20",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F040",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/19cfae64f552996e5ae64563a1e549260bcc5b1bbfd80499d2916d80ebcc3eaf.jpg",
+    "bytes": 27449,
+    "sha256": "8ed3a9e5be88c3f62c6ebfe686379360a9798ffaf2e80482eb6b4c59c8940968",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F041",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/1f7041a33c17d12638b099d549d28b89427963ccccb811852f524dcf63200fa3.jpg",
+    "bytes": 76153,
+    "sha256": "cb555cf2e710ff9b282539b429a45b6315a29feb6afbd2654d2ed05f48802d12",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F042",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/2ef47517248bf63a8167ffee43fa8385d5ae23200ab7e88605f03ff309706bd9.jpg",
+    "bytes": 55998,
+    "sha256": "94a235442dc6470ba1d71cad38378d0018eae647204810b15b67066c55ba27bd",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F043",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/2fbd257e3f71ad040d97a34696b5cc2c1646bd0439a94ec0f92604ddf1232e8e.jpg",
+    "bytes": 28651,
+    "sha256": "eeaace9be745a6734394ab25f8c97c1788bf3d56b7ce71f16ecd09f9b6b59dc2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F044",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/3368264a725ba778ebf55b0b5022c7a2291f3e541bb6772d4870623589f1ff73.jpg",
+    "bytes": 124666,
+    "sha256": "d8f79bfc638924629057c512205065bfb7b8384ffe626fa0cca276ede10513c1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F045",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/3b1b08c7badb4578fd7a2a3f2c879bf0da554f23fe1c624bd85e5f3edea393a7.jpg",
+    "bytes": 116327,
+    "sha256": "a114ce6fa5fe57f6e4688f276aea6465b32f944ec69964bfe788c5fb40ab984f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F046",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/40b71b28e53d4a19c67709345a7c2aa0e84904a61fe9a83084d7463b32bb4037.jpg",
+    "bytes": 138968,
+    "sha256": "d7816e2a9b7e39431bcb62c8b216a4fdc256b5227191ae2c818388cb711d1bae",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F047",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/43c360ddf9b641b10646d7ff12d259193beaefcfa8998cf35cd8044d2b9a9610.jpg",
+    "bytes": 54094,
+    "sha256": "154c18ad7cc41478e40111807f1a3bb9c7ed146665b2c63335b044df974b38ef",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F048",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/47d90961b207edec7ed42175ba4f45dd9a827f70bac434abe313dcc6ae365dda.jpg",
+    "bytes": 208894,
+    "sha256": "30a7652a52479d00037860e27219daafcd28a3e24d2c8f5da8732bc9e56b6c1f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F049",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/4bf248160aaaedafa5140384d37f02735a89be3545f124d23cc9eb38fb6b4d9b.jpg",
+    "bytes": 86047,
+    "sha256": "0dc005122a2eb8da24524827f942322cee56c3456692efc14e1a52511113f049",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F050",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/50296395ced5c1a7ebe105d93675c4bbdfae987e1e9759baa5dedf71c2b6c2df.jpg",
+    "bytes": 103097,
+    "sha256": "2cb5483c83392b63e7b5ba36e6e103216ae82658b60d4e609bdbc5d420517ed1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F051",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/5d865efb9fe48b91a8943cb5507e7ba70477d54b0599d78118314a761d0a918f.jpg",
+    "bytes": 54222,
+    "sha256": "be16a7ed0ac4c41bfb4f7b9fd9d8a71950c02bd5dea0e6039fed73152fe0450e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F052",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/6501b0bf5a9bba62e992fef472506a7157a0e655ad47ca1795f58ed3bb7c6dc7.jpg",
+    "bytes": 60554,
+    "sha256": "f8fe82ca1bc7a2b4e7d0d5a72f70dadb743a869769ec58c35248328ff418b8f9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F053",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/659e48dde94e676262f56cf067ac79a3b0b2ca8a16c5c197a45cd5892a8041ce.jpg",
+    "bytes": 59767,
+    "sha256": "328f79bc3c34226801dc563adf31eb41a5f5e9793c24b980219613ee5b7f4858",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F054",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/6dbd740b0f36b3c4794a229faf7dead08a0ccbcb25bdd10357f713117a39739d.jpg",
+    "bytes": 28900,
+    "sha256": "27ceaa61be7ee55260b03190adfa98ae957c837be194204686ccffe86299d8d3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F055",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/7606966d3815e33ac8375eade027c65b5a94f99c74442070409f7f1b64da4fdb.jpg",
+    "bytes": 44621,
+    "sha256": "dc3125513fc8e5da7e54e65f1e917d97f870f03b6563b25637522e9d02dd56ab",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F056",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/7972dc79632c05024886a3bbdf830d8411122bd7e6a08702ec1d491cc30b36e2.jpg",
+    "bytes": 125864,
+    "sha256": "550eff10d09c1af9f92532de76d83eb58f476e30064269825b8bc96d46b2817c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F057",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/7b1d06422dad615df2f2f9ae1ae015465a203501d128004badfa730aca9c8ace.jpg",
+    "bytes": 77187,
+    "sha256": "9fec3e061c17f5d0b8056700e9b0eaec492d53fb903c96385cbb7a23f3fe7d0b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F058",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/7e6223125e3a6484bf5a6ffc648515597c815b294f369fdaef0232e2c3350982.jpg",
+    "bytes": 195049,
+    "sha256": "2563b4876c03f92cf36c95fb9c0eb2df43f50ba233178dd2b68c6c78ef0f82fd",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F059",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/8d9e95ac8b79a69875c88ae1f9bf864506a7978229bdada64eace905bdc0f5f1.jpg",
+    "bytes": 44226,
+    "sha256": "a7600a8179bf9f0ea75b6a8ec052ae7a5219260a8785ca997bb1e7f78dcea6a0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F060",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/9c8e726d2b6d977da67d48cd120be0e2a06da0f9532f7fe54a14c674404a8e05.jpg",
+    "bytes": 165890,
+    "sha256": "6de7cd66c7f3bc546258d346c1809930802227fb47f46536804c96778f20a679",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F061",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/b9505c93a6faf80f7774507a86058e2006580b87308fd671f96f3999e1d15584.jpg",
+    "bytes": 219701,
+    "sha256": "7df86eab8ec81119b32ccfd304f7bd74b58b1fe806df6ec2d5c7c0b72d3ce47c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F062",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/c172255e1d3fcd5c52b2e36520418eceda88845a6fe49c440a063d0b2d6a6b4d.jpg",
+    "bytes": 101832,
+    "sha256": "f6c2f9fd741664fb2e8d234284d52de83b38a20b33b655adc46544b0f483a454",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F063",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/c6a5f3d3affe1735ce7d40bd11cf5b501c28f1e879ec31b0ec992efe62ec0528.jpg",
+    "bytes": 86580,
+    "sha256": "e6af14c8d319c84ff5ca39d18b044cacfc0ece82d87ffef201abab1d229d4224",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F064",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/d119a8f2caa8b8beaf9d019d65594cab94b4c866518cadce97581cedc110ecd1.jpg",
+    "bytes": 231703,
+    "sha256": "5e9d92e01f4b6bdbf9032289b246921901b4ce54c457db8a484bd86e1c588c1e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F065",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/d87d5b3f8af32599f6c69283c48f47410fc3c267907294847158ace70a010ec6.jpg",
+    "bytes": 30698,
+    "sha256": "5b85e5a9caa6dcbe33dead8e0ef8bfd053de8db963f9a00b907d54ea5c2a2c40",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F066",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/dcd0f5383b7a2f8f2f1ab1789545efb0d11e7a23e7e75048480b957b596e4a46.jpg",
+    "bytes": 68947,
+    "sha256": "644530bcecb1b9f3c1a05b6ef418f2b50c792bc02cbbed1e722e6af7f812f7fc",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F067",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/dde554bac32fd4ec41bad1307767f494f9343ff536e03d4d27517d31a8d5606b.jpg",
+    "bytes": 60122,
+    "sha256": "a8c2a0d06062c7de4a7ce83d0ba48e4941624039c79ba4a958db932811bc6aa8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F068",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/de8f5ec49408fe56b25dca1ad7b3938a5cd6ade8acaf3821e81690b9c6b421c9.jpg",
+    "bytes": 74163,
+    "sha256": "8d5573af0dc529b1babac0ebfd063376ddbfd4247acd7a15c961bd1ea63441b4",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F069",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/images/eb0403d2474953b2d1696583c5dc6d2ed85f7fa1018a4564d7d58a6e59dd1a9a.jpg",
+    "bytes": 40543,
+    "sha256": "8a0b66a3c84be82f72c56e39b44d32efca800c57eb3cd83caabdea2a749ca91b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F070",
+    "archive_path": "设计史/MinerU解析/第12章 新艺术和装饰的冲动/第12章 新艺术和装饰的冲动.md",
+    "bytes": 153103,
+    "sha256": "e0f60ce2370b983ccdb064d059e974fd126220710827641f1de706c398a6bde8",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 69064
+  },
+  {
+    "id": "F071",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/03f4db85b1f23a8c972132d5241a852d77839f6b1e812cf28b994e7a1933e4b1.jpg",
+    "bytes": 113334,
+    "sha256": "e91333a73bfcb2e94fdcfaca8c55e9938018584ba0e6b2497d9bccb8aed3ae22",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F072",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/09c1cab6a622a2b09b516f1567deb127f895d0689b7e6d381141cb1a11437707.jpg",
+    "bytes": 56391,
+    "sha256": "bb9d2f63f675a9c82c25c9d05948cd275abe406d225ac5c669cb8d569fcec8ed",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F073",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+    "bytes": 40414,
+    "sha256": "4df5420293c1fa69af6bff0173d6425a507e4fd56a0faabd91d57c72a118af5f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F074",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/20a7af5157657ac3b4ad9ba19d6482b82ddc4838d37bbe59e01425cc4d51ce22.jpg",
+    "bytes": 47146,
+    "sha256": "5b123fb9acce1890297c2fb45ebcfe0e77f9fc1ba3120ebdc82ccca641caf81a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F075",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/2425c8d7daf6a075b9f8f9cd0e9f5323260f9dec2b7492036abba312f6c4c5f5.jpg",
+    "bytes": 68507,
+    "sha256": "68e0c2e3c8b9aeab90ea362a729372bae5256bbf6a8ded888e8c5aeeab1d7c9f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F076",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+    "bytes": 19194,
+    "sha256": "186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F077",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/44a45ca7b694b74b5b0b9926e566c717968cd11d839885f5d25037c521e9c903.jpg",
+    "bytes": 273589,
+    "sha256": "be91cc4b901d526a2409b9ed910f91ad2bf4e8ee3fb07889e3ef839a494ae96d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F078",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/455c9b6b603962702ef859bb5f37dfed1d746b86c8403e56581bff76ece2c661.jpg",
+    "bytes": 147409,
+    "sha256": "3bde7cc72606e42072118534d3c2401261d31c4271797715bed8a1355824248b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F079",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/4ce4390e101f7af005f571a644a3c8d7b5bc702211a23bd316ac88c9255abf2c.jpg",
+    "bytes": 48222,
+    "sha256": "7c66f526cc83821d3878d5f1ea226d5de5df6f61f0f082be2113759e478e88fb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F080",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/4f2167dd3ce77ea682946838b4a135e54f99fd50286a2033112daebaf2447617.jpg",
+    "bytes": 68186,
+    "sha256": "07d6832c4fe37ba6621a61ddee14e21a6607462d3b9ed6a7ff48380a824b52d6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F081",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/53f9ba4dca8cfbd7a99198215fa1cb9ea6913d88f73ee45cf2ebd8cb869f95b4.jpg",
+    "bytes": 40921,
+    "sha256": "fca5e862725c67424712c7a521fb7f8c63e8f1af65580f8d6250af0d36a1e80e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F082",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/572352f32ead6112707bae1de88ab715b99fcb6158ed91cd82dc64d8ab5ecb00.jpg",
+    "bytes": 43251,
+    "sha256": "727bb7bf37af4ec1e873382cc37fd2e727b36821f3acd80635b39979e5ae3691",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F083",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/6181d1867f3986e4bb9314002ef0da8f41334ee6a787d044bb82fb6940f7f820.jpg",
+    "bytes": 61663,
+    "sha256": "7ab09e916923518eabcd95f1563a3ad76692e3bddb66699012c5eb1de121a65f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F084",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/71a0ea787f181975b719a8d1174deb0699d21c9b87488d5127fd777857b448ec.jpg",
+    "bytes": 32475,
+    "sha256": "08c3d294c250c1fe5c4959abc3719d1ac829125eed7cf5bb90c32c4ec07eb8bc",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F085",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/7556081607db96b984ce725e8207aa96cb9244dddc4118aaf29c452a597d0691.jpg",
+    "bytes": 63397,
+    "sha256": "ea2c9303c3352f057433b67842bec4cb3c52753c284e944a6ef04cdff8cdddf7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F086",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+    "bytes": 7776,
+    "sha256": "f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F087",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/7f360f3b399444edbb33e7f09225d75a5e52d954c0b76ffaa1e8767bc28bf45e.jpg",
+    "bytes": 88741,
+    "sha256": "fb82ebe7f3450a8924c2308f7edc2504771c4058af0e05fa1c591c876490211f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F088",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/87887c8f9efb52f820821e3cc0da476e2ec87c08eb6d8e3a8efe1c7057fd6424.jpg",
+    "bytes": 31775,
+    "sha256": "9c0663e2a10a03a2e07c3038ccc0364ca00c8d4a0ea6adf3c12b94d200f14f82",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F089",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+    "bytes": 13094,
+    "sha256": "7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F090",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/932374e1098ca20b6d27825a44fd84a0268d95b8e6921e316d02fca8ba8d7bb1.jpg",
+    "bytes": 34824,
+    "sha256": "01460f6e0f3586213bd2bf5c8b2d692e746e21fd7879ea34981dd6dfc31401c0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F091",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/9a91d7f7368507ed52cd5cd9f330c8ed0a72f0fb10353dbc8faab3cfff53b9f3.jpg",
+    "bytes": 20124,
+    "sha256": "c9ff7bab6738d5d2a8ff7fb3b6300bd56ab37288faae1cb808aa663b5788d2da",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F092",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+    "bytes": 17823,
+    "sha256": "538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F093",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/9f3dcc3165b78d28e7be0959cf44842c213b70e47d47c1012e531b48dbe7ee87.jpg",
+    "bytes": 156256,
+    "sha256": "471d0d232473e6942ffae1bb76ad5974aaac277f7c96900884007e99f137bc04",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F094",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/a18154be5a588b3e16e6b2e22a5f49b1b0a1309846e0af4b67738b9cb97cdaef.jpg",
+    "bytes": 82197,
+    "sha256": "44e96a4b23883929571354d7adc73b836fe0b1df6b29ec06734abf32c4b83359",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F095",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/a2bf5ea3629a853282b8646308a9141f305e188889338c911c0dffd46ce04f85.jpg",
+    "bytes": 146893,
+    "sha256": "281341582f645c18db95f1d637461e92ae0abe480ab80f7603f18c810de3b7e8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F096",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/a72de74b4c51d859a2eb6f73a91da1f80f07f32dc811708c0ea92c89f896fb8a.jpg",
+    "bytes": 201890,
+    "sha256": "6a6d59e717d02aca524e16f2b8319809e5a549929d484da8abf8c68da83adf8f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F097",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/befc15a48b2d4f11c8e635b2a7870a57dcf839f77f9cb3de20a86b7a9fd14619.jpg",
+    "bytes": 16241,
+    "sha256": "50e93574585f4dfd3b42ae7ee29b28384c7a9ab791aa83a9d8de1e1154615c68",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F098",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/c26e59311874079f9dce425635b0be6c49d5daa8b51e55ea3c01f125a67af423.jpg",
+    "bytes": 237622,
+    "sha256": "1ec957066781ffbff2af2106cce0afd3b9a3cbe396ab45e9ed7d61a4d181e27e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F099",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/c99e4012ca04b34336522c7292d4a1301dd28dfb518ff0f6a947e3ac881f8884.jpg",
+    "bytes": 279347,
+    "sha256": "f20235beb3b27b53d51a98840957563d70acae3ae058c7c98aa91c1b2f946ad6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F100",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/d204c0802aab8e914d861d646a38728fdfd2d73b2bb73a19bc05ed230ab628a1.jpg",
+    "bytes": 44588,
+    "sha256": "dfe0870f3f6c87d887737a4bbba9f24cc7c1139a4a7371838c4fd2748d6df195",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F101",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+    "bytes": 14988,
+    "sha256": "52dd59178d16ab760662a31fdfdc4c5758af44127c83f4e912422aec0bb0ce80",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F102",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/db0834f63accc697acfec582f62515ab0d0fa3561a39e7efb8a9f5e609f04bca.jpg",
+    "bytes": 33392,
+    "sha256": "6fc4d3929775a94011f924d53fdb43b9beac2e7ad8817743aa66df43315082b8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F103",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/e29b24d24d0d3e72308ae477b0bbd74b7e1d74e741433132fdedf982fd643fcc.jpg",
+    "bytes": 364625,
+    "sha256": "1f4312a64d98f0a0c35045fd9377a6fb64f0dedf9d223b9b4d2ddfeff573cf4e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F104",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/ea9aac56a700deeb1fe24dfaa7c80dcf0ee5b965d49ff0c36deb0a48f55e63cc.jpg",
+    "bytes": 14925,
+    "sha256": "b0ea81c205c25601b8c782f00390da384574ea05169d1350c25a59cb1733dd93",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F105",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+    "bytes": 11680,
+    "sha256": "907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F106",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/efc934d701e1fefba309e85ca6b48b406e1d0439dccd82117b77477b6d5314be.jpg",
+    "bytes": 300929,
+    "sha256": "b7738a8ba61142a42822fd49baa2f29afb778748c40ff6618ba0a938a0f00980",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F107",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/f02a438bf9664fd0047d22513d2765d4ea125935e22955182a3e544ed5074e9f.jpg",
+    "bytes": 128625,
+    "sha256": "c87b193c982b2a77286e7fb35e2aba5ec844510a565476168b54c8a220ff9c6a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F108",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/f13a717a02525d855a80d3f21d381454650de7e0da905523c73e04918f408057.jpg",
+    "bytes": 14650,
+    "sha256": "60fa798fa5ae4c1439bf0c96aab81edcb0441774973a08f156372b77eb188f5b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F109",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/f1caa1e34980e7e6441ac6e1cd6a65cea1da1faa166139bb0910e32748fc257a.jpg",
+    "bytes": 77013,
+    "sha256": "d0197f40a5088d49980590f07c88a29df9de4af04bd4eeb228ff9c5ae98418a8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F110",
+    "archive_path": "设计史/MinerU解析/第13章美国/images/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+    "bytes": 25088,
+    "sha256": "c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F111",
+    "archive_path": "设计史/MinerU解析/第13章美国/第13章美国.md",
+    "bytes": 199520,
+    "sha256": "d2cc49bd889917942236eafe4ee7ee593061458b6508a93d3ad743af6f65f28f",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 94711
+  },
+  {
+    "id": "F112",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/1b5f9f81abf12ec6c0473af9d3ac80e9ce9f1c8ae1cd50d38b8fd9c5a42546b4.jpg",
+    "bytes": 158015,
+    "sha256": "1819ab3a8068bd5ec7c0fdb94311a87a4ef067205c984b8a1ace918190bcb2b9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F113",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/2f8e06cec8f3110dca8bc5e19d371ef6c7f42f6e6b7d0dd272a7f09da3a0859d.jpg",
+    "bytes": 91149,
+    "sha256": "cfef022fcbbbfedd10cbca1488d21f8d4833f5934bc276e3698911ef3097e153",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F114",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/33491c324833324c6de04d54b9d2a0031d307ddafda4cb7e7842f73370610892.jpg",
+    "bytes": 256073,
+    "sha256": "9483b65f6c14984c615f575bfa3245875b99f40995ab2a684562c767d43e905c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F115",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/3404002da68a8605b82ea5a67ed7b043592139cadce8e192115ab5a0cbc59ddd.jpg",
+    "bytes": 133496,
+    "sha256": "9f08a7912685f298508e929889e96e2ebecf783eda9eed54fcbaa998dc052535",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F116",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/3ef2c2d6869fa86eb858963bd2d41eedab8dd1d24b5d08af0b9afd676afc7eae.jpg",
+    "bytes": 87824,
+    "sha256": "5c83fa24ab94fcf7513250e07af77bdc7c03d71c242766a65b2b2e656f6737cd",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F117",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/4359eee0e9ee21f9133f415aafdae7dd5d418da997834ae13b39ec751390f46c.jpg",
+    "bytes": 215659,
+    "sha256": "4c1203c88e4a686372ef97a79f43976d42cb173bc37b233677503f1e22e606b3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F118",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/439839dfcc0d26fb11b3cc3508b34a0fa7f627c60863c3ef1b788ac31b9b54d1.jpg",
+    "bytes": 25887,
+    "sha256": "dbfa237c0a58a782eb9e9332781d4cdc74e0caa15fed738e42b81028c66fd610",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F119",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/46534386135eb042e1c1a96329c33df566146077719b4d0f2fa810f0748d6db0.jpg",
+    "bytes": 161454,
+    "sha256": "873bd2024209ca50119b6b7f507ae275dff620a088e3bbdd38570ba74682bf35",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F120",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/4c0f10e1f4bce8b338d78ddf3ac07541b302cdf65a8675e7d013b2e80618a709.jpg",
+    "bytes": 75861,
+    "sha256": "a011765a780b4e178d5ffe1f4b0b7ba31a1f6fb85463744ba8a512114a628dc3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F121",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/561b39fc05d45b68f909e6e8a50f44a85b7a267989a79fd47a65950365bd6edc.jpg",
+    "bytes": 216807,
+    "sha256": "8f3da248c0d536132d991c54b6dc7551db0b86cbc08005bfbb6c7c99fcc081f6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F122",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/6611f1773632ccd63dd36c881ab3d6c744e48c9e72449e2453ccc39cae1abfb4.jpg",
+    "bytes": 54716,
+    "sha256": "489b2f88f983658843ee16db43c3be51c6c8fca11fb442bad801a0fcb5bc5623",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F123",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/67b1dc58c0f5885ebe1e812af7b627abc3bd775bc7a5aa08019117553cded402.jpg",
+    "bytes": 138551,
+    "sha256": "427f26ed3dc730be1f9c6bcf912b64439b7f145e6f4f553e6ba096f89457f0ab",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F124",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/a4790b1d0d192c0b32c450c0ed5085f7a7d77c57547e7bc07cbc356bd4998e57.jpg",
+    "bytes": 123246,
+    "sha256": "523448d09b76fb888ae816511921dab7e20ff595cf5c0b0e163d0c5f04b9f20d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F125",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/b9c069a795458872815a4e17bad65797bdb7d8c96695507db1a12e3527312295.jpg",
+    "bytes": 166222,
+    "sha256": "ef9eaa513c4c3def6f1b863bd6225df8c446caf52df9fa9fcf18336773e63a1a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F126",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+    "bytes": 45862,
+    "sha256": "a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F127",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/eaaf67eef225b8bad9b796beb79a67f6a578c2147e708f20f810af1210cfa49e.jpg",
+    "bytes": 63553,
+    "sha256": "7988e63fcb5bf474e290e01d5f7485e71a74aad6dd5ed4d5a832f232e7ff9aa0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F128",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/ee6abcd8da909ecdd445516b814e81062653ec783550a9617ffe0db1a5934207.jpg",
+    "bytes": 196332,
+    "sha256": "5f5a357d8319f294e255e78a5adb552782fd2efb461e66d79aaa8da4f1f263fb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F129",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/images/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+    "bytes": 95599,
+    "sha256": "7359a29d740f5a11734a85fb58dcc58be604900627c702983f3bf74c7f8318be",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F130",
+    "archive_path": "设计史/MinerU解析/第14章 加拿大、澳大利亚和新西兰/第14章 加拿大、澳大利亚和新西兰.md",
+    "bytes": 102717,
+    "sha256": "acf58a51ba6c1db17ed16aadc95bd7cfa1dff508955809b31a8f2549026d8960",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 46963
+  },
+  {
+    "id": "F131",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/15f65a07f8ce6c9f2da95ab6030b0d4ee253b8b1b2bd1a07997b51714db18ea6.jpg",
+    "bytes": 87588,
+    "sha256": "2453f808b392dccc5730f05c534aebd2d39784b89def8357e4ee7a37131b6a92",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F132",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/244f39b3c4669f42d41ce10d05d8ffc2cf97af2b476193b4b0b4a846c46228c9.jpg",
+    "bytes": 47520,
+    "sha256": "1a20ed67c7441576571165bb3a2bdb94f30396150bcb9c2042bcb04a57555894",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F133",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/273efe82bad61df684fd7ba064807ac9d4b8765918fdc96eb62d247be4bcd259.jpg",
+    "bytes": 233493,
+    "sha256": "1efb3cc7aa8518473a33a9b505f903ef6e7d429f5e10f7b6a02e6d54786d02b0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F134",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/27bfd18b2e143a592f6c1814bac3a6586c135b884579ca8e48122eb7f012553d.jpg",
+    "bytes": 89081,
+    "sha256": "ccc240f01c391f9cec1895091b8e17c6e853534473c0d9de2821ccf6e5f417ec",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F135",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/27e5ade9eea611c105e7f2afa2c22c367759451eb6b32d0a34be41637babac90.jpg",
+    "bytes": 269761,
+    "sha256": "b619edbf05b4e735afb035c880e08b65de2983aa004116a3fbef59cb3713a929",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F136",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/29c7a938b1d440ad98ea44b15215590bb525f4542d9ee08b6f66b2112cbdde8d.jpg",
+    "bytes": 98445,
+    "sha256": "2f20ecb8b08e1874626b7a5ac7f626d5b0263dfbb25e102b378b40e072cb7daa",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F137",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/420e97818fc7ea662d82828925d829465c3cba8d3d5b46c6ff370448f5e5cd57.jpg",
+    "bytes": 2426,
+    "sha256": "d4191ba0d5abfb4d276fa7553da9f5d02f2511c8d68c7416651f606aa14c456c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F138",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/48e8d7c044659257cc3e35e95c21e8f47e44ccbb3b145db49f36322d93fbf270.jpg",
+    "bytes": 56704,
+    "sha256": "7a986e13581e29cd958495d7e06cf9580ed2c6c2415b554e2bcdd90b31d45f0d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F139",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+    "bytes": 310116,
+    "sha256": "4c48e04e19a32f81ef6df2988dde3aad0689718c72e2c6c49b7753712e066d59",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F140",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/4ca59b3d2b9303df72bdda0676036d1ae640a76cd15439c11d3283e179cce321.jpg",
+    "bytes": 98562,
+    "sha256": "698be056eed18fc57c9ec9def31adeeaa308b335387255f6640423d11c64102c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F141",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+    "bytes": 107565,
+    "sha256": "600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F142",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/52062db5903353627da97ae2c9b761b1dd867634a577d7b148ce1938c434ed17.jpg",
+    "bytes": 160396,
+    "sha256": "43702d6cbc3349c49a112dec0c6af07bf57f1a5dd447be7f3bff37b288034fc5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F143",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/56e89164ab01daf759964965ac6e619c5e88b8c8dc64bfb5ca2170f7b0ccfa7e.jpg",
+    "bytes": 1436,
+    "sha256": "032f47518a3752808106412ad8c3d2e4704a46b38b726ad7abade4c1ab08ede6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F144",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/a0e8b0cef1db662b8b0e172f43dd5b6a7296e8f99ce059946f4a24ddeb0097db.jpg",
+    "bytes": 175352,
+    "sha256": "d149ab7ea3da576ba69dc61861a3f296bb4b409f71d501489f20ecb2c588fc69",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F145",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+    "bytes": 47088,
+    "sha256": "9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F146",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/befff9138473d02deccf9b7594bf967fb1cf7aaa06aadceb10b9eca44c8500c8.jpg",
+    "bytes": 1762,
+    "sha256": "75effa27162bab4a0eb995e81e069887ad9fb029163f5b3a30df3bc40d12fdb7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F147",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+    "bytes": 71398,
+    "sha256": "6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F148",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/images/f21dc26513407bc110b226ab4bacced8cbbc8878421f2af620d334265cb1ed10.jpg",
+    "bytes": 1863,
+    "sha256": "7ab3502a43209eb391887559a7e118f36ada73bf5acc0603e9a9f83408b9f027",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F149",
+    "archive_path": "设计史/MinerU解析/第15章其他各个地区的初步工业化/第15章其他各个地区的初步工业化.md",
+    "bytes": 89414,
+    "sha256": "57f8060c6573794806182d94e2c4b7668fe99d01878f553d52ae6cb521bece73",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 41222
+  },
+  {
+    "id": "F150",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/11c7c194ab74bd1e2e30955c0585de8a11b39f2370a51a25183e23af66b17ad7.jpg",
+    "bytes": 118967,
+    "sha256": "c516f8e89f32a7b1ec56a5b7741c4ed9cc3499f17fea4e56e12c65013fa0e21b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F151",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+    "bytes": 144597,
+    "sha256": "deb494de56632e07c1a7d438ee676b244391055ff3a7de9c425cef444ed8eb21",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F152",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/1e528a4575095d3a104fe96e3040098ee9be9f2749e89a0ca2eaf7feb88a6b33.jpg",
+    "bytes": 105637,
+    "sha256": "58843fe10bfaca4ad43330b586b7e79e4cf2eae781a95ee151882ef3796b0501",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F153",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/2e59d2710cbf3cbfbf2954b116f4d28f5825f09f84be885043f5dce63dbbaa4c.jpg",
+    "bytes": 257310,
+    "sha256": "47fcebf86ca7323411919030fe3eaa8d7b99b4151b759fe76c38f166390da7ed",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F154",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/417866d7384def1f9a2a7889bbd54a7c7cc2250848d3424ef28cf4c4c2d59bfa.jpg",
+    "bytes": 46591,
+    "sha256": "4043b1ec361918acb7c36e7dba0ae56a56e4abb8fc7dcbc8cf7cf910f6228616",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F155",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/5266c11e120144a1e4ec3551826f9cce2d68842692d81fc8b1ca4038d37ca3c6.jpg",
+    "bytes": 114658,
+    "sha256": "e7031781ac3d7f47e029d53f94f1ff4cdc27689234a1147e4bb46dff1d9a6095",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F156",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/7f50768933d2e1ff3e8bf3af71919ed03b92240c9f6290ae27d491aa19e860d4.jpg",
+    "bytes": 106450,
+    "sha256": "30c06abc0b3ccba0e8cbd2d6bc1f32e76f8914e1348fec47a02d485a5ea4f7ad",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F157",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+    "bytes": 510190,
+    "sha256": "f95ea4a18c47b5c211e1a888524728f3919876f600ec3453a20f56111cab3d64",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F158",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/a5c908e19558e675e51d6024854922692f2dda8f74f69050efe0e5e68404e909.jpg",
+    "bytes": 112238,
+    "sha256": "028ca917a1a054d1691a6340e9b06fba285268ea8fef1d8e7e2eed8232c9dbbe",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F159",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/b62cb206e55d53bb90d6ca16b43d8c1f6017baeccbf9c5f8ab5f6d0faf44d369.jpg",
+    "bytes": 77714,
+    "sha256": "3961862bd65ef24d4e801a9df59234b4e3f2c3b6d7e759ceb15ec70631e36188",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F160",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/bc8cfefb757b972419d618e1ff9ee771a24456289b2b8116e032e51ce5dfdc33.jpg",
+    "bytes": 57103,
+    "sha256": "b345ad1c5a1e4cc7d8830105857db030b3d1e3f37164d1f4fc74544ff7015951",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F161",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/c9dea9e3fd53c09ca30d1ca9be8979df2bdd22ddfb294d3848641d330881e281.jpg",
+    "bytes": 91594,
+    "sha256": "3b15f57d83c9cb30353ef55d0ba34193a3c4e2f53473cc0c1ff00751193a80c6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F162",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/d44bcd6411fbda882d1d8c3ed01140e3ad089ce471ca77931ce0889ed4e88dac.jpg",
+    "bytes": 187387,
+    "sha256": "ddd16db12dcc77fe08212aa38070db595d1ed2a6407576d2d4f8854179965205",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F163",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/images/d457688aab7aebad130cc61038a9838f3874a3fc4ecdae7da41021c3e5db9a18.jpg",
+    "bytes": 88740,
+    "sha256": "a0917823023c42ebcfd292ad8e5eb5e5c525e8e04349b0b5a1f6359ba522f256",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F164",
+    "archive_path": "设计史/MinerU解析/第16章亚非地区及前工业化国家/第16章亚非地区及前工业化国家.md",
+    "bytes": 66375,
+    "sha256": "c2fd00c5a56a1df0ce2081bae5335e956b3db64d91c82b5085851940009c1f20",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 29595
+  },
+  {
+    "id": "F165",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/1235e4f1516acbd303f97cff1248b4be8ae9cc78926d3cd5ba50090ec96553f9.jpg",
+    "bytes": 222156,
+    "sha256": "9ab039ab45672c2854632d8f22dbef7f06f4f60513f13b650c1489fbe3119a8f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F166",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/12c92c41b23de34d4cc0b2ece3d6d574aad7d55c3069df56972b57625e423dc7.jpg",
+    "bytes": 69402,
+    "sha256": "a598b985daff0c1e56065d962348780d5f6daa2e79d8e2a781e55e73d6d00234",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F167",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/1edf7d090bb1fdd08bc185fcbb5d1d8590c509b6596af526bb657378d7782a05.jpg",
+    "bytes": 74745,
+    "sha256": "4c3e8e8ccace260238606fda1cb824ae6304a1d15bc9ef6ea4cac7fead895630",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F168",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/1fe04dcc6bafb3066fcea4407c787496a9f0d928744c5e914e218de687af0a59.jpg",
+    "bytes": 66360,
+    "sha256": "a2ff7183365c3ab60c4c9f55c82f718680fc9f96d24dbbf60cc1648a391b32df",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F169",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/25f08a211340c63e31950b4fc73ada25c7f409025991dafd511a60b6e14a3626.jpg",
+    "bytes": 158108,
+    "sha256": "3fbd8b3c3cf41ec9775b0f850855ca892df56e29d9e2aa182cc3e6b5b80d38c7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F170",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+    "bytes": 75953,
+    "sha256": "2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F171",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/31059fc1e83b723ec3c5e83a16fc0881325ea52e0033c8d346e6e1d8cd2d9979.jpg",
+    "bytes": 65945,
+    "sha256": "1ca707fdcb80f9bed5a33ff015e78eda9445841f93c62a29feae86bc8d628dfb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F172",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/35b02854fa2f669665cd7fbe9529ef8615fd17cebe52fcec20241059de96f8b5.jpg",
+    "bytes": 93943,
+    "sha256": "25a740c634cc76fb197f432704dec0a08e4c82c3174e7fb58c5d2222349c2f0a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F173",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/3c963c025f5263019445028b70283b9d9b3d356a8b7b71bdf4a5a14aaccd503a.jpg",
+    "bytes": 70868,
+    "sha256": "74e57df1c422a7c69b660c003aa221d83fd03f0b20834fe5145f2a960b1ef6e9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F174",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/4151f03e116484dca58c063253b926ae29a0953b630fe88ead9336588fc6aa6a.jpg",
+    "bytes": 36411,
+    "sha256": "df106f4824b75741e8777062dd191c99d0740fed9a67019e4ecedb222abf68b1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F175",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/53c09320873eb7f53b4ec1fa4f009153d2e52169cf2e2653aaba736dfd1969c7.jpg",
+    "bytes": 29591,
+    "sha256": "32fd582313f448c011e20b54ade1b47d913c4f7bd390c7417474ec4d8d6fd9b6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F176",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/59192354c1fd8784127fd2a8218a2cd62bb57070579ab571004eb69879571220.jpg",
+    "bytes": 33927,
+    "sha256": "c322fe0fa8e9d41d858b6976a4b34d803b4f295148bdd995f237f82124438869",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F177",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/63e2929c4da976c6955efd3ca0d9ddc0ccc8aae8400b38e5e971176ac5be13e5.jpg",
+    "bytes": 62659,
+    "sha256": "fcbd880bea92f10543e5bc0266fb6b3db1b6951564f5cbed22d2446ef2e2ca0e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F178",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/7abe4ea3c4c220cb7da40e4b11a215e165ea9dfc21d3cff1132f97cd2abd83f4.jpg",
+    "bytes": 25283,
+    "sha256": "9dcc155e0535169a2a8ee1fb091271a287124d40d518a5443042172fd0627a59",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F179",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/828d0fa872030101554286bdc789cdc6ef244f48f2f90cbb92e3476d2ca1bdb5.jpg",
+    "bytes": 55448,
+    "sha256": "829c78aa4e81d92d6de31be3bc2baf49c21b7194f4c0186d37bb35a8ac85bba4",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F180",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/89ed2b833c537b37774335b198f14579d703a1d774f13ad74c2d7c4a92e5ddf9.jpg",
+    "bytes": 78545,
+    "sha256": "269e1bf29d31fdb3907168f010aa79576714ddcff2eee93b4609535d91ec0a26",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F181",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/9afb03a0b9439359201c2642e5a70e3d14247c0f07429186d59e61eb3b6e19a3.jpg",
+    "bytes": 255260,
+    "sha256": "3f613d13e19140432d0be18d2ec9f8e2ac2b52050d70361ea195e6c908391066",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F182",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/a0f2bdb817328b81ceab6c2a5c013565be223b223be52d9b3a6017796685c7d2.jpg",
+    "bytes": 55565,
+    "sha256": "82141beec5fc7a1720a702a2eb1f1d1c944223fac08422e0c7528e9fd74578d9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F183",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/bc1d28b58be60a877b56c237834daaf4fb64a564ef4ee8a6f1eba63c34e09a4a.jpg",
+    "bytes": 48205,
+    "sha256": "12c510bab6133f6ed991625f3a4e05716182b4469c9d2ebf8d828f0fe3820131",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F184",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/c1816cb994a853776590f9f9bcadc325bee4331339c8ae9c675ec0b28acd9b72.jpg",
+    "bytes": 97327,
+    "sha256": "e25a18f49a489c640cbe0bd8c2d3b1826367bda42c059640d8a897d00620ec32",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F185",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/ca73658bf8475d10bd93e699ad28d79f8b86b1b8a8d43e57244bd166b5249b4e.jpg",
+    "bytes": 76666,
+    "sha256": "050b60e1c1dd2c2897337cefef25e4e5c53b8caa272527e65a05a1e07e685a3b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F186",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/cf4b2cc350adf71a1a2a908d1e17a4b6f73e289bb8b8975c1f70df55aa2af34c.jpg",
+    "bytes": 42594,
+    "sha256": "fe07971c9f088702fe626fdbbd26f7c5c12e8ae049635bc3eec759521805631f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F187",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+    "bytes": 87731,
+    "sha256": "ba64e73e6dc8d05622bcbbd04ad239c15c1d80696d88b81f81e4592b5c41fa4a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F188",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/d0bdc3394a4f3003fa6fb6583c00743b7e99a608605dc1d33335ad76f97636ba.jpg",
+    "bytes": 40986,
+    "sha256": "02b7c72fc7187831f20322d67c4e5db28746dc2b0b67c5efbc73683beafedd1f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F189",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/f1c307657e96f3c63b0045d9735b42aa573bd82cf9c637ec296dfdf43b73bc79.jpg",
+    "bytes": 66479,
+    "sha256": "aeb0feafa887bda7784bb65d9305fa8204a3e0f8a8e73536cd72f02f6792b795",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F190",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/f237c796dfa7597508c111dbc86e4500af00ff1d8b9d6d520128e9cd80f05726.jpg",
+    "bytes": 57545,
+    "sha256": "36f7a7c5b9161dc17baa6f868f13a093095ccec94275cb59084ecaf1c3a38244",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F191",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/images/f4da93dd5fdb5d9648c4e83c21eac5801238683e51b5347e161b9bdbbfba4136.jpg",
+    "bytes": 49668,
+    "sha256": "809f9dcc86d3c6063b603bc27597e0117276c9ba8ba4f54a88130f316080c33e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F192",
+    "archive_path": "设计史/MinerU解析/第17章 欧美现代设计/第17章 欧美现代设计.md",
+    "bytes": 175238,
+    "sha256": "9d68a078b4742a199b8ea0b37270b8f81e5e55c2aa3a999e4c8605f19375f637",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 78159
+  },
+  {
+    "id": "F193",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/05cae3fe9ddc3fc14cf5e3788381a84b6a79616b228f2d5e02f60f966b195b12.jpg",
+    "bytes": 71117,
+    "sha256": "cda9f7293940063ac7f6d2946ae0b5175fe55a592c2881a8d3d1f921e9882df0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F194",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+    "bytes": 131744,
+    "sha256": "de1101454ccc1fb7f2a658b4592db41b9a86b8ab76f44185b2201a105e4c3120",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F195",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/3776aec200ac9ccf53924dec61f706e801b7e20b975d3b98391fe4d143b1e534.jpg",
+    "bytes": 72771,
+    "sha256": "e8c4e8beaaf9a6a2e0cce40f552f70255232687d1f361dbbe24c773a38add2d4",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F196",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/480be9b0b583383d417d39904e864445210c694c66319502c49851aa700fa118.jpg",
+    "bytes": 84650,
+    "sha256": "d09bb79b1e402f50617fd56d59e8f84744df1f0154a91f84df72025868f08c5f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F197",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/549627de4bfcdaffc50dd8ad7baf4f0f1d354a0812f7dadb9c2b2178786d0235.jpg",
+    "bytes": 64121,
+    "sha256": "d1f6b1ad024bf49ff05ac517eefd45d2cbd50cbcbe8c4503aef0bdfef5c390af",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F198",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/54e8b55bcd213a091a8a6fec566787626118c5e1056496c9e7f4b5fb50e4b3ba.jpg",
+    "bytes": 59815,
+    "sha256": "4ac3eff29d3b4a9ccf60553da6350a0a6903b4bfe901533a2db7df767688a58b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F199",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/59a474f1e5b80eee119a720e601ac1770f1c63a3877d55897a42d547bc7e27d9.jpg",
+    "bytes": 110114,
+    "sha256": "8740f3ef1ea1332c68ad88a799c2f39ce94233c092801b78e0bb40949667c182",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F200",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/6073a0c2da000af76683f0d368d17d60a35df68b93f5983d3c4559bf2bf805fc.jpg",
+    "bytes": 146350,
+    "sha256": "4589ec3358899f22c60461ee7b365ef104a91381b23c884e9030ee162bb93e32",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F201",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+    "bytes": 70834,
+    "sha256": "1542421492e1bcb80a6e0bed5fa31ac87fe8e3831410fb92e83335e5ce0530c2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F202",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+    "bytes": 58465,
+    "sha256": "cfbf1796d21f0641caa405a2285d3e9615da5d0af17eb0df001ccbe9e425e4c3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F203",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/853770596c85ee7f7f37ce6101dcd97e1a5b93474bb6d4b0b741579cc59c778b.jpg",
+    "bytes": 109489,
+    "sha256": "7b3ab2e9252e5f7d55d543308bf53ac7200e987b129c1c53ee920df37394d444",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F204",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+    "bytes": 38673,
+    "sha256": "22aa5931a8748024e8be769741d3ce6dd38cf06c332d02860fe18ed8ae1751f0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F205",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/a066e0b65bcb77eddf6836f8483797d50a4413d717145db34f9c25256bae1e24.jpg",
+    "bytes": 141237,
+    "sha256": "202585a672e6e93476a1b3037ad460f515eaccbb3ba6eaf70f4ed4e75bbdaeac",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F206",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/a0988fd908a888527e35b252d8cc1d9c4e4ad6c60e8e45607602c4c4d33a0703.jpg",
+    "bytes": 53761,
+    "sha256": "9e04dc8855aa721f9654b67d2ca2585c9a1376d4901bc5694156f35f0a655755",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F207",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/c586b0b673f6a249d8766153f63ba09b1898466c749beb428cfb9b8e6729e94c.jpg",
+    "bytes": 85601,
+    "sha256": "5e3592caef3b8f11678eb313f5e82ecb0178d375cc3120aa52b13f9b90307e61",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F208",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/c7ccad008d5ca4d945d86185350ab9c11c72434399e34622ff491bd08b005aa6.jpg",
+    "bytes": 47190,
+    "sha256": "7e195eea8877c1556d602216319873e19c643d51c52465127194ffcfe8ace5a6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F209",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/cb60153b576bc2a1e76d20222cdfbbb627e89db179977539549a01d8e2f027cb.jpg",
+    "bytes": 116479,
+    "sha256": "e63900299d7aa9e1de17aa8c2846ef5323f1deda40f8ec1d978fe61d05b78a64",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F210",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+    "bytes": 52406,
+    "sha256": "db09ae93e512c00846af068b49883a90c1e03c20d83a6ec1db3037d38c41c355",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F211",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/f06c192b74bd7c2d0e66c8aaa08f32634c00f7b716c1055ea4c8374563103bd0.jpg",
+    "bytes": 72797,
+    "sha256": "1e6d56d5ea2197ca4d256e0bdd9de26428ce9868d0ea9376e906b623f836c251",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F212",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/images/ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+    "bytes": 75130,
+    "sha256": "dba627d163b5c5ab267878494eecca08fd5b353df78567e3b0436d74a51900a1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F213",
+    "archive_path": "设计史/MinerU解析/第18章 先锋派的艺术与文学/第18章 先锋派的艺术与文学.md",
+    "bytes": 87627,
+    "sha256": "1af38e747079f3fd05851c3609c10da960bfd4d1a6da5d2d2744d92436214cab",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 44885
+  },
+  {
+    "id": "F214",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/5f9a0d1dd60fc9ad83115bda0f4c6f34ae61742f05a3fc0b9f9b4e8396d93df4.jpg",
+    "bytes": 137622,
+    "sha256": "fcd6539fa27392fdd2ca69473466fdc5b14543fe76a7ca36a72e5592397b2a80",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F215",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/99bfeac72693b92fe3b3b5b5db92e0619ad96aa1b4244aad085289cecd1e6b48.jpg",
+    "bytes": 167669,
+    "sha256": "4769284c020077afc0ceaf0b1bbee873cdd1da553f7da879b508b608b6bd9d61",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F216",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/a4ed246795f24facf571a6a3b28e6eb22c5a43d007c6960e5113cd3ffd8c0818.jpg",
+    "bytes": 135412,
+    "sha256": "5e3a0b7aa9887bb4bd597da65295db61a2c052c0dba9ac47ac900d24eb40d81a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F217",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/c2a6179cbe6899e0add5977f705743a6f06164d4f84fb0919e5b8f51f83bf03d.jpg",
+    "bytes": 157967,
+    "sha256": "7c6ae3c539a5c7686649d30885f3c75ec07f2a9181bcc50e26d67513a7d7003f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F218",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/c55b78af90eb73ec8581eae45cc8557d42b72677656e515a155fbe2441073629.jpg",
+    "bytes": 121357,
+    "sha256": "e20e95a9a84db07da458633484b955990a54fc19ba945f2f4bff00d80a105141",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F219",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/images/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+    "bytes": 128910,
+    "sha256": "a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F220",
+    "archive_path": "设计史/MinerU解析/第19章第一次世界大战/第19章第一次世界大战.md",
+    "bytes": 25491,
+    "sha256": "2e3a3a88e036c0d2c941c637d150dd12beec93dd50786d22c7c7680410e746b0",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 11356
+  },
+  {
+    "id": "F221",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/0dd9a6ff806cd622570093ddaab06b4d4223d4c7952364adcefbe8ac538fa71b.jpg",
+    "bytes": 44595,
+    "sha256": "aef59e2de6fc7ee943fbd21618775eee7c865c792c534e4c69011f34a03429d6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F222",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/38653cb5e216dfc5d3b418e4e9561ec7b95aca5de5a2cb6c5f4a8a4293c6309f.jpg",
+    "bytes": 129968,
+    "sha256": "7a9dece357196263cc28cd1f5c4f2a6252cc52d98b7bd0a72c86f8d02ac88401",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F223",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+    "bytes": 30035,
+    "sha256": "1f5ce8c8318d714d2ba5dd54bd52d0d704afeab19457268dadbaa35e4dde8419",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F224",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/708e9331f9928db56315b6fb9d00023b329ea5936382da72ab3c129940128329.jpg",
+    "bytes": 38746,
+    "sha256": "1a8c0215bd931f509d3d6b08b8603186174040d2befb76fcb1784b3b9167fb10",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F225",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/9d406d8c40c287c6080a750fd91e24dd6007c70f04a92af60b86f15fa0583d6c.jpg",
+    "bytes": 69020,
+    "sha256": "b0112bcf3adb78f1552061da47a5d21422f6786dedc5f874bd369ecdeee29a31",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F226",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+    "bytes": 62909,
+    "sha256": "92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F227",
+    "archive_path": "设计史/MinerU解析/第1章 史前时代/第1章 史前时代.md",
+    "bytes": 24375,
+    "sha256": "b24c5bc3743c195a776f0d8b87160d222c7d1f6d380f8105193a05acf2048bd1",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 9519
+  },
+  {
+    "id": "F228",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/1041e8300f31fdf666ee2a9b1c648102cffd8f556a3e2f4cc109dbf392b8eced.jpg",
+    "bytes": 147851,
+    "sha256": "4a2e2158af89e3dc49a8ace52bceab8c77a3477aff23dc5e12d16df6ee61ad4b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F229",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/5e24ffef7667c6e2188fae57d2efd56e292fd93e9a1bab377f999f71dd721b69.jpg",
+    "bytes": 65514,
+    "sha256": "9a15d80a78bb431a5cecd90fe9568b5495324fede5d5128fd220402a757624bb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F230",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+    "bytes": 115621,
+    "sha256": "91320f1fdf8765a5c2efdab849ddcf5e510eece694708670ff16d9605e1cd802",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F231",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/853e5986eb6c561d768717ee6082495bab551962347a75622089746c99c0a356.jpg",
+    "bytes": 61571,
+    "sha256": "0c6070771f60a7b7a602cd2455f49c54dc6e563ce8911f813e32a0e9e2fd1187",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F232",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/8d5af5582b9991706f6bb14a4d6a9c5f40321e29a5439062ee0c4c5403e00086.jpg",
+    "bytes": 169211,
+    "sha256": "1b6bb0c2019533037e1abe62f33007c0069dc4c1d948dcd5d897ba28a1a50e3e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F233",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/99eb98091a03f56ad0a7a1252cdfbf0c0e6d8d5061554538fb1e543ebf25916a.jpg",
+    "bytes": 100268,
+    "sha256": "2fa660d9f4dff227a92692223bc08b4a4139c714f9b13bac34d0db75b9c672a1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F234",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+    "bytes": 334178,
+    "sha256": "93d207565b22ca13bd7ed873ffdcdf2cc087ef9c14380642adad8ff4f236f4e7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F235",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/b6b17529e14b176605f1e729589786446610402410306ffde69028500762e7c3.jpg",
+    "bytes": 50443,
+    "sha256": "cb2356a91980c267b6ccc331997b2ee2f956da3d366b3fbedf6dfb85ab9ca19f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F236",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+    "bytes": 59057,
+    "sha256": "5aab878b1a6e57e024afa3104616d50597c7b66478d62ab0f52d0b57443b2755",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F237",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/e17c421260d08807c0b68258be0b88cb2f2499ac567ae18c488a22f00543e3be.jpg",
+    "bytes": 260076,
+    "sha256": "e7a0a308b12e540faa600ba999a072a445443504f4365afda5b6d33f0a38405f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F238",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/images/fcc08832c4efe96205ced799edaaf098db155e9f3c75dbbda514f76f7c8b3f37.jpg",
+    "bytes": 154607,
+    "sha256": "576e765ac7cf930a9e75b203cf343bbb24677b36726e44a1f104501c4e599b51",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F239",
+    "archive_path": "设计史/MinerU解析/第2章 早期文明/第2章 早期文明.md",
+    "bytes": 54389,
+    "sha256": "30af409a1a63bb3a825019ce6aca8490e8056bbfa25801ab8e40819cc475aff5",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 21398
+  },
+  {
+    "id": "F240",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/1e55d6c3ea91a0d0cbd7049757edad55894d371f6acdb1dfc579f8e3b3cee808.jpg",
+    "bytes": 84074,
+    "sha256": "ebb4f2fd10987f867f98b4ba8720f834262e25b4485d58c57d7e95284691452e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F241",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+    "bytes": 95918,
+    "sha256": "57d3cd653677a395839a6b0fa08c11bbe640292e78c4199d518be7da93f60413",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F242",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/531a2162c0ac636b164e71287f1b49e2db3a8cb681e1a5312611aa6f8ca244f4.jpg",
+    "bytes": 209462,
+    "sha256": "ebed66d928a01ef7e7efef8eda6c59aa8d887677572edd74616df9e33773d295",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F243",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/846b94832a01788b7dc52d07816eaa576ca98d44885edbdfb062a84ff3edbb2d.jpg",
+    "bytes": 169990,
+    "sha256": "23156f4dccc658a61d592adebb8711e4b3598802d09799165f1b9ef9009f4817",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F244",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/b52a6307bb9aa31f5c9de8727e283bdc2b8c41b4ee2f146256920b6888d1c21e.jpg",
+    "bytes": 227961,
+    "sha256": "bf697a5ed291bf520c8b2cb1a5a5af423cbf56d18a9888a78e476ec48a9968ac",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F245",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/be185611f4afd67064f10ee5d48412ded7e2935b2c60d1a1ea4677f6d267b535.jpg",
+    "bytes": 71187,
+    "sha256": "4722fd13ae1e36341523611570defeec04baf361976a2d4824effecab5b8824b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F246",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/images/ef225574d865a5e6b152f490364a7a32952ba324b675b1c65051a9410c3f9ec9.jpg",
+    "bytes": 165320,
+    "sha256": "612866c5805a9527c1be3c1d36c5e904891f9a33d53e989adddca9e1bd2c52b0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F247",
+    "archive_path": "设计史/MinerU解析/第3章 古典时期和早期拜占庭/第3章 古典时期和早期拜占庭.md",
+    "bytes": 34037,
+    "sha256": "1292a134234c2ca5d3e695d30ba7a07e9926fcd3d73a6f4500bf5ae21e342ae9",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 14286
+  },
+  {
+    "id": "F248",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/086abdcc7ff212ae1ef7934a16ace4c42eb45b8de6fce850f21c8e26f923120a.jpg",
+    "bytes": 95570,
+    "sha256": "df053c35301cf2866591d831823a64935d9c2c1e7ff353f3a769bcc59a010c5a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F249",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/0d78f9a38c8088c24e062e7c9a5e9de62f8b98e1733eacc3a48e805c51375ac9.jpg",
+    "bytes": 575158,
+    "sha256": "c3d0ec6c5133d6c03c0b20a64601da6cc6f5f151de125e89a3888ff59d01d154",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F250",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/14efedcb8d307423c33ce33d8fa9709fa3a473b3c37d999d99dc2f769f330030.jpg",
+    "bytes": 117234,
+    "sha256": "7fafe64ceff0c85bd60ecb3a994b37ff8cb89909f021877c45622cbe0baabe49",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F251",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/4f2a0725f5587c034ca4d94ed8764a09bebaa54f6050bbdc0c710266c1882043.jpg",
+    "bytes": 83427,
+    "sha256": "fc80662b4b29c561551319c03830f0283073292c420d2797bed0a5fcf99228f5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F252",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/5055b834e747b52771600088e2a2975322da09f11f71334b6d414f5beca65c31.jpg",
+    "bytes": 46406,
+    "sha256": "db1ee2bc9a785e55b64336f36ba7bd0bd0fc7ee6e41f64f5fbfc364a66e2407f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F253",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/5af5ae8c3f1b5a70162d0789996bd48ec7f2776711e3f55e8156723bf6c00b4b.jpg",
+    "bytes": 58573,
+    "sha256": "41fdd1a34d5e5cf323ded18575ab6aaff1e5507f990034c5d84051f780351da9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F254",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/6fab2410a49f50eb4f1811cb93b65c2ac830ff793d38b451db1f9361862d7573.jpg",
+    "bytes": 89735,
+    "sha256": "cf789ba8d095e2972187b2ca6b9282cab30e3b45d32df05f730feb6ad62fd93a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F255",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/d3fd73f31d804133b73c79d05f2125ebdccfc562f038b6338302ec21ef7d0ee7.jpg",
+    "bytes": 55197,
+    "sha256": "4752765c321662bfca70ae4c977a2fe19a73a2e0d30403de80ff869cfc7f969c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F256",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/images/f5da6b28b5d02496ec7239f46a1bb0e52b359db4e57a1cf369476a78be98d994.jpg",
+    "bytes": 307368,
+    "sha256": "4857090b02d3d4edc9318304f06433529f1a1de6dfde964c654899e3a73fc450",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F257",
+    "archive_path": "设计史/MinerU解析/第4章 中世纪欧洲和伊斯兰世界/第4章 中世纪欧洲和伊斯兰世界.md",
+    "bytes": 52905,
+    "sha256": "aedaa79cf55ec2c116455c58fa3fc27863a0c1f2b0c0ea2d3211ed08f5e4b433",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 21307
+  },
+  {
+    "id": "F258",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/1e9aa25d97509c28da685ad52c60499ed53e64727b2da4ff201b33f834252e16.jpg",
+    "bytes": 88567,
+    "sha256": "e5a37b38dc7d98e7a058eaeb85f5fe22af69f55bb27af49ac38bfd973107d351",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F259",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/27fcc869999961baa97c6f376e6d86f633a651b2785e42adfb3abc3afb07d103.jpg",
+    "bytes": 48084,
+    "sha256": "4a0b2d243e50f45dbb8cac35096cc679818c4d93d74016fd42944962a2005171",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F260",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/3bfacb44c1a464acdca101f1e6c26c3e9dd5ba09a8411128be1d0d71f0ba5bc7.jpg",
+    "bytes": 262912,
+    "sha256": "518ab2a83a4ee82e3d27cd217d33b460a63374d310215caf194c693290adfa8c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F261",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+    "bytes": 344087,
+    "sha256": "52bd3207372191709d6987a6d6b3111f474d2b7c00dd52692a2efbfee639bc2e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F262",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/620537f953a3a14f1bdb046945e216378098c827ae422c500e56b6d803260b91.jpg",
+    "bytes": 260452,
+    "sha256": "a39058f1f73db36a44b75cc0dce14786762fb90944b8aafed819180d58bb5385",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F263",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/63ee01efcd7eb7d71d485597591af25be73101ab237e566daaaf81743c3af07f.jpg",
+    "bytes": 286462,
+    "sha256": "86fba861c7372c53c74c13525eba4201e131594170c75326a602287d8c573104",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F264",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/6bae89ab9dd14c3306bfc31ea69e2b05a2a0b5a98f3a02321b3fdf15dd0b4544.jpg",
+    "bytes": 83747,
+    "sha256": "d3899ad9c7b29288ed216517ae1fc1e3ba79226e19c5b985f2922d35f34c8996",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F265",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/9e3c9909852271b2120926a6771c6c589735a20dad61db1680040aaa8dee4fd8.jpg",
+    "bytes": 111679,
+    "sha256": "a7af5dbff686708b3af95774a035c1c253d149615e7bdc275a47f7ce500f3a2b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F266",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/b04957f11b44ad6a45316b999a75861e88999270a788fd0c37c4f759e85e2f87.jpg",
+    "bytes": 282702,
+    "sha256": "a1d0a17600703cdf2af570e6b152745f8fe7fe144af380f493ae8f08c908878a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F267",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/b32bb9eae012e8bee820f59f1261b0dd0571bff390171a6a553a18de514b37f5.jpg",
+    "bytes": 126636,
+    "sha256": "05ba346ffc8f308ac6a5a707396a3a7f8e06cac251e9e6886af7f757c1b1cc19",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F268",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/images/c2a1247d9077b2287a03be54eddfd41d46c66998b0b5082cceeac259e84f7be7.jpg",
+    "bytes": 110202,
+    "sha256": "27af8cdd168132fe5c98efa809f1bdbfdd520364ab56e5bb29ef865eaaf0d0a4",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F269",
+    "archive_path": "设计史/MinerU解析/第5章亚洲、非洲和美洲/第5章亚洲、非洲和美洲.md",
+    "bytes": 47084,
+    "sha256": "d4787020e702c373b8523256cde505a070d1a1c41badde9b44c3ff3790993e13",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 19666
+  },
+  {
+    "id": "F270",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/096490dfcafff6b31ce9dd38e8d13eafd560e8b3dd6cb2ee0f68a7c5605a5dbd.jpg",
+    "bytes": 10256,
+    "sha256": "d0ab3ef9d024725102de55e9765ea76631737de896747f3d692bba00beb6283d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F271",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/09656dda6a3827b44ceed3731b5fa48f289f2b36095db20291e4d0fbbbdf3e87.jpg",
+    "bytes": 12281,
+    "sha256": "e4d4fdc4f7fc4aaa828108ac5a8c632af9ebdf008eba408c041e793c3bb2cb86",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F272",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+    "bytes": 246255,
+    "sha256": "cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F273",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/20e948e4e2ec9381b290a546f9d5ea7ef6b77b792d54526df5b7601da5a7df6f.jpg",
+    "bytes": 12840,
+    "sha256": "aa3ee6a9c29c4aff468468bc48e42ad68f122c7cb315b72acd89011f3ddfde46",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F274",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/2a1f78f00a4003c175617e2594b7ca434eabd016b86c9bbe693c56563bcbbf7b.jpg",
+    "bytes": 153231,
+    "sha256": "5acb81d66e21f55965ccd0024f93c830080d226b61f9b1ba115cb1498f012f09",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F275",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/395e35f57222f58616ae0655e911e5ea14ee5c79b1dfafc8bd555f8d1bc55fd6.jpg",
+    "bytes": 19929,
+    "sha256": "a5247e66dc4993b9260ceb44ed29dc099eb7bafc13e2c9e91e2023ebd81c3c45",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F276",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/419bd27dcbd215de88c2ccbc655901283f3daa8c1fcc7e4b269164f45ffbf8d9.jpg",
+    "bytes": 10434,
+    "sha256": "eac46d8313efebcc3acd136d1f29908918dcc75da4da76fd4c8f90e962b9aa5f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F277",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/425fd4fc239fa5b457e6091e7febfb72ccdfdd3645d3c12ee03f4478802c43a1.jpg",
+    "bytes": 523518,
+    "sha256": "790e3f3d6e1944f036c82563e5c2d62ecee5b02e093d9a01c40d95d48dd2149f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F278",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/4cabb26b71880152f3680d5143135826ffe622368088e90eb8abf50ac92c5be0.jpg",
+    "bytes": 11761,
+    "sha256": "4b9414a0ce3328ff2d00cc51216f1501ab54ff82f44600bdd2ae88a9e8f71931",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F279",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/57804356f804149a6d43baec7a8539ba88d35e7633218adcb80cfd4fab2d865c.jpg",
+    "bytes": 22023,
+    "sha256": "4136a6627cbddb8bbe8cb372536ba4bc6c131d1e8565c465d282bde4b5c27562",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F280",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/57d9ba52ea1b04b3a8768d18f6451076824efca905740f85097d7b5206f60bdb.jpg",
+    "bytes": 216632,
+    "sha256": "f9bd9e4e7af3eac017ecd2b6e39d94efaec9bf0a7037d6b0e743283ae5aa2376",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F281",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/5aaa5ece3ed05a9b11af4c9245983fa53b80434b8568f68ebce52da8abcfafbb.jpg",
+    "bytes": 11435,
+    "sha256": "f1d776ec254e63fedc8ad4ba9eab68fb2e41e51f611446dab2a9fed6766d03c9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F282",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/6016a81bd8e092e65ef7b4346cd13d44b9dcf98ed4e6681c6f45bc39c5a5bfcc.jpg",
+    "bytes": 207174,
+    "sha256": "f1c3ecccede739e1ff3979fd03458489702d2cb8ce2e75c9f5382a20c5265f38",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F283",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/6167853ca088cea1a554497a732bbaaa149a3876c7be8e664e60c0d6263430c4.jpg",
+    "bytes": 11260,
+    "sha256": "18252f39e8cd9715ccb69d5eabb5177a7d16bbd60b99291afb11c48715b6a6f2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F284",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/62b93322b0371a354479639719899eca4f99da68e2b587807d7fc4c17dda0c93.jpg",
+    "bytes": 9888,
+    "sha256": "58fea219e4e63bd3ba40f9c7587ea93c5e96649f1a01b3d4ea154caf9609c203",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F285",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/6766a964f260748c19a87ad981b8561af96eb27f87ec4daccfb275ad16f23d39.jpg",
+    "bytes": 7512,
+    "sha256": "bba15f2d415c1e379ea814f0717742938ffd4bc180676fc616d7bed5496d24bf",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F286",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+    "bytes": 79282,
+    "sha256": "b5988ad79f02ac740d6b42b47550bcd5bd3394c51e51fab28dab17a7bc711dd0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F287",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+    "bytes": 44109,
+    "sha256": "35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F288",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/839d7efeb994822bb278cb4c9f4b37681c0f54a02120954df73fe9c708d5fced.jpg",
+    "bytes": 188587,
+    "sha256": "81b678d85dc65718b64326599aabe09931499619e75afa5a6bac48dd74232269",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F289",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+    "bytes": 44747,
+    "sha256": "8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F290",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/8cd4240c1fc3c74be27a9924d62661bb7f9e6d677af190ef5bc1cc969bcfe567.jpg",
+    "bytes": 86633,
+    "sha256": "17753fec16f27553348e39f9da10ab62210c17b7dea154deb7ba92ff896b96da",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F291",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/9ca457452a258e56a899660df6e63fe148114b05e2dbeeea52050eb872c90dd2.jpg",
+    "bytes": 8011,
+    "sha256": "25d063cf5457261a5408cda6f058354b395d5ed187afd25f2209043c9ea59dc8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F292",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+    "bytes": 11890,
+    "sha256": "d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F293",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/bb1b75d2e4ae6f7dc0652986accabb6283e390730d9e7e62e5ad3f41ed27a9d8.jpg",
+    "bytes": 11498,
+    "sha256": "98775f39b5ff19eaaef7d92d289ba06a7c6166084b05ed3b45b041d643792c11",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F294",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+    "bytes": 25312,
+    "sha256": "94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F295",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/cdb844795601edb67598fa680813c8e5d50eb421b3fb9eb5c796312e5725e000.jpg",
+    "bytes": 12083,
+    "sha256": "17f86ab1fe9d0204fc06ff8f42d5e294c5ff793545d75e5d7ce65dcb6520f22d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F296",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/d17c6fbd5d3ba123358a164eec7790d73d204ae517bb031d65bace51265ff556.jpg",
+    "bytes": 72715,
+    "sha256": "1b945c469d1a5283002d8285a10a711b78e62b9c8e6f2f54a9c5973e96d1fc43",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F297",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/d196d058c9d37ca14f35af69b4154ccb59f0d4a22dfaf75edeae700459be05e5.jpg",
+    "bytes": 126052,
+    "sha256": "4479c1d6f551dada87c4ef06bff88c648d6df1d77264d69cecfb97741d245ee7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F298",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/d26d4d229939fc589c3f7c691b0d6352177c5c2dfa55f5f36ec6046c5d722e4d.jpg",
+    "bytes": 153912,
+    "sha256": "da86c8343ef29ba40631a084c10523e8f07ad086231637c2a4b688b3f8068a7d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F299",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/d4f541da55ca0c543910e0cf77205dd6c062786cb4952cc489e7a2d72922c7f1.jpg",
+    "bytes": 48160,
+    "sha256": "ee7ded22781aa86ba0228ea6d750e7d8e6347696f383d7b9530e3dd4a0a47f3b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F300",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/defe55a592e3e798bf67bed111985b0c193f9844bbcb1ad12ad5874fe29d6c9a.jpg",
+    "bytes": 28186,
+    "sha256": "b72739db301980f9fa9fc896133dcf9688ecb05f1440d873ae125a88d7a45ff6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F301",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/e0c63a7abb3881961c35c82398a1ff770752d3b4bc32c627e519489e96d4eb11.jpg",
+    "bytes": 12877,
+    "sha256": "ec12fa328b6dcdc218a49bb3c58c4e940a942a8a621e1292ad626df1c889261f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F302",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/f2c66a2d838814cf3884ef21d94523ce2148c24cd69025f51d00a59fada9e5b9.jpg",
+    "bytes": 273776,
+    "sha256": "d80e841e2e20a1ba6f7338dc742cdb3683760935bdb8ff0acc3d14212d193d77",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F303",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/f4f125e9df286073120a25cf3550619d34a1e31006061f8771d03935c74a6ada.jpg",
+    "bytes": 12679,
+    "sha256": "605205752f4727b669f701f71fd60184474836784b8f14d05da16373900043f2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F304",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/f69b4edf22a1284d9819d71970790a06728daa5d15fc006776844d35bc6928e4.jpg",
+    "bytes": 11960,
+    "sha256": "143e8314bae3f43b087daa8a06525bd898e00f23f80b73024d0a5596ca235de8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F305",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/fa1b2e4fd50eb723756095b0dd902990edc5c0be1a1feabbcad290833006b78f.jpg",
+    "bytes": 10892,
+    "sha256": "6053e6889e1ef7173f5129157fda8537d072dfe2b7318247f9fb0e3cd1a83446",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F306",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/images/fc2647b7effd5416179a3ded47bb6d5d359bd23022f6fc9a1e37c204d15193dc.jpg",
+    "bytes": 12776,
+    "sha256": "88772dd8a6e5f0b80308bec469eb4f0575ce761317af8726cd2c60c5c49689c2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F307",
+    "archive_path": "设计史/MinerU解析/第6章 欧洲文艺复兴与奥斯曼帝国/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+    "bytes": 127730,
+    "sha256": "19b48fd75ef2aeffb3299e8957e0d3fc1e0e2723cb4c4c79a35070ad124a2467",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 61457
+  },
+  {
+    "id": "F308",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+    "bytes": 49515,
+    "sha256": "15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F309",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/079b132bcb210a18834c1a1f07326a8fcf54c0d65037e3cb872561f101600039.jpg",
+    "bytes": 56154,
+    "sha256": "4fd78270707920d8f0b8bbba13b710f42249d69305ced145a3f06ddd695666da",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F310",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/09f706b39a0b2e8fd1ffd84b067d253e05bcfe2f57fff0612bb94ae03992325f.jpg",
+    "bytes": 41008,
+    "sha256": "5244198ee93ddbc9c310165f8fa1e70c40c40c7ee8c35f71527a2d65fe14fa0c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F311",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+    "bytes": 92129,
+    "sha256": "11f737377739480bc4f35cde0d257bff9ec89ea071ee8cc2e251538a845c3846",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F312",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/37117433493c24a33af3b2159ceb7b1db36d2b56b6e6f91c18c509f16d1cf448.jpg",
+    "bytes": 42037,
+    "sha256": "ccfb5aae6c1401f99344769d563ea1e0247ab8d33df54002bcd3d4b4a290cd8f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F313",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/40fe70c9ae9658504138c401bf246434471a4f9de71a58e0236b873d85300f8e.jpg",
+    "bytes": 204468,
+    "sha256": "b2e9602524658ce8ec8f54305ac1223523cb7160a43d1a37820f6171b138a8a3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F314",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/44a125f6d8fc47e0af78aa0b1ef6411d2f40f29df8ffcf386a872fe7ed785721.jpg",
+    "bytes": 94136,
+    "sha256": "68266c7e5848cd294797cea2c17d507dc2bb1cc094134e40811afe76645ef272",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F315",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/540af50284e779ff8d4927cc02050e9aa530c7bced8b2b175a839eba2bdd16d6.jpg",
+    "bytes": 106224,
+    "sha256": "123bc588b099ddbd66018fbc50e90e7d5320d2576b64b75ce7d5aae82c47b1c6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F316",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/6a651ce6aeeec9b81d89b2540bedaf7f29edcb26a0e40217cf59edc34d5a48fd.jpg",
+    "bytes": 55150,
+    "sha256": "3f1e207120969350cee8bfe0b1e9af60ddce501a68f1e621ff3f3d2bd6b8974f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F317",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/7c51fe9545dd1b291caa2640b759211ce4b8aa9817679e6b3a5e5a81742881a6.jpg",
+    "bytes": 32076,
+    "sha256": "4ed969f4c1fcc1d68d99d32f04fb5b13c7aa0c6ab6885b15911ecb15f1d36c6d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F318",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/7dc8a940406cad3e1d39a6fffc94875f418cfdb574ed52b9010f384a2fc6e40c.jpg",
+    "bytes": 26506,
+    "sha256": "11473ef037d1ded5b862299f87b84ccc97b89911540634836f67fde9a2e9f95b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F319",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/a0cfa12e2439f5e16cd7461bacef10d9e71a33225e00272c9b911ed5c7a13bac.jpg",
+    "bytes": 56692,
+    "sha256": "f5dbdab7f6b5c7f3ec5c9f5271db0e5115ff686d265f5d25b500e2016573cfc8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F320",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/c760a7547485b33c7f19ab678e6ebbe8327d9ce19290231e0dd4e93f317cedb8.jpg",
+    "bytes": 31233,
+    "sha256": "450a3a27d8d7306a08decd91a8e76611c1bc8860b7f43f362141b92a8e04018a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F321",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/cf4a8b70ac3cfdee1b94503ab70e7264f97e08f0aeca7e2ef1f142e129a21f1a.jpg",
+    "bytes": 156657,
+    "sha256": "19fc2ee5219d965b4fd30b6810c75d688cd88d164b0af7d5921234b4291b5ece",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F322",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+    "bytes": 4176,
+    "sha256": "08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F323",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/d9eaf6411237ae14669c909a97a4345db456bb0217e241cd9dfe1c10e55d5b49.jpg",
+    "bytes": 109187,
+    "sha256": "c23df90018ee8a95de45827e7ccc65046a3086de8c1b212bbd619c1527d62979",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F324",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/ec8237e628d25c8230856f3d5d70dcfc69345ed6de3be42a030d7a59b02a74d6.jpg",
+    "bytes": 49797,
+    "sha256": "9e39ba0846bce8c9512b8129c267fb8a48a51ad9fcb0dd19c3263f66b8fe6802",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F325",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/f594740889d70144861f7f3fbfafab1178580ecb7427741d4b6ac9c992e4edfd.jpg",
+    "bytes": 70810,
+    "sha256": "a2ae6d43046400fa1a2baff00caf850b74cbace2c2cebd462e03e1a21389bbf7",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F326",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/images/ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+    "bytes": 157999,
+    "sha256": "76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F327",
+    "archive_path": "设计史/MinerU解析/第7章文化的交汇/第7章文化的交汇.md",
+    "bytes": 79583,
+    "sha256": "ff94a6c415165b44296578a283d0b1dd6aaf2e817e02a7d003762b159614984e",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 39367
+  },
+  {
+    "id": "F328",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/014f0e2f1e8e2a0ab12789a5eaf96218a9f0a47e715d19ca68b22d4869d03d33.jpg",
+    "bytes": 37879,
+    "sha256": "f6cd4f09694ecbf4840bb148634d20b97b67b27a3f5a83c1dcb5437117a4ba0c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F329",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+    "bytes": 133285,
+    "sha256": "10005ef1dba19c8e5555c87d166a2b3829d1eaeb5f5334b3b345b2835ed81bd2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F330",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+    "bytes": 96040,
+    "sha256": "9b70b507949522deeaaf0c12fa58ce65557a600057763760ced9585234f8444c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F331",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/3320f47f94f47aa8cfe816fb5fe91c59fb7b85efb0d1cec78170ebbab6ced3c0.jpg",
+    "bytes": 129622,
+    "sha256": "e019a12321f20e528890317ba9ff632b881231a7a4acc2b754fec6ede7c3cc99",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F332",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/43dd9ac8bf2d6eb682febc9f7460d125a56f517b3b6877f96fa43901b0c4f760.jpg",
+    "bytes": 110298,
+    "sha256": "090646bafdd3293caaa94c91f630792715f47f7699010348521ec4711394527b",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F333",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+    "bytes": 63052,
+    "sha256": "71a6086da24e86bec482985ac97fc9817a7efc28b6b050675626fc73abaf33a6",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F334",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/5b5b08dd160b1062a062b64dfb29e9c0b2ffc7617ec8f843d9802d37fde6b8c1.jpg",
+    "bytes": 103625,
+    "sha256": "0a68ba43eea10e750caa7ba503338c42f4c6d48f0929202275340c9e3bd0ae90",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F335",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+    "bytes": 23707,
+    "sha256": "5e08db524f1a8d52df730983689cd1634f34eacea2c85dde35f6372c4f3fff2a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F336",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/60e01c41ea116aaf4d7292865779755b83b37bdcec31fbbe05247cb5eb41de83.jpg",
+    "bytes": 26970,
+    "sha256": "06b337a3fe43ee02ebdf0f2e92943ebb2587b18bf06602084feb1a545b1f4b0d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F337",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+    "bytes": 45534,
+    "sha256": "648ac691c4a3405f1739cbe973585a7983f175c82844fbbb711ebb4da757364d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F338",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/776911ccf10b4a93a418eff97588c27ca797789981595c6e327ccbe18ab33b71.jpg",
+    "bytes": 126007,
+    "sha256": "3df13906fdbfe19db3758d369378ca0f615ddb1f756f3a90c9bf202991a82628",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F339",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+    "bytes": 88450,
+    "sha256": "aa48a10a98577b34228ab84fc6d56a135c98fd6f9d8795e9c97e4c1486daad05",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F340",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/8b1f413ceaa6755714ca8c63ca7ae9c2d84540aea50bd371eec7debcf8f4867a.jpg",
+    "bytes": 67313,
+    "sha256": "495314b507fe742b59a76fd5ee5d24de6897e6350ae78abef85d4d87a93e7f2d",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F341",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+    "bytes": 81874,
+    "sha256": "d286d878cf739c57b9440d4814bec74190454ad5814a7ae3f87583222de6ac09",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F342",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+    "bytes": 87454,
+    "sha256": "2c0a7bab2e7536f5baa26cdcf5fdf4d2d53c3b242c8855efa9458206572a4253",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F343",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/c2f60ccc786028bc9d6d0a17d1ad49abf3c791fd0eecf7ff0ad23576d97160ab.jpg",
+    "bytes": 308752,
+    "sha256": "142d972b0fb873afef4e962b542f018e61defe51ce820c86988e59a43bb2958a",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F344",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/c378e18c8bd2f952dcce079bbcdf166e17ff11afc9f08d4f61ab70f34bb026e8.jpg",
+    "bytes": 87008,
+    "sha256": "302419c2c1a6973d935bf18f54daeff4521208831533a9e037bfd83a29f7f1ad",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F345",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/c4009a57757af279d8db1b44d0acff6c832bbbc9f6e3790b928b95ab159b02be.jpg",
+    "bytes": 85104,
+    "sha256": "b71326a718d4d3c907264c36b28920526684df1a9dacda4d5ed9bcfbdaba4d47",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F346",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/cc4e06ef9e5bbd97beb64fbbe8728212de1e87fd469883a352a847986ca97b04.jpg",
+    "bytes": 110485,
+    "sha256": "25b93ad1cdb205156e859a905a603ec7b2d70da4d07818da801cc253e7f0999c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F347",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/images/f1ba174d82b9e7ca188769f9ea1727b77125ae298b1a5d4897f631d7804cf7b0.jpg",
+    "bytes": 248245,
+    "sha256": "7643ffe32cd6483a17ff7f0eb0b19046bb57bdc3c54134ebf516a61c1cc99cf8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F348",
+    "archive_path": "设计史/MinerU解析/第8章 欧洲与美国的工业革命/第8章 欧洲与美国的工业革命.md",
+    "bytes": 107135,
+    "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 49369
+  },
+  {
+    "id": "F349",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/3fc6e12e3db993d764fce1d9f6b03d2d1d268ea94567463375985cd9a7a20213.jpg",
+    "bytes": 117462,
+    "sha256": "938350a4451ae611022b7412be1c86fe882d9a9744c1d0fa6eede66afeb679b1",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F350",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/480fc068f83c13a97e41b61700ea660d2a4cfda7b9cc0e81ad0fc1782e821162.jpg",
+    "bytes": 92031,
+    "sha256": "6272776d035c609de1a2d3e82f6d2aed3bb56491b7b378d32945ecd6faef13e8",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F351",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/50a985c78b610606a7adc9ac69c6e17a3f67e3712ab70e255e9d1f9461fd1429.jpg",
+    "bytes": 28612,
+    "sha256": "fc45aff4bbf546295cbd5fe9bf3e9b3ab330d08902fdfa6e1784b23eb2e161b2",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F352",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/55d7f40486efb0105e058ec5da0c2396d2f21908011c4ce661d74505359d5836.jpg",
+    "bytes": 54091,
+    "sha256": "266bd6925dff9e71395f3afd64012bd605079163504273845b2d4a220c846df3",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F353",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/6810cb8acf33c8b940a0e842ef9ed1d70dd8351ab58977aa2332861f62eb38d1.jpg",
+    "bytes": 61260,
+    "sha256": "2227bb0d49ed88d785f9c845890402ff57136ac0894e90b6cc10d88ed07ab34e",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F354",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/81985a91b53226c6e5cb8d184c7b75317bfa93b21dbdb677db4c3ab023656499.jpg",
+    "bytes": 35062,
+    "sha256": "35ea3e3bb01267352cb9395333324a743af62ce50aacf4d3a17b0855dbdfe582",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F355",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/8555d5dde63c880e5536967f1584e2c019094b96de613c173971824d67a77190.jpg",
+    "bytes": 280776,
+    "sha256": "6253b03818fcbfde36662ee535f038e5350a87852d92820c097a70a849c6ff3c",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F356",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/c85c9f1b4b5d0b1c9b9e41b2267efafd61d60e54fc9f96bf8ca29f77231a5c9a.jpg",
+    "bytes": 102099,
+    "sha256": "b9e0296fc07449b5e5fc8a5d1a944f96ec4ff8c078d7d07f6f4b062bd669f18f",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F357",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/ce555d5ac3fbdb1f8be2f3fb74c4dc3b490c63e8600371d2198205e98d00d89e.jpg",
+    "bytes": 49667,
+    "sha256": "69771c40d9a4c9b4366a34e3d4c2eaf7fb7bcc345085c3b1a87a64321f0ddaeb",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F358",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/d738e007dd15018330f98c6a1cc53180cb4eed3a0c8f028ca59ca942c0345dc0.jpg",
+    "bytes": 103367,
+    "sha256": "7c7addabdc2724164e2fb807814e656a5962b5961f9dc0d2d9ac807ab3a46cc9",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F359",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/images/f61d43ddffc502cc456f41ef31479894eb52c82af761a2fb6ad8bdb8afd3bb01.jpg",
+    "bytes": 70913,
+    "sha256": "d67777cdd7ed80bacf69bed7bffbebc3a4bed49dade810c9bbad151bcb316c70",
+    "kind": ".jpg",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  },
+  {
+    "id": "F360",
+    "archive_path": "设计史/MinerU解析/第9章博览会时代：英国/第9章博览会时代：英国.md",
+    "bytes": 69650,
+    "sha256": "ed7bd97ec023218c5017f2b11e5af5b281efb93faf83fa9297e645bb71a7f3bd",
+    "kind": ".md",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": 35573
+  },
+  {
+    "id": "F361",
+    "archive_path": "设计史/世界设计史II_章节切分/参考文献.pdf",
+    "bytes": 1035410,
+    "sha256": "12fe3bcba471e00db4aefbbb559c035c4923c362af895dc0d040b1bc2cee9103",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 11,
+    "text_chars": 25166
+  },
+  {
+    "id": "F362",
+    "archive_path": "设计史/世界设计史II_章节切分/导论.pdf",
+    "bytes": 236102,
+    "sha256": "222b5d3794a0b4599c2115e7e658f17f217b2df1fc4de0f752034afa91cac84b",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 3,
+    "text_chars": 2688
+  },
+  {
+    "id": "F363",
+    "archive_path": "设计史/世界设计史II_章节切分/目录.pdf",
+    "bytes": 52247,
+    "sha256": "6dc8be1e5aff12bfc4473cfdd13ea87a3d97b06756cd0159fee456c4671f3fd7",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 2,
+    "text_chars": 605
+  },
+  {
+    "id": "F364",
+    "archive_path": "设计史/世界设计史II_章节切分/第20章苏联.pdf",
+    "bytes": 7496380,
+    "sha256": "686e0c1ed79417ae087dc53849735302813530f7fcd35b712a99815c3bc23573",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 33,
+    "text_chars": 43292
+  },
+  {
+    "id": "F365",
+    "archive_path": "设计史/世界设计史II_章节切分/第21章魏玛德国.pdf",
+    "bytes": 9665498,
+    "sha256": "2dc9fa1a385d3439f893f236985efb381087b7c1a59376049234ee94bbafb6f3",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 44,
+    "text_chars": 58502
+  },
+  {
+    "id": "F366",
+    "archive_path": "设计史/世界设计史II_章节切分/第22章法国.pdf",
+    "bytes": 6049151,
+    "sha256": "113caea28fc19c225d2ff92f486186fbbf748d170ec9c10858c47deff5d52da1",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 34,
+    "text_chars": 42800
+  },
+  {
+    "id": "F367",
+    "archive_path": "设计史/世界设计史II_章节切分/第23章英国.pdf",
+    "bytes": 5662503,
+    "sha256": "ea0fe5f1b134c16e9a7dad86feb77edb4cfbf82d26877668d518845e7f19badd",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 38,
+    "text_chars": 53760
+  },
+  {
+    "id": "F368",
+    "archive_path": "设计史/世界设计史II_章节切分/第24章西欧与南欧.pdf",
+    "bytes": 13700556,
+    "sha256": "281db03b8e59301717c9e1e85b3e59a402e393af2d9d18d99b6e9e3fc9864839",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 72,
+    "text_chars": 99618
+  },
+  {
+    "id": "F369",
+    "archive_path": "设计史/世界设计史II_章节切分/第25章中欧和东欧.pdf",
+    "bytes": 12850555,
+    "sha256": "61014478db33e53e32fe3ce8f28eecf91dd822926cea54208b7e56c0d3df3f3e",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 70,
+    "text_chars": 97888
+  },
+  {
+    "id": "F370",
+    "archive_path": "设计史/世界设计史II_章节切分/第26章 斯堪的纳维亚.pdf",
+    "bytes": 4878925,
+    "sha256": "628e389b8210fa252730cd1bf7b6f7a7a2ef398d7577e1d7a23858f7795f0696",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 32,
+    "text_chars": 42403
+  },
+  {
+    "id": "F371",
+    "archive_path": "设计史/世界设计史II_章节切分/第27章意大利、德国、苏联和葡萄牙.pdf",
+    "bytes": 16777272,
+    "sha256": "568e8e645168a52974f81a424bce39e119ee47ce83de59955e4030b3da1f03dc",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 70,
+    "text_chars": 90687
+  },
+  {
+    "id": "F372",
+    "archive_path": "设计史/世界设计史II_章节切分/第28章美国.pdf",
+    "bytes": 16682495,
+    "sha256": "a8ef93e4f63c812e8ad4bd9c31c40f925e3c94487a740815e6536ea0015c2503",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 98,
+    "text_chars": 143896
+  },
+  {
+    "id": "F373",
+    "archive_path": "设计史/世界设计史II_章节切分/第29章 拉丁美洲：古巴、墨西哥和巴西.pdf",
+    "bytes": 10922497,
+    "sha256": "9f963a47ad741d22c77bedd81c2caf11f7e539fb42da1274bdc17c84b68e4ab3",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 64,
+    "text_chars": 97851
+  },
+  {
+    "id": "F374",
+    "archive_path": "设计史/世界设计史II_章节切分/第30章 拉丁美洲：智利、阿根廷.pdf",
+    "bytes": 6222027,
+    "sha256": "dc54eb232b4824e8939a2a540c1651ae0be942e8838921786fa993588dfcb827",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 43,
+    "text_chars": 62067
+  },
+  {
+    "id": "F375",
+    "archive_path": "设计史/世界设计史II_章节切分/第31章英联邦国家：加拿大、澳大利亚和新西兰.pdf",
+    "bytes": 10896199,
+    "sha256": "88073077ebd658d7e2464c8f22b0e7d51950cf79db0a556eabbe46ca216f487b",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 71,
+    "text_chars": 111144
+  },
+  {
+    "id": "F376",
+    "archive_path": "设计史/世界设计史II_章节切分/第32章 近东及中东地区.pdf",
+    "bytes": 16098014,
+    "sha256": "483096eb17a6ccf82a6c1bbd6117af2bd1b33c1a3c54e7d03a6f7c22f349afee",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 79,
+    "text_chars": 109659
+  },
+  {
+    "id": "F377",
+    "archive_path": "设计史/世界设计史II_章节切分/第33章非洲.pdf",
+    "bytes": 6893010,
+    "sha256": "7c27dc7df0814529bc2dfcdc7f498d924af4cca88f5813d53810ce5916cf3555",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 46,
+    "text_chars": 70109
+  },
+  {
+    "id": "F378",
+    "archive_path": "设计史/世界设计史II_章节切分/第34章 亚洲：印度、缅甸及其他地区.pdf",
+    "bytes": 5358199,
+    "sha256": "91221c6b9d0a35d33cdff4e4395d0e407f39a34d1306d4d8d7225927e9e40c50",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 29,
+    "text_chars": 39972
+  },
+  {
+    "id": "F379",
+    "archive_path": "设计史/世界设计史II_章节切分/第35章亚洲：中国和暹罗.pdf",
+    "bytes": 5336119,
+    "sha256": "646e94c296812eced144d1cb0f69754c9fcc950dc448ded7789d5789031a7c25",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 31,
+    "text_chars": 41991
+  },
+  {
+    "id": "F380",
+    "archive_path": "设计史/世界设计史II_章节切分/第36章亚洲：日本.pdf",
+    "bytes": 8306898,
+    "sha256": "8b44e93a6c3d5037716d006396240b82c6e306f894e7b26cd230c7a2d6bea2a4",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 50,
+    "text_chars": 66656
+  },
+  {
+    "id": "F381",
+    "archive_path": "设计史/世界设计史II_章节切分/第37章二战时期.pdf",
+    "bytes": 14920534,
+    "sha256": "3ee7ebc16644fbd212bcc186a9c38227c72650e7287450c5c45b066dac07597c",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 78,
+    "text_chars": 99377
+  },
+  {
+    "id": "F382",
+    "archive_path": "设计史/世界设计史I_章节切分/1目录.pdf",
+    "bytes": 61594,
+    "sha256": "a48f1e770d52e1eabf18d2ebeac897a15a20e71b04d5168649d896f463a887af",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 2,
+    "text_chars": 656
+  },
+  {
+    "id": "F383",
+    "archive_path": "设计史/世界设计史I_章节切分/2主编序作者序.pdf",
+    "bytes": 516103,
+    "sha256": "bd580ee4d15c0b7cb6ff5bfb6c53f207e69ea3280d6f53464d0727a9a914fa4e",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 5,
+    "text_chars": 6232
+  },
+  {
+    "id": "F384",
+    "archive_path": "设计史/世界设计史I_章节切分/3总论.pdf",
+    "bytes": 899612,
+    "sha256": "e2a91fee6ef08ca069343252ea28495b0b204208b79ac35b2a27942d4fd96ed7",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 8,
+    "text_chars": 10524
+  },
+  {
+    "id": "F385",
+    "archive_path": "设计史/世界设计史I_章节切分/4个人附记.pdf",
+    "bytes": 762889,
+    "sha256": "de1246addd73d15ddab83462860c099e7b5901ad913f9d41ca5ee02f0ac78780",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 7,
+    "text_chars": 8533
+  },
+  {
+    "id": "F386",
+    "archive_path": "设计史/世界设计史I_章节切分/5第1章史前时代.pdf",
+    "bytes": 1488243,
+    "sha256": "a97d16ef69ac48edd2270c317134e70bbf410933be664ee4dc70ac98aefddd41",
+    "kind": ".pdf",
+    "duplicate_of": "F001",
+    "pages": 10,
+    "text_chars": 9976
+  },
+  {
+    "id": "F387",
+    "archive_path": "设计史/世界设计史I_章节切分/6第2章早期文明.pdf",
+    "bytes": 4704982,
+    "sha256": "87ece0bbeca68ec50c20ebdae55a8811da788ce3a12d5375135860d7578f8082",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 20,
+    "text_chars": 22390
+  },
+  {
+    "id": "F388",
+    "archive_path": "设计史/世界设计史I_章节切分/第10章手工艺理想与艺术运动：英国及其他地区.pdf",
+    "bytes": 5473063,
+    "sha256": "3ce7f160676aa56b42aab4a6752673f1ebcf4265d2cc6adabe62a8891c00c05f",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 34,
+    "text_chars": 48512
+  },
+  {
+    "id": "F389",
+    "archive_path": "设计史/世界设计史I_章节切分/第11章 博览会时代：英国之外的欧洲.pdf",
+    "bytes": 6854124,
+    "sha256": "49ab73d8aa601677762d2112cf4564e80c0b06634173a0faf5eb7613b5c49e67",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 33,
+    "text_chars": 43883
+  },
+  {
+    "id": "F390",
+    "archive_path": "设计史/世界设计史I_章节切分/第12章 新艺术和装饰的冲动.pdf",
+    "bytes": 11629527,
+    "sha256": "48643d08b9bf65e724dfd8fe8a5f9c563c74cccd02bae23da56e0ddf0ecfe3ed",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 54,
+    "text_chars": 74128
+  },
+  {
+    "id": "F391",
+    "archive_path": "设计史/世界设计史I_章节切分/第13章美国.pdf",
+    "bytes": 13287787,
+    "sha256": "29775f8cdfb3ed00db007c044d3c7235d7426b1166fce989c86f4ef2e56c4b1c",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 63,
+    "text_chars": 100760
+  },
+  {
+    "id": "F392",
+    "archive_path": "设计史/世界设计史I_章节切分/第14章 加拿大、澳大利亚和新西兰.pdf",
+    "bytes": 7772290,
+    "sha256": "cab9779424dd941c0c34749041d20296e702c051936568a2218891ead9d27084",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 36,
+    "text_chars": 50355
+  },
+  {
+    "id": "F393",
+    "archive_path": "设计史/世界设计史I_章节切分/第15章其他各个地区的初步工业化.pdf",
+    "bytes": 7257390,
+    "sha256": "5ca6e98dd9bbe1d873bba18d5873fc6923d9d0ea4848cdf6c048fd8c6acf272a",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 30,
+    "text_chars": 41966
+  },
+  {
+    "id": "F394",
+    "archive_path": "设计史/世界设计史I_章节切分/第16章亚非地区及前工业化国家.pdf",
+    "bytes": 6240429,
+    "sha256": "92bcd8e5265c99645adde1ed25efebd25d7bbf2aaf055a47596e2690fdf90f37",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 25,
+    "text_chars": 30730
+  },
+  {
+    "id": "F395",
+    "archive_path": "设计史/世界设计史I_章节切分/第17章 欧美现代设计.pdf",
+    "bytes": 10413674,
+    "sha256": "9decd82715f0673f49e18d8a01122c525f4942405a8411dc2cc6d5d5ca72361b",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 58,
+    "text_chars": 84002
+  },
+  {
+    "id": "F396",
+    "archive_path": "设计史/世界设计史I_章节切分/第18章 先锋派的艺术与文学.pdf",
+    "bytes": 5960053,
+    "sha256": "d878c04d96bac50ad7822612a83601d59c66f731f7121463855600748e2e8609",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 30,
+    "text_chars": 41469
+  },
+  {
+    "id": "F397",
+    "archive_path": "设计史/世界设计史I_章节切分/第19章第一次世界大战.pdf",
+    "bytes": 2619912,
+    "sha256": "2882f777d748a314cb015004cdc34a8aae886c84a184e0c93b3ad62fd857b232",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 12,
+    "text_chars": 11957
+  },
+  {
+    "id": "F398",
+    "archive_path": "设计史/世界设计史I_章节切分/第3章 古典时期和早期拜占庭.pdf",
+    "bytes": 3280963,
+    "sha256": "ca209e043f6e10f57b240fbfbcb059b0fb48e1324e3c9ea4dc27c5c727a3f776",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 14,
+    "text_chars": 15073
+  },
+  {
+    "id": "F399",
+    "archive_path": "设计史/世界设计史I_章节切分/第4章 中世纪欧洲和伊斯兰世界.pdf",
+    "bytes": 4572347,
+    "sha256": "0b18d0ae7b65e05e83689fb4965b842d2088295c0e650119ff7838ba0682035c",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 20,
+    "text_chars": 22838
+  },
+  {
+    "id": "F400",
+    "archive_path": "设计史/世界设计史I_章节切分/第5章亚洲、非洲和美洲.pdf",
+    "bytes": 5103306,
+    "sha256": "ec4a0c9ad2c93050fb65324e9fd142d17005c3a50bc0d33f9812b5ef936e2a14",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 19,
+    "text_chars": 20454
+  },
+  {
+    "id": "F401",
+    "archive_path": "设计史/世界设计史I_章节切分/第6章 欧洲文艺复兴与奥斯曼帝国.pdf",
+    "bytes": 9729636,
+    "sha256": "5284a00a4fb4f00db2fdac6f5d2c73df9a001dadba6de3d61f4cb838151ff134",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 44,
+    "text_chars": 63587
+  },
+  {
+    "id": "F402",
+    "archive_path": "设计史/世界设计史I_章节切分/第7章文化的交汇.pdf",
+    "bytes": 5547506,
+    "sha256": "d3bbfd32254f1241bf925fd4c476a5fb94559312c00fbe71d83fa32f889daa10",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 29,
+    "text_chars": 40108
+  },
+  {
+    "id": "F403",
+    "archive_path": "设计史/世界设计史I_章节切分/第8章 欧洲与美国的工业革命.pdf",
+    "bytes": 8049032,
+    "sha256": "651fc92ee1ed7af9fd99e950348e6277b8eef7cac96e707f3189cbee15719f6b",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 38,
+    "text_chars": 51775
+  },
+  {
+    "id": "F404",
+    "archive_path": "设计史/世界设计史I_章节切分/第9章博览会时代：英国.pdf",
+    "bytes": 4197116,
+    "sha256": "2fa60700cffaf3c66b813d4e3f02561b46821916ceaa8b87534c8dbf3cbc10a6",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 22,
+    "text_chars": 37936
+  },
+  {
+    "id": "F405",
+    "archive_path": "设计史/世界设计史I_章节切分/译后记.pdf",
+    "bytes": 85115,
+    "sha256": "4997db7fffba75e63e889ba30ede8dc4f0c70bdb8aa66e3bbe5c2ef07fe29663",
+    "kind": ".pdf",
+    "duplicate_of": null,
+    "pages": 1,
+    "text_chars": 776
+  },
+  {
+    "id": "F406",
+    "archive_path": "设计史/新建 文本文档.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": ".txt",
+    "duplicate_of": null,
+    "pages": null,
+    "text_chars": null
+  }
+]
