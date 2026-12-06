@@ -1,0 +1,70 @@
+{
+  "archives": [
+    {
+      "file": "2026-11\\COPYS(1).zip",
+      "bytes": 3128447,
+      "sha256": "95ca86b4fce40fc8810e176324c471561cac9723922e6ddb6156c68166178cc5",
+      "files": 250,
+      "entries": 329
+    },
+    {
+      "file": "2026-11\\COPYS(3).zip",
+      "bytes": 3128447,
+      "sha256": "95ca86b4fce40fc8810e176324c471561cac9723922e6ddb6156c68166178cc5",
+      "files": 250,
+      "entries": 329
+    },
+    {
+      "file": "2026-11\\世界设计史.zip",
+      "bytes": 304504066,
+      "sha256": "abb68f2c0174ba252b78d2651158af72bd65c5ecc374539cceb046e6e090dc13",
+      "files": 45,
+      "entries": 47
+    },
+    {
+      "file": "2026-11\\COPYS(3)\\knowledge-distillation-workflow.zip",
+      "bytes": 3060832,
+      "sha256": "887b541f94619ca79656ecde2871aed123e978e1294841e2c0345ec0160b3908",
+      "files": 235,
+      "entries": 235
+    },
+    {
+      "file": "2026-12\\COPYS(1).zip",
+      "bytes": 3128447,
+      "sha256": "95ca86b4fce40fc8810e176324c471561cac9723922e6ddb6156c68166178cc5",
+      "files": 250,
+      "entries": 329
+    },
+    {
+      "file": "2026-12\\设计史.zip",
+      "bytes": 341510368,
+      "sha256": "ed1e51168c06d504592a945bf3928760c8ea6794d075d1c029a3d874c5f93b18",
+      "files": 406,
+      "entries": 448
+    }
+  ],
+  "copys_provenance_matches": true,
+  "history_original_hash_check": {
+    "members": 406,
+    "mismatches": []
+  },
+  "index_context_check": {
+    "locators_checked": 857,
+    "mismatches": [],
+    "basis": "原件逐成员哈希已核对的逐页提取文本；不是全部史实语义核验"
+  },
+  "older_history_overlap": {
+    "files": 45,
+    "all_pdf_hashes_in_new_archive": true,
+    "new_archive_unique_pdf_hashes": 45
+  },
+  "nested_workflow_comparison": {
+    "old_files": 235,
+    "same_path_same_hash": 0,
+    "same_contents_any_path": 233,
+    "unmatched_files": [
+      "02-sources/_catalog.md",
+      "workflow-copy-manifest.json"
+    ]
+  }
+}

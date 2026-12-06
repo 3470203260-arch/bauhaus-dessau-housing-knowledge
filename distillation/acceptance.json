@@ -25,13 +25,16 @@
   "report_checks": {
     "original_body_blocks_preserved": 271,
     "original_graph_images_preserved": 3,
-    "native_WPS_page_count": 29,
-    "appendix_pages_visually_checked": [
+    "historical_native_WPS_page_count": 29,
+    "historical_appendix_pages_visually_checked": [
       26,
       27,
       28,
       29
-    ]
+    ],
+    "historical_record_note": "上列29页为2026-12-05核心蒸馏附录版本；2026-12-06当前报告33页，逐页渲染复查，见docs/final_submission_audit.md",
+    "current_report_pages": 33,
+    "current_report_date": "2026-12-06"
   },
   "truth_certification": false
 }

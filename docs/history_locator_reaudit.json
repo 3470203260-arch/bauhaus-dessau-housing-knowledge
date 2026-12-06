@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06",
+  "method": "从原ZIP再次直接提取全部索引所指PDF页，不依赖先前JSON或SQLite文本",
+  "indexes_checked": 857,
+  "distinct_pdf_pages_reextracted": 400,
+  "chapter_pdfs": 37,
+  "context_mismatches": [],
+  "is_historical_semantic_certification": false
+}

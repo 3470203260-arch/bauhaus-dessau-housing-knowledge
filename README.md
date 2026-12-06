@@ -8,6 +8,8 @@
 
 本轮按原仓库的专题边界新增独立阅读层：两卷著作、37章、112个章节与词项节点、857条文本定位索引。压缩包406文件已清点，PDF去重后1612页完成机器文字解析；扫描原文、配图与私人全文索引不公开上传。857条是词项索引，不能计作已核实史实；原包豪斯153条命题及论文统计不变。详见[扩展层来源、分工与限制](history/README.md)。
 
+[2026-12-06提交复核：原件去重、定位、课程要求与核验范围](docs/final_submission_audit.md)。
+
 建设报告已按四模块同步阅读扩展及核验边界，位置见[报告与仓库同步对应](docs/report_repository_alignment.md)。私人报告与核验表不上传，论文核心内容保持不变。
 
 **知识蒸馏工作台：[在线打开](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/distill.html)** · [离线入口](distill.html) · [流程与验收说明](distillation/README.md)
