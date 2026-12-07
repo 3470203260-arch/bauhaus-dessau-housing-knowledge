@@ -43,6 +43,17 @@
     "refined_statements": 11,
     "human_reviews_added": 0,
     "engine_regression_tests_passed": 18,
-    "browser_check": "pending"
+    "browser_check": {
+      "status": "pass",
+      "date": "2026-12-07",
+      "ui_cases": [
+        "A035复核面板显示合并系科",
+        "K049研究解释与来源边界显示",
+        "A079蒸馏详情显示启用日期",
+        "综合图谱德绍校舍显示更新A079",
+        "导出K049证据卡含2026-12-07复核记录"
+      ],
+      "exported_card_verified": true
+    }
   }
 }
