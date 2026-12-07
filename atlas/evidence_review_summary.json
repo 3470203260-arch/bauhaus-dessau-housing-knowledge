@@ -1,0 +1,25 @@
+{
+  "review_date": "2026-12-07",
+  "reviewed_units": 153,
+  "source_explicit_units": 145,
+  "interpretive_units": 8,
+  "refined_units": 11,
+  "refined_ids": [
+    "A020",
+    "A035",
+    "A037",
+    "A060",
+    "A064",
+    "A074",
+    "A075",
+    "A078",
+    "A079",
+    "A081",
+    "A092"
+  ],
+  "historical_units_added": 0,
+  "human_reviews_added": 0,
+  "formal_sources": 19,
+  "core_units_preserved": 52,
+  "scope": "重新读取19项已登记来源相关段落，核对145条转述与8条研究解释；不是原始档案认证或提交者人工签核。"
+}

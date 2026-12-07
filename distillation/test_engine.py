@@ -28,6 +28,22 @@ class ResearchDistillationTests(unittest.TestCase):
     def test_source_record_count_not_independence(self):self.assertTrue(all('不等于独立证据' in c['source_independence'] for c in self.p['cards']))
     def test_input_files_unchanged(self):
         for name,digest in self.p['inputs'].items():self.assertEqual(E.fingerprint(E.ROOT/name),digest)
+    def test_review_covers_all_cards(self):
+        self.assertTrue(all(c['source_review']['knowledge_id']==c['id'] for c in self.p['cards']))
+    def test_old_statement_review_rejected(self):
+        units={u['id']:u for u in E.read(E.ROOT/'atlas/knowledge_units.json')}
+        reviews=copy.deepcopy(E.read(E.ROOT/'atlas/evidence_review.json'))
+        reviews[0]['statement_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'stale evidence review'):E.validate_evidence_review(reviews,units)
+    def test_missing_review_rejected(self):
+        units={u['id']:u for u in E.read(E.ROOT/'atlas/knowledge_units.json')}
+        reviews=E.read(E.ROOT/'atlas/evidence_review.json')[:-1]
+        with self.assertRaisesRegex(ValueError,'coverage mismatch'):E.validate_evidence_review(reviews,units)
+    def test_audit_cannot_forge_personal_review(self):
+        units={u['id']:u for u in E.read(E.ROOT/'atlas/knowledge_units.json')}
+        reviews=copy.deepcopy(E.read(E.ROOT/'atlas/evidence_review.json'))
+        reviews[0]['human_review_added']=True
+        with self.assertRaisesRegex(ValueError,'cannot create human signoff'):E.validate_evidence_review(reviews,units)
     def test_missing_locator_fails_build(self):
         with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as tmp:
             r=Path(tmp)

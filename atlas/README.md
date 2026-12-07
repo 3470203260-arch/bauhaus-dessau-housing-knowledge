@@ -51,3 +51,6 @@
 
 
 2026-12-02第四模块成果评估补充：[两层规模、三张截图、核验边界与六组知识发现检验](evaluation.md)。在仓库根目录运行 `python atlas/evaluate.py`，复核结果为9/8/8/5/8/6条，见[evaluation_results.json](evaluation_results.json)。新增101条仍待本人实质核验。
+
+
+[2026-12-07逐项来源与推论复核](evidence_review.md)：153条检查记录、11条细化、原52条保留；不增加人工签核或历史发现数量。

@@ -10,6 +10,8 @@
 
 [2026-12-06提交复核：原件去重、定位、课程要求与核验范围](docs/final_submission_audit.md)。
 
+**[2026-12-07证据补强：153条逐项依据与推论边界](atlas/evidence_review.md)**。重新读取既有来源相关段落，细化11条表述；知识元数量保持153条，原专题52条保留。蒸馏证据卡可查看本次复核定位、结论及限制。本人核验状态不据AI复核自动升级。
+
 建设报告已按四模块同步阅读扩展及核验边界，位置见[报告与仓库同步对应](docs/report_repository_alignment.md)。私人报告与核验表不上传，论文核心内容保持不变。
 
 **知识蒸馏工作台：[在线打开](https://3470203260-arch.github.io/bauhaus-dessau-housing-knowledge/distill.html)** · [离线入口](distill.html) · [流程与验收说明](distillation/README.md)

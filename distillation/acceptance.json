@@ -36,5 +36,13 @@
     "current_report_pages": 33,
     "current_report_date": "2026-12-06"
   },
-  "truth_certification": false
+  "truth_certification": false,
+  "evidence_review_update": {
+    "date": "2026-12-07",
+    "records": 153,
+    "refined_statements": 11,
+    "human_reviews_added": 0,
+    "engine_regression_tests_passed": 18,
+    "browser_check": "pending"
+  }
 }

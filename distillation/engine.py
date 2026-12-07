@@ -4,7 +4,7 @@ import argparse, collections, csv, hashlib, json, re, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 NAME_EQUIVALENCES = {'德绍包豪斯校舍':'德绍校舍'} # Explicit adapter reviewed for this dataset; not fuzzy matching.
 
 def same_entity(name, entity):
@@ -29,6 +29,23 @@ def index_unique(rows, label):
         raise ValueError(f'{label}: duplicate id')
     return result
 
+def validate_evidence_review(reviews, units):
+    """Prevent an audit for old statements, missing claims, or invented human signoff."""
+    ri = {r['knowledge_id']:r for r in reviews}
+    if len(ri) != len(reviews) or set(ri) != set(units):
+        raise ValueError('evidence review coverage mismatch')
+    for uid,u in units.items():
+        r=ri[uid]
+        if r['statement_sha256'] != hashlib.sha256(u['statement'].encode('utf-8')).hexdigest():
+            raise ValueError('stale evidence review '+uid)
+        if split_ids(r['source_ids']) != split_ids(u['source_ids']):
+            raise ValueError('evidence review source mismatch '+uid)
+        if r.get('human_review_added') is not False or r.get('human_reviewer') or r.get('human_review_date'):
+            raise ValueError('evidence review cannot create human signoff '+uid)
+        if not all(r.get(k) for k in ('reviewed_locator','support_basis','decision','limitation','review_type','review_date')):
+            raise ValueError('incomplete evidence review '+uid)
+    return ri
+
 def build(root=ROOT):
     sources = read(root/'atlas/sources.json')
     units = read(root/'atlas/knowledge_units.json')
@@ -38,6 +55,7 @@ def build(root=ROOT):
     ui = index_unique(units, 'units')
     ei = index_unique(entities, 'entities')
     index_unique(relations, 'relations')
+    reviews = validate_evidence_review(read(root/'atlas/evidence_review.json'),ui)
     by_unit = collections.defaultdict(list)
     for rel in relations:
         if rel['knowledge_id'] not in ui or rel['subject_id'] not in ei or rel['object_id'] not in ei:
@@ -63,6 +81,7 @@ def build(root=ROOT):
             evidence_kind='已登记释义及定位；未在本系统重新抓取原文',
             source_independence='尚需按作品及引证链判断；数量不等于独立证据',
             inference_boundary='来源明示不等于一手事实或已验证成效' if u['epistemic_status']=='来源明示' else '研究解释，不自动升级为历史事实')
+        cards[-1]['source_review'] = reviews[u['id']]
     duplicates, possible_conflicts = [], []
     texts=collections.defaultdict(list); pairs=collections.defaultdict(list)
     for u in units:
@@ -81,8 +100,8 @@ def build(root=ROOT):
             if any(i not in ui for i in c[field]):raise ValueError('broken case')
         if any(ui[i]['epistemic_status']!='来源明示' for i in c['evidence_ids']):raise ValueError('case evidence type')
         if any(ui[i]['epistemic_status']!='本文分析' for i in c['interpretation_ids']):raise ValueError('case analysis type')
-    files=['atlas/sources.json','atlas/knowledge_units.json','atlas/relations.json','atlas/entities.json','data/case_comparisons.csv']
-    payload={'version':VERSION,'generated_on':'2026-12-05','sources':sources,'cards':cards,'relations':relations,'entities':entities,'cases':cases,
+    files=['atlas/sources.json','atlas/knowledge_units.json','atlas/relations.json','atlas/entities.json','data/case_comparisons.csv','atlas/evidence_review.json']
+    payload={'version':VERSION,'generated_on':'2026-12-07','sources':sources,'cards':cards,'relations':relations,'entities':entities,'cases':cases,
         'duplicate_groups':duplicates,'possible_conflicts':possible_conflicts,
         'statistics':{'sources':len(sources),'cards':len(cards),'relations':len(relations),'nodes':len(entities),
           'explicit':sum(c['epistemic_status']=='来源明示' for c in cards),'interpretive':sum(c['epistemic_status']=='本文分析' for c in cards),
